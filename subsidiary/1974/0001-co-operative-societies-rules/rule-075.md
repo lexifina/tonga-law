@@ -1,0 +1,2 @@
+# Rule 75. Proceedings before the Registrar.
+Where, in pursuance of the provisions of Section 54(2)(a) of the Act the Registrar exercises the power of deciding a dispute himself, the proceedings before him in relation thereto shall, as nearly as possible, be conducted in the same way as proceedings before a court of law and the provisions of Rule 73 shall apply mutatis mutandis to such proceedings.

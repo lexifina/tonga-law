@@ -1,0 +1,5 @@
+# Rule 19. Division of profits.
+(1) Unless otherwise authorised by the Minister under the proviso to Section 38, subsection (1) of the Act no dividend or payment on account of profits shall be made by a society registered with unlimited liability until the reserve fund has reached a proportion of not less than one-tenth of the society's total liabilities.
+(2) No registered society shall pay a dividend if the rate of interest on loans granted by it to its members exceeds the maximum rate laid down from time to time by the Minister in writing.
+(3) No registered society shall pay a dividend on share capital exceeding the maximum rate laid down from time to time by the Minister in writing.
+(4) A bonus based on wages or on the value of the products of a member, or a bonus or rebate on patronage calculated in proportion to the amount of the business done by each member with the registered society may be distributed periodically to the members from surplus funds after the deduction of all expenditure and after making provision for bad and doubtful debts and making allocation to the reserve fund.

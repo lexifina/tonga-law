@@ -1,0 +1,2 @@
+# Rule 65. Unfit officers.
+If in any society, in the opinion of the Registrar, any member of the committee or other officer is unfit for the discharge of his duties, the society shall on the requirement of the Registrar dismiss him.
