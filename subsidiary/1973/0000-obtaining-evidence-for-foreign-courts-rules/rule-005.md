@@ -1,0 +1,2 @@
+# Rule 5. Documents required.
+There must be attached to the affidavit in support thereof the letter of request, certificate or other document evidencing the desire of the court or tribunal to obtain, for the purpose of a matter pending before it, the evidence of the witness to whom the application relates or the production of any documents and, if the letter of request, certificate or other document is not in the Tongan language, a translation thereof in that language.

@@ -1,0 +1,3 @@
+# Rule 7. Taking of Evidence.
+The compulsory measures to be taken for the attendance of witnesses and the fees to be charged for the obtaining of such evidence shall be according to the Laws of Tonga and the evidence shall be taken and recorded according to the rules and practice of the Supreme Court of Tonga pertaining to the examination and cross-examination of witnesses and each and every witness shall sign his deposition in the presence of the judge taking the evidence.
+Provided that if the requesting State requests some alternative procedure not incompatible with the laws of Tonga the court may follow such alternative procedure.

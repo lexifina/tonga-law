@@ -1,0 +1,2 @@
+# Rule 6. Role of Solicitor-General.
+Where a letter of request or other document is received by the Registrar for the taking of such evidence and no person is named in the document as the person who will make the necessary application, the Registrar shall send the document to the Solicitor-General who shall make an application to a Judge of the Supreme Court for an order as described in rule 4 and take such other steps as may be necessary, to give effect to the request.
