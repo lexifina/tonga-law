@@ -1,0 +1,8 @@
+# Parts and headings
+- PART I - PRELIMINARY (before sec-001)
+- PART II - PATENTS (before sec-003)
+- PART III - UTILITY MODEL CERTIFICATES (before sec-017)
+- PART IV - INDUSTRIAL DESIGNS (before sec-020)
+- PART V - MARKS, COLLECTIVE MARKS AND TRADE NAMES (before sec-026)
+- PART VI - ACTS OF UNFAIR COMPETITION (before sec-034)
+- PART VII - GENERAL PROVISIONS (before sec-035)
