@@ -1,0 +1,8 @@
+# Parts and headings
+- PART I - PRELIMINARY (before sec-001)
+- PART II - SCHEME OF ACT (before sec-003)
+- PART III - FORMATION AND OWNERSHIP OF PUBLIC ENTERPRISES (before sec-007)
+- PART IV - DIRECTORS (before sec-012)
+- PART V - ACCOUNTABILITY (before sec-017)
+- PART VI - CHIEF EXECUTIVE OFFICER (before sec-026)
+- PART VII - MISCELLANEOUS (before sec-028)
