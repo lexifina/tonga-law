@@ -1,0 +1,6 @@
+# SCHEDULE VII
+(SECTION 38)
+FORM OF OATH
+I swear by Almighty God that I will be loyal to King Taufa'ahau Tupou IV the lawful King of Tonga his heirs and successors and that I will uphold the Constitution of Tonga and faithfully perform my duties as
+Noble of...
+Matapule of...

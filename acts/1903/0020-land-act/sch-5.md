@@ -1,0 +1,13 @@
+# SCHEDULE V
+(Section 120)
+GOVERNMENT OF TONGA
+District of ...
+DEED OF GRANT OF ALLOTMENT
+Vol...Folio...
+Granted unto ... to hold as his allotment in accordance with the Law of Tonga.
+All that parcel of land known as ...and situate at
+Insert description of boundaries after the word "at"
+being ... hectares more or less, coloured green on the plan drawn hereon, the same being an accurate copy of the official survey plan.
+In witness whereof I have affixed my seal and signature on this ... day of ...19...
+...
+Minister of Lands.
