@@ -1,0 +1,10 @@
+# Parts and headings
+- MEDICAL FEES AND CHARGES (before reg-001)
+- PART I (before reg-001)
+- TONGA SUBJECTS (before reg-001)
+- PART II (before reg-010)
+- OTHERS (before reg-010)
+- (1) BLOOD TEST (before reg-012)
+- (2) URINE TEST (before reg-012)
+- (3) STOOL TEST (before reg-012)
+- (5) STAINING (before reg-012)
