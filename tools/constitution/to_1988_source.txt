@@ -1,0 +1,346 @@
+[titles]
+@KONGA I.—KO E TOHI TAUʻATAINA
+1|Foaki ʻo e Tauʻataina.
+2|Tapu ʻo e nofo faka-popula.
+3|Tuʻutuʻuni ki he ʻomi ha kakai muli ke ngaue.
+4|ʻE tatau pe ki he kakai kotoa pe ʻa e lao ʻo Tonga.
+5|ʻOku ngofua mo ʻatā ki he kakai kotoa pe ke fai ʻenau lotu.
+6|ʻE tauhi ke maʻoniʻoni ʻo taʻengata ʻa e ʻAho Sapate.
+7|ʻE ʻatā ʻa e nusipepa.
+8|ʻOku ngofua ki he kakai kotoa pe ke fai ʻenau tangi.
+9|Hepease Koapuse.
+10|Kuo pau ke fakamaauʻi ʻa e fakaʻiloa.
+11|Anga ʻo e fai ha hopo hia. Kau Sula ʻi he hopo sivile.
+12|ʻE ʻikai toe fakamaauʻi ha fakaʻiloa ʻi hono liunga ua.
+13|ʻE ʻikai ngofua ke liliu ʻa e Tohi Fekau.
+14|Ke matuʻaki fai totonu ʻa e ngaahi hopo.
+15|ʻE fai ʻe he Fakamaauʻanga taʻe filifilimanako pe loto kovi.
+16|Tapu ke hu ki ha fale pe ʻapi ʻo ha taha taʻe tomuʻa maʻu ha tohi kumi koloa.
+17|ʻE fai ʻe he Tuʻi ʻene pule taʻe filifilimanako.
+18|Tukuhau, Totongi Huhuʻi koeʻuhi ko ha koloa kuo ʻave.
+19|Ke loto ʻa e Fale Alea ki he Paʻanga Hu ki Tuʻa.
+20|Ngaahi Lao koeʻuhi ko ha meʻa kuo fai (Retrospective Laws).
+21|ʻE Talangofua ʻa e Kau Kaʻate mo e Kau Tau ki he ngaahi lao ʻo e fonua.
+22|Kau Kaʻate mo e Kau Tau (Militia).
+23|Ngaahi meʻa ʻoku tapu ke maʻu ʻe ha taha kuo moʻua ʻi ha hia.
+24|Tapu ki he kau ʻofisa fakapuleʻanga ke fai fakatau.
+25|TAMATEʻI
+26|TAMATEʻI
+27|Taʻu faka-Lao.
+28|Ko e ngaahi meʻa ʻoku ʻaonga ke poto ai ʻa e kau sula.
+29|Tohi liliu kakai.
+@KONGA II.—KO E TOHI ʻO E ANGA ʻO E PULE ʻO E FONUA NI
+30|Puleʻanga
+31|Ko e Anga ʻo e Puleʻanga.
+32|Ko e Hokohoko ki he Kalauni.
+33|ʻE ʻikai ngofua ki ha taha ʻa ia ʻe hoko ko e ʻEa ki he Kalauni ke mali mo ha taha ʻa ia ʻoku ʻikai ke finangalo ki ai ʻa e Tuʻi.
+34|Ko e fuakava ʻe fai ʻo ka Hoko ki he Kalauni.
+35|ʻE ʻikai lava ke hoko ki he Kalauni ha taha ʻoku vale pe fahā.
+36|Ko e Tuʻi ko e ʻEikitau Lahi.
+37|ʻOku ngofua ki he Tuʻi ke fakamolemoleʻi ʻa e kau popula.
+38|Ko e Tuʻi mo e Fale Alea.
+39|Ngaahi Talite.
+40|Kau minisita mei muli.
+41|Ngaahi mafai ʻo e Tuʻi, Fakamoʻoni Huafa ki he ngaahi Lao.
+42|Pilinisi Pule.
+43|Pilinisi Pule—ko e anga ʻo hono fakanofo.
+44|ʻOku ʻi he Tuʻi ke tufa ʻa e ngaahi hingoa fakaʻapaʻapa.
+45|Paʻanga.
+46|Ko e Lao Faka-Kautau (Martial law).
+47|Ko e fuka ʻo Tonga.
+48|Koloa ʻa e Tuʻi.
+49|Tapu ke fakamaauʻi ʻa e Tuʻi.
+@SUB Ko e Fakataha Tokoni
+50|Ko e faʻahinga ʻoku kau ki he Fakataha Tokoni, pea mo e ngaahi mafai ʻo e Fakataha Tokoni.
+@SUB Kapineti
+51|Ko e faʻahinga ʻoku kau ki he Fakataha Kapineti, pea mo e ngaahi mafai ʻo e Kapineti.
+52|Ngaahi fatongia, ʻo e kau Minisita.
+53|Ke ʻatu ʻe he Minisita Tauhi Paʻanga ha tohi fakamatala ki he Fale Alea.
+54|Kau Kovana—anga ʻo honau fakanofo.
+55|Ngaahi mafai ʻo e kau Kovana.
+@SUB Ko e Falea Alea
+56|Ngaahi mafai ʻo e Fale Alea.
+57|Hingoa.
+58|Ngaahi Fakataha.
+59|Kinautolu ʻoku hu ʻi he Fale Alea.
+60|Kau Fakafofonga.
+61|Ko e Sea.
+62|Ko e ngaahi tuʻutuʻuni ʻo e Fale Alea.
+63|Ngaahi meʻa totonu ʻoku kau ki he kau nopele.
+64|Ko e ngaahi mafai ke fili ki he fakafofonga ʻo e kakai.
+65|Ko e ngaahi meʻa totonu ʻoku kau ki he kau fakafofonga ʻo e kakai.
+66|Ko e fakamanaʻi mo e totongi fakafufū.
+67|Ngaahi mafai ʻo e kau nopele.
+68|Ka ʻikai finangalo ʻa e Tuʻi ki ha lao, ʻoku tapu ke toe aleaʻi.
+69|Ko e tokolahi pea lava ke fai ʻa e Fale Alea.
+70|Anga taʻetaau ʻi he ʻao ʻo e Fale Alea ʻoku tautea.
+71|ʻOku ngofua ke fakahifo ha nopele ʻo e Fale Alea.
+72|Tohi ʻo e Fale Alea.
+73|Tapu ke puke.
+74|Fakafisi.
+75|Ko e fakaʻilo (Impeachment).
+76|Toe fili.
+77|Ko e fili faʻa fai.
+78|ʻOku ʻi he Fale Alea ke tuʻutuʻuni ki he tukuhau.
+79|Ko e ngaahi fakatonutonu ʻo e Konisitutone.
+80|Ko e anga ʻo e lea ʻe kamata ʻaki ha ngaahi lao.
+81|Kau ʻa e Lao ʻe taha ki he meʻa ʻe taha.
+82|ʻOku ngofua ki he Tuʻi Fakamaau Lahi ke taʻofi ha ngaahi lao.
+83|Ngaahi Fuakava ʻa e Houʻeiki ʻo e Fakataha Tokoni mo e kau Fakafofonga.
+@SUB Ko e Fakamaauʻanga
+84|Ngaahi Fakamāauʻanga.
+85|Ko e Fakamāauʻanga Tangi.
+86|Ko e Fakamāauʻanga Lahi.
+87|Kau Fakamāau ke maʻu honau tuʻunga lolotonga ʻoku nau anga taau.
+88|Fakamaau Leʻoleʻo.
+89|Ngaahi mafai.
+90|Ngaahi mafai ʻo e Fakamāauʻanga Lahi.
+91|Ngaahi Tangi mei he Fakamāauʻanga Lahi.
+92|Mafai ʻo e Fakamāauʻanga Tangi.
+93|Fakahinohino Lao.
+94|ʻOku ʻikai ngofua ke fakamāauʻi ʻe ha Fakamāau ha tangi mei ha meʻa naʻa ne tomuʻa fakamāauʻi.
+95|Fuakava ʻa e Fakamāau.
+96|Ngaahi totongi Fakamāauʻanga.
+97|ʻE ʻikai ngofua ke tali ʻe ha Fakamaau ha tautea paʻanga.
+98|Kau Sula.
+99|Hopo Sula.
+100|Ko hono anga ʻo e tuʻutuʻuni ke halaia pe tonuhia.
+101|ʻOku ʻi he Fakamaau ke fakamatala ʻa e lao etc. ki he kau sula.
+102|ʻE fai ʻe he Tuʻi Fakamāau ha tohi fakamatala ki he anga ʻo e fonua ʻa hono lelei mo hono kovi.
+103|Ngaahi mafai ʻo e kau Fakamāau Polisi.
+@KONGA III.—KO E FONUA
+104|ʻOku ʻi he Puleʻanga ʻa e ngaahi kelekele kotoa pe. Tapu ke fakatau atu.
+105|Ngaahi tuʻutuʻuni ki he ngaahi lisi.
+106|Sipinga ʻo e tohi lisi.
+107|ʻE ʻikai ueʻi ʻa e ngaahi lisi kuo ʻosi hono fai.
+108|ʻOku tapu ke toe fai ha tohi lisi ʻo ha ʻapi ʻo ha Lotu ki ha toe meʻa kehe kae ʻoua kuo fakangofua.
+109|Ko e matātahi.
+110|Ko e lesisita ʻo e ngaahi lisi.
+111|Ko e Lao ʻo e hokohoko.
+112|ʻE foki ki he Puleʻanga ʻa e ngaahi tofiʻa ʻoku ʻikai ha ʻea totonu ki ai.
+113|Totonu ke maʻu ʻapi.
+114|ʻE ʻikai ha lisi etc. kae ʻoua kuo fakangofua.
+115|Hingoa.
+[body]
+@PREAMBLE Naʻe foaki ʻe he ʻEne ʻAfio ko Kingi Siaosi Tupou I ʻi hono ʻaho fa ʻo Novema ʻi he taʻu ʻe tahaafe valungeau fitungofulu ma nima pea naʻe toe fakatonutonu ʻo fakatatau ki he lao ʻi he ngaahi ʻaho kehekehe* ʻi he vahaʻa ʻo e taʻu ʻe tahaafe valungeau ma valungofulu pea mo e taʻu ʻe tahaafe hivangeau valungofulumavalu pea fakatonutonu ʻo fakatatau mo e Lao ki he Fakamaʻopoʻopo ʻo e Ngaahi Lao ʻi he ʻaho tolungofulu ma taha ʻo e mahina ko Tisema, 1988.
+@FN * Ko e Lao 1966 ke ne fakatonutonu ʻa e Konisitutone naʻe teʻeki ke fakahoko ia ʻi he ʻaho 31 Tisema 1988, ka ko ʻene ngaahi fakatonutonu ʻoku fakakau ia ʻi he Tohi Lao Fakatonutonu ko eni. Ko e kupu kotoa pe ʻoku ne lave ki ai ʻoku fakamatalaʻi fakanounou ai pe ʻa e meʻa ni. ʻOku kau ʻa e ngaahi fakatonutonu ki he Fakamaauʻanga Tangi. Ko e Lao ʻoku teʻeki ke ngaueʻaki ko e Lao (Fakatonutonu Fakamaauʻanga Tangi) ʻo e Konisitutone 1966; Lao 13 ʻo e 1966.
+1. Ko e meʻa ʻi he ha mai ko e finangalo ʻo e ʻOtua ke tauʻatāina ʻa e tangata ko e meʻa ʻi he ʻene ngaohi ʻo toto pe taha ʻa e kakai kotoa pe ko ia ʻe tauʻataina ʻo taʻengata ʻa e kakai Tonga mo e kakai kotoa pe ʻoku nofo ni pea ʻe nofo ʻi he Puleʻanga ni. Pea ʻe ʻatā ki he kakai kotoa pe ʻenau moʻui mo honau sino mo honau taimi ke kumi mo maʻu koloa pea ke faʻiteliha ki he ngaue mo e fua ʻo honau nima pea ke puleʻi tāfataha pe ʻe kinautolu ʻa e ngaahi meʻa ʻanautolu.
+2. ʻE ʻikai ngaue fakatamaioʻeiki ʻe ha taha ki ha tokotaha kapau ʻoku ʻikai te ne loto ki ai ngata pe ʻi he ʻene moʻua ki he lao pea ka hola ha popula mei ha fonua kehe ki Tonga ni (kapau ʻoku ʻikai ko e hola mei he lao ʻo ha fonua ko e meʻa ʻi he ʻene fakapo pe kaihaʻa pe ʻi he fai ha meʻa lahi pehē pe ha moʻua) te ne tauʻatāina leva ʻi he ʻene tuʻuta ki Tonga ni koeʻuhi ʻe ʻikai ʻaupito nofo fakapopula ha toko taha ʻoku nofo ʻi he malumalu ʻo e fuka ʻo Tonga.
+3. Ka ʻi ai ha taha ʻoku ne fie ʻomi ha kakai mei ha ʻotu motu ʻo e tahi ni ke ngaue maʻana ʻoku ngofua ke ne alea mo kinautolu ko e taʻu ʻe fiha te nau ngaue kiate ia pea ʻe tuku ʻa e tohi ʻo fakatatau mo e tohi alea ʻoku ne fai mo kinautolu ʻi he ngaahi ʻofisi ʻo e Puleʻanga koeʻuhi ko e totongi te nau maʻu mo e taimi te nau ngaue kiate ia pea mo e talaʻofa ke toe ʻave ʻa kinautolu ki honau fonua. Pea ʻe fai ki he tohi ko ia ʻe he Puleʻanga koeʻuhi ko ia ʻoku unga ʻa kinautolu mo kinautolu ʻoku unga kiate ia. Pea ʻe fai ʻe he kakai ko ia ʻoku haʻu pehē ni ki he lao ʻo e fonua ni pea te nau totongi ʻa e ngaahi totongi Tute ʻo hangē ko e kakai kotoa pe ʻo e Puleʻanga ni mo tukuhau ʻo hangē ʻe tuʻutuʻuni ʻe he Tuʻi mo hono Kapineti.
+~(Lao 35 ʻo e 1912, Lao 10 ʻo e 1918, Fakatonutonu ʻe he Lao 3 ʻo e 1976.)
+4. ʻE taha pe ʻa e lao ʻo Tonga ni ki he houʻeiki mo e meʻavale ki he faʻahinga kakai kotoa pe ʻoku ʻikai ko e Tonga mo e Tonga. ʻE ʻikai fokotuʻu ha lao ʻi he fonua ni ki ha faʻahinga pea tuku ha faʻahinga ka ʻe taha pe mo mamafa tatau pe ki he kakai kotoa pe ʻo e fonua ni.
+~(Fakatonutonu ʻe he Lao 3 ʻo e 1976.)
+5. ʻOku ngofua mo ʻatā ki he kakai kotoa pe ke fai ʻenau lotu mo tauhi ʻa e ʻOtua ʻo hangē ʻoku nau loto ki ai pea ʻo hangē ʻoku tala ʻe honau konisenisi pea ke faʻa fakataha ke fai ʻenau lotu ʻi he ngaahi potu ʻoku nau tuʻutuʻuni ki ai. Ka ʻe ʻikai ngofua ke meʻa ngaueʻaki ʻa e tauʻataina ni ke fai ʻa e ngaahi meʻa ʻoku kovi mo fakalielia pea lau ko e lotu ʻa e ngaahi meʻa ʻoku ʻikai hoa mo e lao mo e melino ʻa e fonua.
+6. Kuo pau ke tauhi ke māʻoniʻoni ʻa e ʻAho Sāpaté ʻi Tonga pea kuo pau he ʻikai ha taha te ne fai ʻene fefakatauʻaki pe tefitoʻi ngāue maʻuʻanga moʻui pe ha faʻahinga ngāue fakapisinisi pē ʻi he ʻAho Sāpaté tuku kehe ʻi hano fai ʻo fakatatau ki he laó; pea ʻilonga ha aleapau ʻe fai pe fakamoʻoniʻi ʻi he ʻaho ko ia kuo pau ke taʻe ʻaonga pea ko e koto muna pē ia pea he ʻikai hano mafai fakalao.
+~(Fetongi ʻe he Lao 3 ʻo e 1971.)
+7. ʻOku ngofua ki he kakai kotoa pe ke lea ʻaki mo tohi mo pulusi ʻa e anga ʻo honau loto mo ʻenau fakakaukau pea ʻe ʻikai fokotuʻu ha lao ke tapu ia ʻo lauikuonga. ʻE ʻatā ʻo taʻengata ʻa e lea mo e nusipepa ka ʻoku ʻikai taʻofi ʻe he tohi ni ʻa e ngaahi lao ʻoku kau ki he lauʻikovi mo e ngaahi lao ʻoku maluʻi ʻa ʻEne ʻAfio mo hono Fale ʻAlo.
+8. ʻOku ngofua ki he kakai kotoa pe ke fai ʻenau tohi pe ko ʻenau tohi kole ki he Tuʻi pe ki he Fale Alea pea ke fakataha ʻo alea ki he meʻa ʻoku ha mai kiate kinautolu ʻoku totonu ke nau kole ki he Tuʻi pe ki he Fale Alea ko hono fokotuʻu pe ko hono taʻofi kapau ʻoku nau fakataha melino pea taʻe ha mahafu tau mo taʻe maveuveu.
+9. Ko e lao ʻa e tohi ʻo e Hepease Koapuse (Habeas Corpus) ko e meʻa ia ʻo e kakai kotoa pe pea ʻe ʻikai ueʻi ia ʻo taʻengata ngata pe ka ʻi ai ha tau pe ha angatuʻu ʻi he fonua pea toki ngofua ki he Tuʻi ke ne ueʻi ia.
+10. ʻE ʻikai tautea ha taha koeʻuhi ko ha meʻa kuo ne fai kae ʻoua kuo fakamaauʻi ia ʻo hangē ko e lao pea ʻi he ʻao foki ʻo e Fakamaauʻanga ko ia ʻoku totonu ke ne fakamaauʻi ʻa e meʻa ko ia.
+~(Fakatonutonu ʻe he Lao 8 ʻo e 1972.)
+11. ʻE ʻikai fakamaauʻi ha tokotaha pe fekau ke hopo ia ʻi ha fakamaauʻanga pe tautea ia ʻi he ʻene taʻe hopo kapau ʻoku ʻikai tomuʻa ʻatu kiate ia ʻa e tohi fakaʻilo (tuku kehe kapau ko e fakaʻilo ʻo ha Minisita etc. (impeach) pe ko ha taha ʻoku ne fai ha maumau lao siʻi ʻoku lava ʻe he fakamaau polisi ke fakamaauʻi mo fakangata pe ha taha ʻoku taʻe fakaʻapaʻapa ki he fakamaauʻanga lolotonga ʻoku fai ʻa e fakamaau). Pea ko e tohi ko ia ʻe fakamatala mahino ʻa e ngaahi meʻa ʻoku kau kiate ia pea ko ia ʻoku fakamaauʻi ai ia. Pea ʻi he fakamaauʻi ia ʻe ʻomi hono kau fakahalaia ki hono ʻao ʻi he fakamaauʻanga ngata pe ʻo ka ʻoku hangē ko e lao pea te ne fanongo ki heʻenau fakamatala pea ʻe ngofua ke fai ʻe ia ʻa e ngaahi fehuʻi kiate kinautolu pea ke ʻomi ʻene kau fakamoʻoni ʻaʻana pea ke lea mo fakamatala ʻe ia koeʻuhi ko e ngaahi meʻa ʻoku kau kiate ia. Kae ʻilonga ha taha kuo fakaʻilo ko e hia ʻe fakamaauʻi ia ʻaki ʻa e kau sula kapau te ne loto ki ai pea ʻe ʻikai ueʻi ʻa e lao ni ʻo taʻengata. Pea ʻilonga ha moʻua paʻanga lahi ʻe fakamaauʻi foki ia ʻaki ʻa e kau sula pea ʻe ʻi he Fale Alea ke tuʻutuʻuni pe fiha ʻa e paʻanga ʻa hono lahi ʻo e moʻua pea toki ngofua ke fakamaau ʻaki ʻa e sula.
+~(Lao Fika 25 ʻo e 1942, Fakatonutonu ʻe he Lao 13 ʻo e 1982.)
+12. ʻE ʻikai toe fakamaauʻi ha toko taha ʻi hono liunga ua koeʻuhi ko ha meʻa naʻe tomuʻa fakamaauʻi ai ia pe naʻa ne hao ai pe moʻua ai ngata pe ka vete ʻe ha taha ʻene halaia hili hono fakatonuhia ʻi he fakamaauʻanga pea ʻi he ʻi ai pe mo ha kau fakamoʻoni ke fakamoʻoni ki ai.
+13. ʻE ʻikai fakamaauʻi ha taha koeʻuhi ko ha meʻa kehe ka ko ia pe ʻoku tuʻu ʻi he tohi fekau hiamatea tohi fakaʻilo (writ or warrant) ʻa e meʻa tonu kuo ʻomi ai ia ke fakamaauʻi:
+Ka ʻi he ha—
+(a) ʻoku ʻikai ha fakamoʻoni ke fakamoʻoni kuo ne fai ʻa e hia ko ia ka ʻoku ha mei he ngaahi fakamatala naʻa ne feinga ke fai ʻe ngofua ke fakahalaia ʻa e fakaʻiloa ʻi he ʻene feinga ko ia pea ʻe tautea ia ʻo fakafeʻunga; pea
+(b) ka fakaʻilo ha taha ʻi he ʻene feinga ke fai ha hia ka ʻoku ha mei he ngaahi fakamatala naʻa ne fai ʻa e hia ko ia ʻe ngofua ke fakahalaia ʻa e fakaʻiloa ʻi he ʻene feinga; pea
+(c) ʻi he hopo ha taha koeʻuhi ko ʻene kākaaʻi ha paʻanga ʻe ngofua ki he kau sula ke fakahalaia ʻa e fakaʻiloa ko ia ʻi he kaihaʻa pea ka hopo ha taha ʻi he ʻene kaihaʻa ʻe ngofua ki he kau sula ke fakahalaia ʻa e fakaʻiloa ʻi he ʻene kākaaʻi.
+~(Lao Fika 10 ʻo e 1918, Fakatonutonu ʻe he Lao 18 ʻo e 1981.)
+14. ʻE ʻikai ʻaupito fakamanaʻi ha taha ke ne fakahalaia ia ʻe ia pea ʻe ʻikai toʻo mei ha taha ʻene moʻui pe ko ʻene koloa pe ko ʻene tauʻataina ka ʻo hangē ʻoku tuʻu ʻi he lao.
+15. ʻE ʻikai siʻi ngofua ke fakamaauʻi ʻe ha fakamaau pe fakamaau polisi pe ʻe ha sula ha meʻa ʻoku kau ki honau kainga pe ke fakahalaia pe fakamoʻoni: Pea ʻe ʻikai siʻi ʻaupito ngofua ke kau ʻi he fakamaauʻi ʻe ha fakamaau pe fakamaau polisi ʻi ha meʻa ʻoku kau kiate ia. Pea ʻe tapu ʻaupito ki ha fakamaau pe fakamaau polisi pe ha tangata sula ke ne tali ha meʻaʻofa pe ko e paʻanga pe ha meʻa kehe mei ha taha ʻoku teu ke fakamaauʻi pe mei ha taha ʻo hono kainga kae nofo ʻataa pe ʻa e kau fakamaau kau fakamaau polisi mo e kau sula kotoa pe ke ʻoua ʻaupito te nau fai fakakainga pe fakakauvaka ʻenau ngaue.
+16. ʻOku tapu ke hu fakamalohi ki he fale pe ko e ʻapi ʻo ha taha ke kumi ha meʻa pe ala kiate ia pe ko ʻene koloa pe ha meʻa ʻe taha ʻaʻana ngata pe ʻo ka ʻoku hangē ko e lao: Pea kapau ʻoku ʻi ai ha taha ʻoku ʻi ai ʻene koloa pe ko ʻene meʻa kuo mole pea ʻoku tui kuo fakafufū ia ʻi ha potu pe ko e fale pe ko e ʻapi ʻe ngofua ki he fakamaau polisi ʻi he ʻene fuakava ʻoku ne mahalo kuo fakafufū ia ʻi ha potu mo ʻene fakamatala totonu foki ki he anga ʻo e koloa kuo fakafufū mo e potu ʻoku ne mahalo kuo fakafufū ai ke ne ʻatu ha tohi fekau ki he kau polisi ke nau ʻalu ʻo kumi ʻa e koloa ko ia ʻo hangē ko e fuakava naʻe fai.
+~(Fakatonutonu ʻe he Lao 7 ʻo e 1967.)
+17. ʻE fai ʻe he Tuʻi ʻene pule koeʻuhi ko hono kakai kotoa pe ʻe ʻikai fai ko e meʻa ke koloaʻia pe leleiʻia ha toko taha pe ha famili ʻe taha pe ha faʻahinga ʻe taha taʻe filifilimanako ka koeʻuhi ke lelei mo monuʻia ʻa e kakai kotoa pe ʻo hono Puleʻanga.
+18. ʻOku totonu ke ʻamanaki ʻe he kakai kotoa pe ʻe maluʻi ʻe he Puleʻanga ʻenau moʻui mo honau tauʻataina mo ʻenau koloa. Pea ko ia ʻoku totonu foki ke tokoni mo tukuhau ʻe he kakai kotoa pe ki he Puleʻanga ʻo hange ko e lao. Pea kapau ʻe fai ha tau ʻi he fonua ni pea toʻo ʻe he Puleʻanga ʻa e koloa pe ha meʻa mei ha taha ʻe totongi ʻe he Puleʻanga kiate ia ʻo hangē ʻoku totonu. Pea ka tuʻutuʻuni ʻe he Fale Alea ke toʻo mei ha taha pe ha niʻihi honau ʻapi pe ko e konga ʻo honau ʻapi pe ko honau fale ko e meʻa ke ngaohi ʻa e ngaahi hala ʻo e Puleʻanga pe ha ngaue ʻe ʻaonga ki he Puleʻanga ʻe totongi ʻe he Puleʻanga ʻa ia ʻoku totonu.
+~(Lao Fika 19 ʻo e 1927.)
+19. (a) Kuo pau he ʻikai ha paʻanga ʻe totongi atu mei he Fale Paʻanga pea he ʻikai ha no pea he ʻikai ke fakahoko ha ngaahi moʻua ʻe he Puleʻanga ka ʻe toki fai ʻaki pe ia ha tomuʻa fakaha loto ʻa e Fale Alea, tuku kehe ʻi he ngaahi meʻa ko eni:
+(i) ʻI he meʻa ʻa ia kuo ʻi ai ha Lao kuo fakahoko totonu ʻe he Fale Alea ʻo foaki ai e mafai ke totongi atu ha paʻanga pe no pe fakahoko ha ngaahi moʻua, pea ʻe ngofua leva ke totongi atu ha paʻanga, pe fai ha no pe fakahoko ha ngaahi moʻua ʻo fakatatau ki he ngaahi tuʻutuʻuni ʻa e Lao ko ia; pea
+(ii) ʻI he ngaahi meʻa kau ki ha tau pe angatuʻu pe mahaki fakatuʻutamaki fakafonua pe ha meʻa tatau ʻe hoko fakatuʻungaʻa, pea ʻe ngofua leva ke fai ia ʻe he Tauhi Paʻanga ʻi he loto ki ai ʻa e Kapineti, pea kuo pau ke ui leva ʻi he taimi ko ia ʻe he Tuʻi ke fakataha ʻa e Fale Alea pea kuo pau ke fakaha ai ʻe he Tauhi Paʻanga ʻa e ngaahi tuʻunga ʻo e fakamole mo e lahi ʻo e paʻanga.
+(b) Ko e Tauhi Paʻanga, ʻi he loto ki ai ʻa e Fakataha Tokoni, kuo pau ke ne maʻu e mafai ke fakalahi pe fakasiʻisiʻi ʻa e ngaahi tukuhau mo e/pe ngaahi totongi tute pea kuo pau ke ne maʻu e mafai ke fokotuʻu ha ngaahi tukuhau foʻou mo e/pe ngaahi totongi tute pea ko e ngaahi fakalahi pe fakasiʻisiʻi pe ngaahi tukuhau foʻou pe ngaahi tute pehē kotoa pe kuo pau ke pulusi ia ʻi he Kasete pea kuo pau ke ʻave ia ki he ʻao ʻo e fakataha Fale Alea hoko mai, pea kuo pau ke mafai kakato pea kuo pau ke hoko atu pe hono ngaueʻaki mei he ʻaho ʻo hono pulusi ʻi he Kasete kae ʻoua kuo tamateʻi ia ʻe he Fale Alea pe ʻe he Tauhi Paʻanga ʻi he loto ki ai ʻa e Fakataha Tokoni.
+~(Fetongi ʻe he Lao 14 ʻo e 1972.)
+20. ʻE tapu ʻaupito ke fokotuʻu ʻa e ngaahi lao koeʻuhi ko ha meʻa kuo fai (retrospective laws) ʻi he meʻa ʻa ia ʻe fakasiʻisiʻi pe toʻo mei ai pe liliu ʻa e ngaahi ngofua ʻa ia ʻoku lolotonga ngaueʻaki ʻi he taimi ʻa ia ʻe fakahoko ai ha lao.
+~(Lao Fika 35 ʻo e 1912.)
+21. ʻE talangofua ʻa e kau tau kotoa pe ki he lao ʻo e fonua pe ko e kau Kaʻate (Guards) pe ko e kau tauhi meʻafana fonua (Artillery) pe ko e kau tau lau taimi (Militia) ʻo hangē ʻoku tuʻu ʻi hono uofulu ma ua ʻo e kupu pea kapau ʻe maumauʻi ʻe honau toko taha ʻa e lao ʻo e fonua ʻe fakamaau ia ʻi he ngaahi fakamaauʻanga ʻo e fonua ʻo hangē ko e kakai kotoa pe pea ʻe tapu ke vahe ʻe he ʻeikitau ʻa e kau tau ke nofo ʻi he ʻapi ʻo ha taha ke nau tauhi ia ngata pe ka fai ha tau pea ka pehē ʻe vahe ʻo hangē ʻe tuʻutuʻuni ki ai ʻe he Fale Alea.
+22. Neongo ʻoku ʻikai tukuhau ʻa e kau Kaʻate ʻe ngofua ke nau kau ʻi he fili ha kau fakafofonga ki he Fale Alea ʻo hangē ko e tuʻutuʻuni ʻo e Tohi Konisitutone ni. Pea ʻoku ngofua ki he Tuʻi kapau ʻoku ne finangalo ki ai ʻilonga ha tangata tukuhau ʻe ngofua ke fekau kiate ia ke ne haʻu ʻo kau ʻi he kau tau fakavahefonua koeʻuhi ko e ako pe ko ha ʻaho katoanga pea ka ʻi ai ha tau ʻoku fai ʻilonga ha taha ʻoku lava ke fua ha mahafu tau ʻe ngofua foki ke fekau ke ne haʻu ʻo kau ʻi he kau tau pea ke fokotuʻu ʻa e tuʻutuʻuni mo e ngaahi lao ke puleʻi mo tauhi ʻa e kau tau.
+23. ʻE tapu ki ha taha ʻa ia, koeʻuhi ko haʻane moʻua ʻi ha hia ʻoku tauteaʻaki ʻa e nofo pōpula ʻo lahi hake ʻi he taʻu ʻe ua, ke ne maʻu ha tuʻunga ʻi he Puleʻanga pe ko e tuʻunga maʻu totongi pe ha tuʻunga fakaʻapaʻapa pea ʻe tapu ke ne kau ʻi he fili pe fili ia ko ha fakafofonga ʻo e Fale Alea kae ʻoua kuo ne maʻu mei he Tuʻi ha fakamolemole fakataha mo ha fakahā mamafa kuo fakaʻata ia mei he ngaahi tapu ne hilifaki kiate ia ʻe he ngaahi tuʻutuʻuni ʻo e kupu ni.
+~(Lao Fika 8 ʻo e 1961.)
+24. ʻE ʻikai ngofua ki ha taha ʻoku maʻu tuʻunga ʻi he Puleʻanga pe ko e tuʻunga totongi pe ʻikai ke ne maʻu ha tuʻunga pe maʻu totongi mei ha Puleʻanga kehe ʻi he teʻeki fakangofua pehē kiate ia ʻe he Tuʻi. Pea ʻe ʻikai ngofua ki ha taha ʻoku maʻu tuʻunga totongi ʻi he Puleʻanga ke ne fai fakatau pe ngaue ki ha taha kehe, tuku kehe ʻi he loto ki ai ki muʻa ʻa e Kapineti.
+~(Fakatonutonu ʻe he Lao 28 ʻo e 1978.)
+25. TAMATEʻI
+~(Lao 28 ʻo e 1978.)
+26. TAMATEʻI
+~(Lao 28 ʻo e 1978.)
+27. ʻE ʻikai ha taha ʻe ngofua ke hoko ko e ʻea ki ha tofiʻa pe ha hingoa kae ʻoua kuo kakato hono uofulu mā taha taʻu, tuku kehe ʻa kinautolu ʻi he fāmili ʻo e Tuʻi ʻa ia kuo pau ke lau kuo nau aʻu ki he taʻu fakalao ʻi he taʻu ʻe hongofulu-mā-valu.
+~(Fetongi ʻe he Lao 28 ʻo e 1978.)
+28. ʻE kau ʻa e tangata Tonga kotoa pe ʻa ia ʻoku kakato honau taʻu ʻe uofulu ma taha pea ʻoku nau poto ʻi he tohi nima mo e laukonga pea ʻoku teʻeki ai fakatapui ʻo hangē ko e uofulu ma tolu ʻo e Konisitutone ni ʻi he fakamaau faka-sula pea ʻe tohi tuʻo taha pe ʻi he taʻu kotoa pe ʻa e hingoa ʻo e kakai kotoa pe ʻa ia ʻe kau ʻi he sula pea ka ʻi ai ha taha te ne liʻaki hono lakanga ko e sula ʻe moʻua ia ʻo hangē ʻe tuʻutuʻuni ʻe he Fale Alea. Ka ʻe ʻatā mei he kupu ni ʻa e houʻeiki ʻo e Fale Alea mo e kau faifekau mo e kau faifekau tokoni mo e kau failautohi mo e kau kolisi mo e kau ngaue ʻa e Puleʻanga mo e kau kaʻate mo e kau tauhi meʻafana fonua mo e kau ngaue kotoa pe ʻo e Puleʻanga.
+~(Fakatonutonu ʻe he Lao 8 ʻo e 1977.)
+29. ʻE ngofua ki ha taha muli hili ʻene nofo ʻi he Puleʻanga ʻi he taʻu ʻe nima pe lahi hake ʻi he finangalo ki ai ʻe he Tuʻi ke fai ʻa e fuakava feliliuʻaki kakai pea maʻu ʻa e ngaahi Tohi Liliu kakai pea ʻe maʻu ʻe he kakai kotoa pe ʻa ia kuo feliliuʻaki pehē ʻa e ngaahi ngofua mo e tauʻataina ʻo hangē ko e kakai faʻeleʻi ko e Tonga ka ʻe ʻikai ngofua ke nau maʻu ʻa e ngaahi ʻapi tukuhau tukufakaholo.
+~(Lao 35 ʻo e 1912, Fakatonutonu ʻe he Lao 28 ʻo e 1978.)
+@KONGA II.—KO E TOHI ʻO E ANGA ʻO E PULE ʻO E FONUA NI
+30. Ko e anga ʻa hono fai ʻo e Pule ʻo e Fonua ni ʻoku Vahe tolu—
+1. Ko e Tuʻi, Fakataha Tokoni mo e Kapineti (Ko e kau Minisita).
+2. Ko e Fale Alea;
+3. Ko e Fakamaauʻanga.
+31. Ko e anga ʻo e fai ʻa e Pule ʻo e Fonua ni ko e Pule Faka-Konisitutone ʻe he ʻEne ʻAfio ko e Tuʻi ko Taufaʻahau Tupou IV mo hono ngaahi ʻea mo kinautolu ʻe hoko kiate ia.
+32. ʻOku maʻu ʻa e Kalauni mo e Nofoʻanga Faka-Tuʻi ʻo e Puleʻanga ni ʻe he ʻEne ʻAfio ko Kingi Siaosi Tupou I pea ʻoku fakapapau ni ʻe maʻu ʻe ia pea mo ia naʻe tupu ʻiate ia ʻa Tevita ʻUnga pea mo ia naʻe tupu ai ʻa Uelingatoni Ngu mo kinautolu ʻe tupu ʻiate Ia ko ʻene fānau mali pea ka hala ia ʻo ʻikai ha hako tupu mali ʻo Uelingatoni Ngu ʻe hoko ʻo hangē ko e lao ʻo e hokohoko ni: Pea ko ʻeni ʻa e anga ʻo e hokohoko ʻe ngofua ke kau ʻi he hokohoko ni ʻa e fanau tupu mali pe pea ʻe hoko ki he tamasiʻi tangata mo e ngaahi ʻea ʻo hono sino pea ka hala ia ʻo ʻikai hano hako ʻe hoko ki hono ua ʻo e tamasiʻi tangata mo e ngaahi ʻea ʻo hono sino pea fai pehē kae ʻoua kuo ʻosi ʻa e fānau tangata pea ka ʻikai ha tamasiʻi tangata ʻe hoko ki he ʻuluaki tamasiʻi fefine mo e ngaahi ʻea ʻo hono sino pea ka hala ia ʻo ʻikai hano hako ʻe hoko ki hono ua ʻo e tamasiʻi fefine mo e ngaahi ʻea ʻo hono sino pea fai pehē pe kae ʻoua kuo ʻosi ʻa e fānau fefine. Pea ka ʻikai ha taha ʻiate kinautolu ʻo Tevita ʻUnga ko e fanau mali hoko totonu ke hoko ki he Kalauni ʻo e Tuʻi ʻo Tonga ʻe hoko kia Uiliami Tungi pe ko hono ngaahi ʻea totonu ʻa ia ʻoku tupu ʻi hono sino ko e fānau mali pea mo e ngaahi ʻea ʻoku tupu ʻiate kinautolu foki. Pea ka ʻikai ha ʻea totonu ʻe fakanofo ʻe he Tuʻi ʻa hono ʻea kapau ʻoku loto ki ai ʻa e Houʻeiki Nopele (ka ʻoku ʻikai kau ai ʻa e kau fakafofonga ʻo e kakai) pea ʻe fakahāhā ko e ʻea ia ki he Kalauni ʻi he kei lakoifie ʻa e Tuʻi. Pea ka faifai pea ʻikai ha ʻea mo e hoko totonu ki he Kalauni ha taha kuo fakahāhā ʻo hangē ko e tuʻutuʻuni ni ʻe fakataha leva ʻe he Palemia pea ka mamaʻo ia ʻe ʻi he Kapineti (ko e kau Minisita) ʻa e Houʻeiki Nopele ʻo e Fale Alea (pea ʻe ʻikai kau ai ʻa e kau fakafofonga ʻo e kakai) pea ka fakataha ʻe fili ʻe he houʻeiki Nopeie ʻo e Fale Alea ʻaki ʻa e paloti ha taha ʻo e Houʻeiki ʻa ia ʻoku nau loto ki ai ke hoko ko e Tuʻi pea ʻe hoko ia ko e kamataʻanga ʻo e Haʻa Tuʻi foʻou pea ʻe maʻu ʻe hono ngaahi ʻea ʻoku tupu ʻiate ia ʻi hono sino ko e fānau mali ʻa e Kalauni ʻo hangē ko e lao ni pea ka faifai pea ʻikai ha hoko ʻiate kinautolu ʻo hangē ko e lao ni ʻe toe fakataha ʻe he Palemia pea ka mamaʻo ia ʻe ʻi he Kapineti mo e Houʻeiki Nopele ʻo e Fale Alea ʻo hangē ko e tuʻutuʻuni ni pea te nau toe fili ha taha ke hoko ki he Kalauni ko e kamataʻanga ʻo e Haʻa Tuʻi foʻou pea ʻe fai pehē ai pe ʻo hangē ko e lao ni ʻo lauikuonga.
+33. (1) ʻE ʻikai siʻi ngofua ki ha taha ʻo e famili ʻo e Tuʻi ha taha ʻe faifai pea ngali hoko ki he Kalauni ke mali mo ha taha ʻoku ʻikai loto ki ai ʻa e Tuʻi. Pea ka fai ha mali pehē ʻe ʻikai lau ko e mali fakalao* ia pea ʻe ngofua ki he Tuʻi ke liliu ʻa e totonu ʻo e tokotaha ko ia ke ʻoua ʻaupito naʻa hoko ia ki he Kalauni ʻo Tonga† pe ko hono hako. Pea ka fai ia ʻe maʻu ia ʻe ia ʻoku hoko ki he tokotaha ko ia pea lau ko e ʻea ia pea ko e talangataʻa ʻe lau ia ʻo hangē kuo mate.
+(2) Ko e kupuʻi lea ko “ha taha ʻe faifai pea ngali hoko ki he kalauni” ʻi he kupusiʻi fakaʻosi kimuʻa angé, kuo pau ke fakaʻuhingaʻi ia ke fakakauʻi ai ʻa kinautolu kotoa pē kuo fanauʻi ʻi he mali fakalao pea ʻoku fehokotaki taʻataʻa mo e Tuʻi ʻi he hohoko ʻo e hako tukufakaholo, pe hako ofi tahá ka he ʻikai ke lahi hake ʻi he toko uofulu hono mamaʻo ʻi he fakahokohoko mei he Tuʻi.
+~(Fakahu ʻe he Lao 3 ʻo e 1971.)
+@FN * Vakai: K. Fika 12/69 mo e Lao 4 ʻo e 1970 kau kia Mele Siuʻilikutapu.
+@FN K. Fika 133/80 mo e Lao 7 ʻo e 1980 kau kia Fatafehi ʻAlaivahamamaʻo Tukuʻaho.
+@FN † Vakai ki he Fanongonongo ʻi he peesi S-2 ʻo e Lao Fakalahi ki he Konisitutone.
+34. ʻE fai ʻa e fuakava ni ʻe kinautolu kotoa pe ʻe hoko ki he Kalauni—
+“ʻOku ou fuakava ʻi he ʻao ʻo e ʻOtua Mafimafi ke tauhi haohaoa ʻa e Konisitutone ʻo Tonga pea ke fai ʻeku pule ʻo fakatatau mo e ngaahi lao ʻo ia.”
+35. ʻE ʻikai ʻaupito hoko ki he Kalauni ʻo Tonga ha taha kuo moʻua ʻi he hiamatea pe ha taha ʻoku vale pe faha.
+36. Ko e Tuʻi ko e ʻEiki Pule Tau Lahi pe ko e tau ʻi ʻuta pe tahi. Pea ʻoku ʻiate ia ke ne fakanofo ʻa e kau ʻofisa kotoa pe mo tuʻutuʻuni ʻa e akoʻi mo e anga ʻo e kau tau pea puleʻi ʻo hangē ʻoku ne ʻafioʻi ʻe ʻaonga ki he fonua ka ʻe ʻikai ngofua ke fai ha tau ʻe he Tuʻi ʻi he taʻe loto ki ai ʻa e Fale Alea.
+37. ʻE ngofua ki he Tuʻi ʻi he loto ki ai ʻa e Fakataha Tokoni ke fakamolemoleʻi ʻa e kakai ʻoku nau halaia ʻi ha hia pe ke fakamolemoleʻi pē fakasiʻisiʻi ha tautea, kuo hilifaki ʻe ha fakamaauʻanga koeʻuhi ko ha maumauʻi ʻo e laó:
+~(Fakatonutonu ʻe he Lao 13 ʻo e 1966.*)
+@FN * Naʻe teʻeki ngaueʻaki ʻa e Lao Fakatonutonu ʻi he ʻaho 31 Tisema 1988.
+Ka ko e meʻa ʻi he halaia ha taha ʻi he ʻene pule kovi ʻo hangē ko hono nimangofulu ma taha ʻo e kupu. ʻOku ʻikai ʻaupito ngofua ke fakamolemoleʻi ia.
+38. ʻOku ngofua ki he Tuʻi ke fakatahaʻi ʻa e Fale Alea ʻi ha taimi pe pea ʻoku ngofua kiate ia ke fakangata ʻa e fakataha ʻo hangē ʻoku ne finangalo ki ai mo fekau ke toe fili ha kau fakafofonga ʻo e kau nopele mo e kakai ke nau hu ki he Fale Alea. Ka ʻe ʻikai ngofua ke nofo ʻa e Puleʻanga taʻe ha Fale Alea ʻo fuoloa ange ʻi he taʻu ʻe taha. Kuo pau ke fakataha maʻu pe ʻa e Fale Alea ʻi Nukuʻalofa pea ʻe tapu ʻaupito ke nau fakataha ʻi ha potu kehe ngata pe ʻi he taimi tau.
+~(Lao Fika 1 ʻo e 1914.)
+39. ʻE ngofua ki he Tuʻi ke fai ʻa e ngaahi talite mo e ngaahi Puleʻanga Muli ka ʻoku ʻikai ngofua ke ne fai ʻa e ngaahi talite ʻoku fai kehe mo e ngaahi lao ʻo e Puleʻanga ni. ʻE ʻikai ngofua ki he Tuʻi ke ueʻi ʻa e tute taʻe loto ki ai ʻa e Fale Alea. ʻOku ngofua ki he Tuʻi ke fakanofo ʻene kau fakafofonga ki he ngaahi puleʻanga ʻo hangē ko e ngaahi anga ʻo e ngaahi Puleʻanga.
+40. ʻE tali ʻe he Tuʻi ʻa e kau Fakafofonga (Foreign Ministers) ʻo e ngaahi Puleʻanga pea ʻoku ngofua kiate ia ke folofola ki he Fale Alea ʻaki ʻene tohi ʻa e ngaahi meʻa ʻoku kau ki he Puleʻanga pea mo e ngaahi meʻa ʻoku finangalo ke nau tokanga mo alea ki ai.
+41. Ko e Tuʻi ko e Pule ʻo e kau Nopele mo e kakai kotoa pe. ʻOku toputapu ʻa e sino ʻo e Tuʻi. ʻOku ʻiate ia ʻa hono puleʻi ʻo e fonua ka ʻoku ʻi he ʻene kau Minisita ʻa hono fai ʻa e ngaue ʻo e fonua (responsible). Neongo ʻe fokotuʻu ʻe he Fale Alea ʻa e ngaahi lao ʻe ʻikai ke hoko kae ʻoua kuo ʻai ki ai ʻe he Tuʻi hono huafa.
+42. Ka hala ʻa e Tuʻi pea kuo teʻeki kakato ʻa e taʻu ʻe hongofulu ma valu ʻa hono ʻea ʻe fakanofo ha Pilinisi Pule (Prince Regent) ʻo hangē ko hono fangofulu ma tolu ʻo e kupu.
+43. Ka fie folau ʻa e Tuʻi ki ha fonua ki muli ʻe ngofua ke ne fakanofo ha Pilinisi Pule (Prince Regent) ke fai ʻa e ngaue Faka-Puleʻanga lolotonga ʻoku ne folau. Pea kapau ʻe hala ai ha Tuʻi lolotonga ʻoku kei siʻi hono ʻea ʻi he teʻeki kakato hono taʻu ʻe hongofulu ma valu pea naʻe ʻikai te ne fai ha tohi tuku pe kohai naʻa ne finangalo ke Pilinisi Pule ʻi he kei siʻi hono ʻea ʻe fakataha leva ʻe he Prime Minister pe ko e Kapineti ʻa e Fale Alea (ʻe ʻikai kau ai ʻa e kau fakafofonga ʻo e kakai) pea te nau fili ʻaki ʻa e paloti pe kohai ʻe Pilinisi Pule. Pea ko ia ʻoku nau fili te ne fai ʻa e ngaue Faka-Puleʻanga ʻi he huafa ʻo e Tuʻi kae ʻoua kuo kakato ʻa e ngaahi taʻu ʻo e Pilinisi ko e ʻea.
+44. ʻOku ʻi he Tuʻi pe ke fakanofo ʻa e ngaahi hingoa fakaʻapaʻapa pea ke tuʻutuʻuni mo tufa ʻa e ngaahi fakaʻilonga fakaʻapaʻapa ka ʻoku ʻikai te ne lavaʻi ke liliu ʻa e hingoa ʻo ha tokotaha ʻoku maʻu hingoa tukufakaholo ʻo hangē ko e ngaahi hingoa ʻo e houʻeiki maʻu tofiʻa mo e houʻeiki nopele ʻa kinautolu ʻoku ʻa nautolu ʻa e ngaahi tofiʻa pea mo e hingoa tukufakaholo ʻi he Fale Alea kae ngata pe ʻi he talisone. Pea ka fakamaauʻi ha taha ʻi he talisone pea ʻilo ʻoku moʻoni ʻoku ʻi he Tuʻi ke fakanofo ha taha ʻo e famili ko ia ke hoko ki he hingoa mo e tofiʻa ʻo ia kuo moʻua pehē.
+45. ʻOku ʻi he Tuʻi ʻi he loto ki ai ʻa ʻene Kapineti ke tuʻutuʻuni ko e paʻanga fe ʻoku ngofua ʻi he Puleʻanga ni pea ke tuʻutuʻuni mo pule ki hono tuki ʻo e ngaahi paʻanga totonu ʻo e Puleʻanga ni ʻa ia ko e paʻanga fakalao ia.
+46. Ka fai ha tau ʻi he fonua ni pe tau ʻa e fonua ni mo ha fonua ʻe ngofua ki he Tuʻi ke fokotuʻu ʻa e lao fakakautau (martial law) ki ha konga ʻo e fonua pe ki he fonua katoa.
+47. ʻE ʻikai ueʻi ʻa e Fuka ʻo Tonga (ko e fuka ʻo Kingi Siaosi) ʻo taʻengata ka ʻe tuʻu maʻu pe ia ko e fuka ʻo e Puleʻanga pea mo e Fuka faka-Tuʻi (royal ensign) ko e fuka ʻo e Haʻa Tuʻi ʻo Tonga ʻo lauikuonga.
+48. Ko e ngaahi tofiʻa fakamatapule ʻo e Tuʻi mo e ngaahi koloa ʻa e Tuʻi ʻoku ʻaʻana pe ke ne faʻiteliha ki ai. ʻE ʻikai ala ki ai ʻa e Puleʻanga pe toʻo ia ʻi ha moʻua Faka-Puleʻanga. Ka ko e ngaahi fale ʻe langa ʻe he Puleʻanga maʻana mo e tofiʻa ʻe vahe kiate ia faka-Tuʻi ʻe tukufakaholo ia ko e koloa mo e tofiʻa ʻo e Haʻa Tuʻi.
+49. ʻE tapu ke fakamaauʻi ʻa e Tuʻi ʻi ha fakamaauʻanga ko e meʻa ʻi ha moʻua taʻe ʻi he loto ki ai ʻa e Kapineti.
+@SUB Ko e Fakataha Tokoni
+50. ʻE fakanofo ʻe he Tuʻi ʻa e Fakataha Tokoni ko e tokoni kiate ia ʻi he ʻene ngaue mo e ngaahi meʻa lalahi mo mamafa. ʻE kau ki he Fakataha Tokoni ʻa e Kapineti ʻo hangē ko hono nimangofulu ma taha ʻo e kupu pea mo e Houʻeiki Kovana ʻo hangē ko hono nimangofulu ma fa ʻo e kupu pea mo ha niʻihi ʻa ia ʻe finangalo ki ai ʻa e Tuʻi ke fekau ke nau kau ai. <i>Pea ka ʻi ai ha meʻa pea kuo ʻosi hono fakamaauʻi ʻi he Fakamaauʻanga Lahi ʻe ngofua ki ha faʻahi ke tangi ki he Fakataha Tokoni ʻa ia ʻe toe fakamaauʻi ai pea ko ia ko e fakamaauʻanga fakaʻosi ia ka ʻe ʻikai ngofua ki he Fakataha Tokoni ke toe fakamaauʻi ha hiamatea ka ke tokoni pe ki he Tuʻi ʻi he fakatonutonu mo e fakasiʻisiʻi ʻo ha tautea.</i>* Pea ʻilonga ha Lao ʻe fokotuʻu ʻe he Tuʻi mo e Fakataha Tokoni ʻe ʻikai hoko kae ʻoua kuo tohi ʻe he Minisita hono hingoa ki ai ʻa ia ʻoku kau ki he ʻene potungaue ʻa e Lao ko ia pea ka hala ʻa e Lao ko ia ko ia pe ʻe moʻua ai pea ka fai ʻa e Fale Alea ʻe ʻi he Fale Alea ke fakapapau ki he ngaahi Lao ko ia ke kau mo hoko ko e lao ʻo e Puleʻanga pe veteki.
+~(Lao Fika 25 ʻo e 1942; Fetongi ʻe he Lao 13/1966.**)
+@FN * Ko e setesi ko eni ʻoku paaki ʻi he mataʻitohi fakaʻitali ʻe hoko ia ko e konga ʻo e kupu 50 kae ʻoua kuo ngaueʻaki ʻa e Lao 13 ʻo e 1966.
+@FN ** Naʻe teʻeki ngaueʻaki ʻa e Lao Fakaangaanga ʻi he ʻaho 31 Tisema, 1988.
+@SUB Ko e Kapineti
+51. Ko e Kapineti pe ko e kau minisita ʻa e Tuʻi ko e Palemia, Minisita ki Muli, mo e Minisita ʻo e Fonua mo e Minisita ʻo e Polisi pea mo ha kau minisita ʻe fakanofo ʻe he ʻEne ʻAfio. Pea ʻe ʻi he Tuʻi ke fakanofo ʻa e kau minisita pea te nau maʻu ʻa e tuʻunga ko ia lolotonga ʻoku finangalo ki ai ʻa e Tuʻi pe fakatatau mo e taimi te ne tuʻutuʻuni ʻi he ʻenau ngaahi tohi fakanofo pea ʻe ngofua ke maʻu ʻe ha minisita ʻe taha ha lakanga loua pe lahi hake. Pea ʻe ngofua ke fakamaauʻi (impeach) ʻa e kau minisita ʻe he Fale Alea kapau ʻoku ʻikai hoa mo e lao ʻenau ngaue. Pea ʻe kau ʻa e kau minisita ki he Fakataha Tokoni pea te nau hu ki he Fale Alea ʻo hangē ko e houʻeiki nopele ʻo e Fale Alea. ʻE fai ʻe he minisita taki taha ha tohi ʻi he taʻu kotoa pe ko e fakamatala ki he Tuʻi ʻa e anga ʻo ʻenau potungaue pea ko e tohi ko ia ʻe ʻatu ʻe he Tuʻi ki he Fale Alea ʻo ka fai ʻenau fakataha pea kapau ʻoku fie ʻilo ʻe he Fale Alea ha meʻa ʻoku kau ki he potungaue ʻo ha minisita ʻe taha te ne tali ʻa e ngaahi fehuʻi ʻe fai ʻe he Fale Alea mo fakamatala ʻa e ngaahi meʻa ʻoku kau ki he ʻene potungaue.
+~(Lao Fika 25 ʻo e 1942; Fakatonutonu ʻe he Lao 4 ʻo e 1979.)
+52. ʻE maʻu ʻe he houʻeiki Kapineti taki taha ha fale ʻofisi ʻi Nukuʻalofa ko e kolomuʻa ʻo e Puleʻanga pea ʻe ʻiate ia ke vakai ki he anga ʻo e ngaue ʻo e kau ngaue kotoa pe ʻoku kau ki he ʻene potungaue. Pea ʻe langa pe no ʻe he Puleʻanga ʻa e ngaahi fale ʻofisi ʻe lelei mo taau mo e ngaue ʻa e kau minisita taki taha.
+53. Pea ka fakataha ʻa e Fale Alea ʻe ʻatu ʻe he Minisita Tauhi Paʻanga koeʻuhi ko e Kapineti ha tohi fakamatala ki he anga ʻo e tauhi ʻa e paʻanga kotoa pe ʻa hono hu mai mo e hu atu ʻi he taʻu ko e pe talu mei he Fakataha Alea ʻe taha mo e anga ʻo ʻene hu mai mo hu ki tuʻa.
+54. ʻE fakanofo ʻe he Tuʻi ʻi he loto ki ai ʻa e Kapineti ʻa e Kovana ki Haʻapai mo Vavaʻu. Pea ʻe hu ʻa e ongo Kovana ko e meʻa ʻi hona tuʻunga ki he Fakataha Alea pea te na kau ʻi he Fakataha Tokoni lolotonga ʻoku na maʻu ʻa e tuʻunga ʻo e Kovana. Pea te na Kovana pe lolotonga ʻoku finangalo ki ai ʻa e Tuʻi.
+55. ʻE tapu ke tuʻutuʻuni ʻe ha Kovana ha lao ka ko ʻene ngaue ke vakai pe ʻoku fai ʻe he potu fonua ʻoku ne nofo ki ai ʻo hange ko e lao. Ka hala ʻa e pule ʻa ha Kovana ʻoku ngofua ke fakaʻilo mo fakamaauʻi (impeach) ia ʻi he Fale Alea.
+@SUB Ko e Fale Alea
+56. ʻOku ʻi he Tuʻi mo e Fale Alea ke fokotuʻu ʻa e ngaahi lao, pea ʻe nofo fakataha ʻa e houʻeiki nopele mo e kau fakafofonga ʻo e kakai ʻi he fale pe taha. Pea ʻilonga ha meʻa ʻoku loto ki ai ʻa e Fale Alea pea ka lau mo hiki nima tuʻo tolu honau toko lahi ki ai ʻe toki ʻave ia ki he Tuʻi ke ne ʻafioʻi pea kapau te ne finangalo ki ai pea ʻai ki ai ʻa hono huafa ʻe hoko leva ko e lao. ʻE lau ko e hiki nima ʻa e hiki nima pe ko e tuʻu ʻo mavahevahe ʻilonga pe ko e lau ngutu “Ko ē” pe “ʻIkai.”
+~(Lao Fika 1 ʻo e 1914.)
+57. ʻE ui ʻa e Fale Alea ko e Fale Alea ʻo e Puleʻanga ʻo Tonga.
+58. ʻE fakataha ʻa e Fale Alea ʻo ʻikai siʻi hifo ʻi he mahina ʻe hongofulu ma ua kotoa pe ka ʻe ngofua ke tuʻutuʻuni ke fakataha ʻa e Fale Alea ʻi ha taimi pe.
+~(Lao Fika 1 ʻo e 1914.)
+59. Ko e Fale Alea ko e kau Minisita ʻo e Fakataha Tokoni mo e Kapineti ʻa ia ʻe hu ai ʻo hangē ko e kau nopele ko e kau fakafofonga ʻo e kau nopele pea mo e kau fakafofonga ʻo e kakai.
+~(Lao Fika 1 ʻo e 1914.)
+60. ʻE fili ʻe he kau nopele ʻo e Puleʻanga mei he kau nopele ha toko hiva ko e kau fakafofonga nopele pea ʻe fili ʻe he kakai tukuhau ʻoku ʻatā faka-lao ha toko hiva mei he kakai tukuhau ko e kau fakafofonga kakai. ʻE ʻi he Fale Alea ke tuʻutuʻuni pe ʻe fēfē ʻa hono vahevahe ʻa e kau fakafofonga ki he ngaahi vahefonua.
+~(Lao Fika 1 ʻo e 1914; Fakatonutonu ʻe he Lao 17 ʻo e 1982.)
+61. ʻE fakanofo ʻe he Tuʻi ʻa e Sea ʻo e Fale Alea ka ko e kau ngaue kehe ʻo e Fale Alea ʻe fakanofo ʻe he Fale Alea.
+62. ʻE tuʻutuʻuni ʻe he Fale Alea ki he ngaahi lao foki ʻoku kau ki he ʻenau ngaahi fakataha.
+63. (1) ʻE ʻikai hoko ha taha ki he tuʻunga ʻo e kau nopele ʻo kapau ʻoku ne faha pe vale pe ʻoku fakatapui ʻe hono uofulu ma tolu ʻo e kupu.
+(2) ʻOku ngofua ki he kau nopele kotoa pe ke kau ki he fili ʻi ha fili fakafofonga nopele ʻe fai mo hu ki he Fale Alea kapau kuo fili ia ʻo hangē ko e lao.
+64. Ko e taha Tonga kotoa pe kuo kakato hono taʻu uofulu ma taha ʻa ia ko ha tangata pea ʻoku ʻikai ko ha nopele pea ʻoku ne li tukuhau pe ko ha tangata ia pe ko ha fefine ʻa ia ʻoku ne poto ʻi he laukonga mo e tohinima pea ʻoku ʻikai faha pe vale pea ʻoku ʻikai fakatapui ia ʻe hono uofulu ma tolu ʻo e kupu ʻoku pau ke ngofua ke ne kau ʻi he fili ʻo e kau fakafofonga ʻo e kakai ki he Fale Alea pea ʻi he ʻaho kuo tuʻutuʻuni ke fai ai ʻa e fili kuo pau ke fakaʻatā ia mei hano fakaʻilo koeʻuhi ko ha moʻua.
+~(Lao Fika 15 ʻo e 1951.)
+65. ʻE fai ʻa e fili ʻo e kau fakafofonga ʻo e kakai ʻaki ʻa e pāloti pea ʻilonga ha taha kuo fakangofua ke fili ʻe ngofua ke fili ia ko e fakafofonga, kae kehe kuo pau he ʻikai fili ha taha ʻa ia kuo fai ki ai ha tuʻutuʻuni ʻi ha Fakamaauʻanga ʻi he Puleʻanga ke totongi ha paʻanga kuo tuhuʻi pau ʻa ia ko hono kotoa pe konga ʻo ia ʻoku teʻeki ke totongi pe kuo tuʻutuʻuni ke totongi fakakongokonga ʻa e kotoa pe ha konga ʻo e paʻanga ʻoku teʻeki ke totongi fakakongokonga ko ia ʻi he ʻaho ʻoku ʻoatu ai ʻe he tokotaha ko ia ʻene pepa fili ki he ʻOfisa Faifili:
+Ka ʻe ʻikai ngofua ki ha taha kuo ne maʻu ha tuʻunga vāhenga ʻi he Puleʻanga ke hū ki he Fale Aleá ngata pē ʻa e Kau Minisitā, mo e Kau Kōvana.
+~(Fetongi ʻe he Lao 8 ʻo e 1978.)
+66. Kapau ʻe ʻi ai ha fakamana ʻe fai ʻe ha fakafofonga pe ko ha totongi fakafufū koeʻuhi ke fakalotoʻi ha taha ke fili ia ʻe fakaʻilo ia ki he meʻa ko ia pea ka ʻilo ʻoku moʻoni ʻe fakahifo ʻe he Fale Alea.
+67. ʻE ngofua ki he kau nopele pe ʻo e Fale Alea ke femeʻaʻaki pe hiki nima ki he ngaahi lao ʻoku kau ki he Tuʻi pe ko e Fale ʻAlo pe ko e ngaahi hingoa mo e ngaahi tofiʻa ʻo e kau nopele pea ʻosi hono lau mo hiki nima tuʻo tolu honau toko lahi ʻo e kau nopele ʻo e Fale Alea ʻe ʻave ki he Tuʻi ke ne finangalo ki ai.
+~(Lao Fika 1 ʻo e 1914.)
+68. Kapau ʻe alea ʻa e Fakataha Alea ki ha meʻa mo loto ki ai pea ʻave ia ki he Tuʻi pea ka ʻikai te ne finangalo ki ai ʻe tapu ke toe alea ʻa e Fale Alea ki ai ʻi he taʻu ko ia kae ʻoua kuo nau toe fakataha ʻi he ʻenau fakataha alea ʻe hoko mo ia.
+69. ʻE ngofua ki he Fale Alea ke fakamaau ʻa e anga ʻo e kau fakafofonga ʻo e Fale Alea pea neongo ʻe ʻikai katoa ʻa e Fale Alea ʻe ngofua ki he Fale Alea ke fai ʻa e alea mo fokotuʻu ʻa e ngaahi lao mo e fai ʻa e ngaahi ngaue ʻo kapau ʻoku ʻi ai ʻa e vaeua malie ʻo e kau fakafofonga ʻo e Fale Alea pea kapau ʻoku siʻi hifo ʻi he vaeua malie ʻa e kau fakafofonga ʻo e Fale Alea ʻe tutuku ʻa e Fale Alea ʻo tuku ki ha ʻaho kehe, pea ʻi he ʻenau toe fakataha kapau ʻoku ʻikai te nau tatau mo e vaeua malie ʻe ngofua ki he Tuʻi pe ʻEiki Sea ʻo e Fale Alea ke fekau fakamalohi ke katoa mai ʻa e kau fakafofonga ʻo e Fale Alea pea kapau ʻoku ʻi ai ha niʻihi ʻoku ʻikai te nau haʻu leva ʻe ngofua ke tuʻutuʻuni he Fale Alea hanau tautea ʻi he ʻenau talangataʻa.
+~(Lao Fika 1 ʻo e 1914.)
+70. Ka ʻi ai ha taha te ne lea taʻe fakaʻapaʻapa pe anga taʻe taau ʻi he ʻao ʻo e Fale Alea ʻe ngofua ki he Fale Alea ke fakapopulaʻi ia ʻo aʻu ki he ʻaho ʻe tolungofulu pea kapau lolotonga ʻoku kei fai ʻa e fakataha ʻe tohi ʻe ha taha ha ngaahi meʻa ko e lohiakiʻi ʻo e Fale Alea pe ko e fakamanaʻi honau tokotaha pe ko ʻene koloa pe fakahaofi ha taha kuo fekau ʻe he Fale Alea ke ʻomi ʻe ngofua foki ke fakapopulaʻi ia ʻo aʻu ki he ʻaho ʻe tolungofulu.
+71. Ka fakamaauʻi ha fakafofonga ʻo e kau nopele ʻo e Fale Alea ʻe ʻikai ngofua ke lea pe hiki nima ʻa e kau fakafofonga ʻo e kakai pea ka ʻi ai ha fakafofonga ʻo e kau nopele ʻe fakahifo ʻe he kau nopele ʻo e Fale Alea ʻe ʻi he kau nopele ke fakanofo ha taha ke fetongi ia ʻi he Fale Alea ka ʻe ʻikai mole ai hono hingoa ʻeiki pe ko hono tofiʻa kapau ʻoku ʻikai ko e talisone pe ko e angatuʻu.
+~(Lao Fika 1 ʻo e 1914.)
+72. ʻE tauhi ʻa e tohi ʻo e ngaahi alea ʻo e Fakataha Alea pea ʻe tohi ai ʻa e hiki nima ʻa e kau fakafofonga taki taha ʻi he ngaahi meʻa naʻa nau loto ki ai pea mo e ngaahi meʻa naʻe ʻikai te nau loto ki ai.
+~(Lao Fika 1 ʻo e 1914.)
+73. ʻE ʻikai ngofua ke puke pe fakamaauʻi ha fakafofonga ʻo e Fale Alea lolotonga ʻoku kei fai ʻa e fakataha ngata pe ʻi heʻene fai ha hia ʻoku hopo sula pea ʻe ʻikai ngofua ke fakaʻilo ia koeʻuhi ko ha lea naʻa ne fai pe fakahāhā ʻi he Fale Alea.
+~(Lao Fika 1 ʻo e 1914.)
+74. Ka ʻi ai ha taha ʻo e kau fakafofonga ʻo e Fale Alea ʻoku fie nofo mei he Fale Alea ʻoku ngofua ke ne tohi pehē ki he ʻEiki Sea pea ka fai ha tohi pehē ʻe ngata leva ʻene kau ʻi he Fale Alea.
+~(Lao Fika 1 ʻo e 1914.)
+75. (1) ʻE ngofua ki he kau fakafofonga ʻo e Fale Alea ke fakaʻilo (impeach) ha taha ʻo e Fakataha Tokoni, Minisita, Kovana, pe Fakamaau Lahi koeʻuhi ko ha taha ʻo e ngaahi hia ko ʻeni—
+Maumauʻi ʻo e ngaahi lao pe tuʻutuʻuni ʻo e Fale Alea, pe puleʻi hala, pe taʻe feʻunga, pe maumauʻi pe kakaaʻi ʻo ha koloa ʻa e Puleʻanga, pe fai ha ngaahi meʻa ʻa ia ʻe ngalingali fakatupu ha faingataʻa ʻi he vahaʻa ʻo e fonua ni mo ha fonua kehe.
+~(Lao Fika 1 ʻo e 1914.)
+(2) Kuo pau ke tomuʻa ʻatu ki ha taha kuo fakaʻilo ha tatau ʻi he tohi nima ʻo e ngaahi meʻa ʻoku fakaʻilo ai ia ʻi he ʻaho ʻe fitu ʻi he teʻeki ke hoko ʻa e ʻaho ʻe fai ai ʻa e fakamaau.
+(3) ʻE fai ʻa e fakamaau ʻo hangē ko hono hongofulu ma taha ʻo e kupu.
+(4) ʻE sea ai ʻa e Tuʻi Fakamaau Lahi ka kapau ʻe fakaʻilo ʻa e Tuʻi Fakamaau Lahi kuo pau ke fakanofo ʻe he Tuʻi ha taha kehe mei he Fale Alea ke sea ai.
+(5) Hili ʻa e fakamatala fakamoʻoni ʻa e kau fakamoʻoni ʻe hu ki tuʻa mei he Fale Alea ʻa e fakafofonga kuo fakaʻilo pea ʻe fakakaukau ʻa e Fale Alea ki he ngaahi meʻa pea maʻu ʻenau fakapapau ki ai ʻe toe ʻomi ʻa e fakaʻiloa ki he Fale Alea pea ʻe fakaha kiate ia ʻa e tuʻutuʻuni. Ka ʻilo ʻoku moʻoni ʻe ngofua ki he Fale Alea ke fakahifo ia mei hono tuʻunga ka kapau ʻoku ʻilo ʻoku ne tonuhia ʻe ʻikai ke ngofua ke toe fakaʻilo ia koeʻuhi ko e ngaahi meʻa ko ia naʻe fua fakaʻilo ai ia ʻo hangē ko hono hongofulu ma ua ʻo e kupu.
+76. Ka pekia pe nofo ha taha ʻo e kau fakafofonga ʻo e kau nopele pe kakai kuo pau ʻe fekau leva ʻe he ʻEiki Sea ke toe fili ʻe he kau nopele pe vahefonua ko ia ha fakafofonga ko hono fetongi. Ka ʻoku pau ʻe maʻu ʻe he Fale Alea ʻa e mafai ke fakataha mo fai ʻa e ngaahi ngaue neongo pe ʻoku ʻikai katoa ai ʻa e Fale Alea.
+~(Lao Fika 1 ʻo e 1914.)
+77. ʻE fili foʻou ʻo ʻikai siʻi hifo ʻi he taʻu ʻe tolu kotoa pe ʻa e kau fakafofonga ʻo e kau nopele mo e kakai ka ʻoku ngofua ki he Tuʻi ke veteki ʻa e Fale Alea neongo ʻoku ʻikai kakato ʻa e taʻu ʻe tolu kapau ʻoku ne finangalo ki ai pea fekau ke toe fili ʻi he ngaahi potu fonua ʻo e Puleʻanga ʻo hangē ko e lao.
+~(Lao Fika 1 ʻo e 1914.)
+78. ʻOku ʻi he Fale Alea ke tuʻutuʻuni ʻa hono lahi ʻo e tukuhau ʻe fai ʻe he kakai ʻo e fonua ni mo hono lahi foki ʻo e totongi tute ʻe fai, pea mo hono lahi ʻo e totongi ki he ngaahi tohi fakangofua fakatau pea ʻe ʻiate kinautolu pe foki ʻa e vahe ʻo e paʻanga ʻo e Puleʻanga ko e meʻa ʻi he ngaahi moʻua mo e ngaahi ngaue ʻa e Puleʻanga ʻo hangē ʻoku tuʻu ʻi hono hongofulu ma hiva ʻo e kupu. Pea ʻi he fakaha ʻe he Minisita Tauhi Paʻanga ʻa hono lahi ʻo e paʻanga naʻe hu mai ʻi he ngaahi taʻu hoko mo e fakataha ʻa e Fale Alea pea mo hono lahi ʻo e paʻanga naʻe hu ki tuʻa ko e meʻa ʻi he ngaahi moʻua ʻo e Puleʻanga ʻe fakakaukau ʻe he Fale Alea pe fiha ʻa e paʻanga te nau fakangofua ʻa hono ngaueʻaki ʻi he vahaʻa ʻo e ongo fakataha ko e meʻa ʻi he ngaahi moʻua ʻo e fonua. Pea ko ia te nau tuʻutuʻuni ʻa hono lahi ʻe toʻo ki he ngaahi ngaue mo e ngaahi meʻa kehekehe ʻo e fonua pea ko ia ʻoku tuʻutuʻuni pehē ʻe he Fale Alea ʻe fai ki ai ʻe he kau minisita.
+79. ʻOku ngofua ki he Fale Alea ke aleaʻi ki hono fakatonutonu ʻo e Konisitutone, kapau ʻoku ʻikai ko e ueʻi ʻa e ngaahi lao ʻo e tauʻataina, mo e ngaahi lao ʻoku kau ki he hokohoko Tuʻi, pea mo e ngaahi tofiʻa, mo e hingoa ʻo e houʻeiki nopele maʻu tofiʻa tukufakaholo. Pea ʻilonga ha kupu ʻo e Konisitutone ʻoku loto ke fakatonutonu ʻe he Fale Alea, pea hili ʻenau hiki nima tuʻo tolu ki ai ʻe he Fale Alea, ʻe ʻave ʻa e ngaahi kupu ʻoku nau loto ke fakatonutonu ki he Tuʻi, pea kapau ʻoku loto taha ki he ngaahi fakatonutonu ko ia ʻa e Kapineti ʻa e Tuʻi mo e Fakataha Tokoni, ʻe toki ngofua ki he Tuʻi ke finangalo ki ai, pea ʻi he ʻai ʻe he Tuʻi ʻa hono huafa ki ai, ʻe hoko ko e lao.
+80. Pea ʻe pehē ni ʻa e anga ʻo e lea ʻe fokotuʻu mo kamata ʻaki ʻa e ngaahi lao “ʻOku tuʻutuʻuni ʻe he Tuʻi mo e Fale Alea ʻo Tonga ʻi he Fakataha Alea ʻo e Puleʻanga ʻo pehē.”
+81. Ko e meʻa ke taʻofi ʻa e maveuveu ʻi he fokotuʻu lao ʻe kau ʻa e lao ʻe taha ki he meʻa ʻe taha pea ko ia ʻe ui ʻaki.
+82. Ko e ngaahi lao ʻo e Puleʻanga ni ʻe kei hoko ko e lao kae ʻoua kuo ueʻi ia ʻe he Fale Alea ngata pe ʻa e ngaahi lao ʻoku faikehekehe mo e Konisitutone. Pea ʻilonga ha lao kuo fakahoko ʻe he Fale Alea pe Fakataha Tokoni pea faikehekehe mo e Konisitutone ʻe ngofua ki he Tuʻi Fakamaau ke taʻofi ke ʻoua naʻa fai ki ai kae ʻoua kuo toe fakataha ʻa e Fale Alea.
+~(Lao Fika 6 ʻo e 1903 Kupu 341.)
+83. ʻE fai ʻa e fuakava ni ʻe he houʻeiki ʻo e Fakataha Tokoni: “ʻOku ou fuakava ni ʻi he ʻao ʻo e ʻOtua te u talangofua moʻoni ki he ʻEne ʻAfio ko Taufaʻahau Tupou IV ko e Tuʻi totonu ʻo Tonga pea te u tauhi maʻoniʻoni mo haohaoa ʻa e Konisitutone ʻo e Puleʻanga ʻo Tonga pea te u tokoni ki he ngataʻanga ʻo ʻeku poto ʻi he ngaahi meʻa kotoa pe ʻe kau ki he Fakataha Tokoni.” ʻE fai ʻa e fuakava ni ʻe he kau Minisita: “ʻOku ou fuakava ni ʻi he ʻao ʻo e ʻOtua te u fai talangofua moʻoni ki he ʻEne ʻAfio ko Taufaʻahau Tupou IV ko e Tuʻi totonu ʻo Tonga pea te u tauhi maʻoniʻoni mo haohaoa ʻa e Konisitutone ʻo e Puleʻanga ʻo Tonga pea fai ʻa e ngaue ʻi he ʻeku potungaue ki he ngataʻanga ʻo ʻeku mafai koeʻuhi ke lelei ʻa e Tuʻi mo e Puleʻanga ni.” ʻE fai ʻa e fuakava ni ʻe he houʻeiki nopele mo e kau fakafofonga ʻo e kakai: “ʻOku ou fuakava ni ʻi he ʻao ʻo e ʻOtua te u talangofua moʻoni ki he ʻEne ʻAfio ko Taufaʻahau Tupou IV ko e Tuʻi totonu ʻo Tonga pea te u tauhi maʻoniʻoni mo haohaoa ʻa e Konisitutone ʻo e Puleʻanga ʻo Tonga, pea fai totonu mo maʻoniʻoni ʻa e lakanga mo e ngaue ʻo e Fale Alea.” ʻE tohi ʻe he Fakataha Tokoni honau hingoa ki he tohi fuakava mo lau ia ʻi he ʻao ʻo e Tuʻi. ʻE tohi ʻe he kau minisita honau hingoa ki he tohi fuakava mo lau ia ʻi he ʻao ʻo e Tuʻi. ʻE tohi ʻe he houʻeiki nopele pea mo e kau fakafofonga ʻo e kakai honau hingoa ki he tohi fuakava mo lau ia ʻi he ʻao ʻo e Fakataha Alea.
+@SUB Ko e Fakamaauʻanga
+84. ʻE fai ʻa e fakamaau ʻi he Puleʻanga ni ʻi he Fakamaauʻanga Tangi, ʻi he Fakamaauʻanga Lahi, Fakamaauʻanga Polisi, pea mo e Fakamaauʻanga Fonua.
+~(Lao Fika 25 ʻo e 1916; Fakatonutonu ʻe he Lao 13/66.*)
+@FN * Naʻe teʻeki ngaueʻaki ʻa e Lao Fakatonutonu ʻi he ʻaho 31 Tisema 1988.
+85. **Kuo pau ko e Fakamaauʻanga Tangi ʻa e Tuʻi Fakamaau Lahi ʻo Tonga mo ha ngaahi fakamaau kehe ʻa ia ʻe fakanofo mei he taimi ki he taimi ʻe he Tuʻi ʻi he loto ki ai ʻa e Fakataha Tokoni:
+Ka kuo pau ʻe ʻikai ke fakanofo ha taha tuku kehe—
+(a) ka ʻoku ne maʻu, pē naʻa ne maʻu ha tuʻunga ngāue fakamaau māʻolunga, pē
+(b) (i) kuo ne paasi ke ngāue ko ha fakafofonga lao ʻi ha fakamaauʻanga ʻi ha feituʻu ʻi he ngaahi puleʻanga ʻo ʻEne ʻAfio ko e Tuʻi ʻo Pilitāniá ʻo ne maʻu ai ha mafai taʻe fakangatangata ʻi he ngaahi meʻa faka-sivile pē ngaahi meʻa kau ki he hia; pē
+(ii) kuo fuoloa ʻene paasi ke ngāue pehē ʻo ʻikai ke siʻi hifo ʻi he taʻu ʻe hongofulu.
+~(Fakalahi ʻe he Lao 13/66.)
+@FN ** Naʻe teʻeki ngaueʻaki ʻa e kupu ni ʻi he ʻaho 31 Tisema 1988.
+86. Ko e Fakamaauʻanga Lahi kuo pau ko e fakamaau ʻe ui ko e Tuʻi Fakamaau Lahi, pea mo ha kau fakamaau kehe ʻa ia ʻe fakanofo mei he taimi ki he taimi ʻe he Tuʻi ʻi he loto ki ai ʻa e Fakataha Tokoni, ʻo kau ki ai pe taʻe kau ki ai ha sula.
+~(Fetongi ʻe he Lao 28 ʻo e 1978.)
+87. ʻE maʻu ʻe he kau fakamaau lahi honau tuʻunga lolotonga ʻoku nau anga taau mo honau tuʻunga mo ʻenau ngaue pea te nau maʻu ʻa e ngaahi vahenga ʻo hange ko ia ʻe tuʻutuʻuni ʻe he Fale Alea pea ʻe ngofua ki he Fale Alea ke fakalahi honau vahenga ka ʻe ʻikai ngofua ke nau fakasiʻisiʻi lolotonga ʻoku nau maʻu ʻa e tuʻunga ko ia:
+Ka kuo pau ke fakalao ʻa e fakanofo ʻo e kau fakamaau ʻo e Fakamaauʻanga Tangí ki he taimi fakangatangata, pē ki he ngaahi meʻa ʻi ha hopo makehe ʻa e Fakamaauʻanga Tangí, pē ki he ngaahi hopo makehe ʻe ʻoatu ki he Fakamaauʻangá, ʻi ha vāhenga ko iá pē totongi kehe, ʻa ia ʻe fakaʻatā ʻe he Tuʻi ʻi he loto ki ai ʻa e Fakataha Tokoní.
+~(Fakalahi ʻe he Lao 13 ʻo e 1966.*)
+@FN * Naʻe teʻeki ngaueʻaki ʻa e polovesio ni ʻi he ʻaho 31 Tisema 1988.
+88. (1) Kuo pau ke ngofua ki he Palemia (Prime Minister) ʻi he loto ki ai ʻa e Kapineti ʻi he huafa pea maʻa ʻEne ʻAfio ʻi ha taimi lolotonga ʻa e puke pe mamaʻo ʻa ha fakamaau, pe ha toe ʻuhinga fakataimi kehe ke fokotuʻu ha fakamaau leʻoleʻo ki he taimi ʻoku lolotonga puke pe mamaʻo ai ʻa e fakamaau pe ki he taimi ʻe ʻaonga ke fakamoʻui ai ʻa e ʻuhinga fakataimi.
+(2) Kuo pau ke maʻu ʻe ha fakamaau leʻoleʻo ʻa e mafai mo e ngaahi pule ʻo e, pea ʻe ngofua ke ne ngaueʻaki ʻa e ngaahi mafai kotoa pe ʻa ia ʻoku foaki ʻi he pe ngofua ke ngaueʻaki ʻe ha fakamaau pea kuo pau ke totongi atu ki ai ʻa e vahenga ʻo hangē ko ia ʻe fokotuʻu ʻe he Kapineti.
+~(Fakalahi ʻe he Fika 14 ʻo e 1955.)
+89. ʻOku ʻi he kau fakamaau lahi ke tuʻutuʻuni ki hono anga ʻo e fai ʻo e ngaahi hopo sula mo puleʻi ʻa e anga ʻo e fai ʻo e ngaahi Fakamaauʻanga siʻi mo fai ʻa e ngaahi tuʻutuʻuni ki he ngaahi meʻa ʻoku kau ki he fakamaauʻanga.
+90. ʻOku ʻi he ngaahi fakamaauʻanga ke fakamaau ʻa e ngaahi meʻa ʻoku kau ki he Lao mo e Fai Totonu (equity) ʻo hangē ko e Konisitutone mo e ngaahi Lao ʻo e Puleʻanga (ka ʻe ʻikai ngofua ke fakamaauʻi ʻa e ngaahi hiamatea ʻa ia kuo fili ʻe he fakaʻiloa ke fakamaauʻi ʻaki ʻa e kau sula tuku kehe foki ʻa e ngaahi meʻa ʻoku kau ki he fonua ʻa ia ʻe fai hono fakamaauʻi ʻe ha Fakamaauʻanga Fonua pea ʻe ngofua ke tangi mei ai ki he Fakataha Tokoni) pea mo e ngaahi meʻa ʻoku kau ki he Talite mo e ngaahi Puleʻanga muli pea mo e ngaahi meʻa ʻoku kau ki he kau Minisita mo e kau Konisela mo e ngaahi meʻa ʻoku kau ki he folau ʻi Tonga (maritime cases).
+~(Lao Fika 25 ʻo e 1916; Lao Fika 25 ʻo e 1942.)
+91. † (1) Fakatatau ki he tuʻutuʻuni ʻo ha Lao ʻo e Fale Aleá ʻoku ne puleʻi ʻa e ngaahi tangi ki he Fakamaauʻanga Tangí, ko ha faʻahi ki he ngaahi hopo ʻi he Fakamaauʻanga Lahí ʻoku fakaloto mamahi kiate ia ha tuʻutuʻuni naʻe fai ʻe he Fakamaauʻanga ʻi he ngaahi fakamaau ko iá, pē ko ha fakamaau ʻi ai; ʻi hono ʻuluaki fakamaauʻi, ʻe ngofua ke tangi ki he Fakamaauʻanga Tangí koeʻuhi ko e tuʻutuʻuni ko iá.
+(2) Tuku kehe ʻo ka ʻi ai ha tuʻutuʻuni ʻo ha Lao ʻo e Fale Aleá, pē ko ha ngaahi lao kau ki he faʻahinga tangi ʻoku fakangatangatá, kuo pau ʻe ʻikai ke fai ha tuʻutuʻuni tukupau ki ha tangi ʻe ha kau mēmipa ʻe tokosiʻi hifo ʻi he toko tolu ʻo e Fakamaauʻanga Tangí.
+@FN † Naʻe teʻeki ngaueʻaki ʻa e kupu ni ʻi he ʻaho 31 Tisema 1988.
+92. *ʻE ʻi he Fakamaauʻanga Tangi ke fakamaauʻi mo fai ha tuʻutuʻuni ki he ngaahi tangi kotoa pē koeʻuhi ko e Konisitūtone pē ʻo ha Lao ʻo e Fale Aleá, ʻa ia ʻoku feʻunga fakalao mei he Fakamaauʻanga Lahí pē ha fakamaau ʻo iá, pea kuo pau ke toe maʻu mo ha pē ko ha mafai fakalao kehe ʻe tuku kiate ia ʻe he Lao ko iá.
+~(Fakalahi ʻe he Lao Fika 13 ʻo e 1966.)
+@FN * Naʻe teʻeki ngaueʻaki ʻa e kupu ni ʻi he ʻaho 31 Tisema 1988.
+93. ʻE ʻi he kau fakamaau lahi ke fakaha pe ko e ha ʻa e anga ʻo ʻenau fakakaukau ʻi he ngaahi meʻa mamafa mo faingataʻa ʻo ka tuʻutuʻuni ʻe he Tuʻi, Kapineti pe Fale Alea ke fai pehē.
+94. ʻE ʻikai ngofua ki ha fakamaau lahi ke ne toe fakamaau ha meʻa naʻa ne tomuʻa fakamaau ka ʻi ai ha fakamaauʻanga tangi ʻe fai.
+95. ʻE fai ʻe he Tuʻi Fakamaau lahi mo ha fakamaau lahi kehe ʻa e fuakava ko ʻeni: “ʻOku ou fuakava ʻi he ʻao ʻo e ʻOtua te u fai talangofua kia Taufaʻahau Tupou IV ko e Tuʻi totonu ʻo Tonga pea te u tauhi maʻoniʻoni mo totonu mo taʻe filifilimanako ʻeku ngaue ʻi hoku tuʻunga ko e fakamaau ʻo hangē ko e Konisitutone mo e ngaahi Lao ʻo e Puleʻanga ni.” ʻE lau mo tohi hono hingoa ki he fuakava ni ʻe he fakamaau ʻi he ʻao ʻo e Kapineti.
+Ka kuo pau ko ha Tuʻi Fakamaau Lahi pē ha fakamaau kehe ʻoku ʻikai ko e tokotaha Tonga kuo pau ke ne fai ʻa e fuakava ʻoku hoko ʻi hení ʻo fetongi ʻaki ʻa e fuakava kuo hilí: “ʻOku ou fuakava ʻi he ʻao ʻo e ʻOtua te u fai totonu mo taʻe filifilimanako ʻa hoku ngaahi fatongia faka-e-fakamaaú ʻo fakatatau ki he Konisitūtoné pea mo e ngaahi Lao ʻo e Puleʻanga”.
+~(Fakalahi ʻe he Lao 13 ʻo e 1966.†)
+@FN † Naʻe teʻeki ngaueʻaki ʻa e polovesio ni ʻi he ʻaho 31 Tisema 1988.
+96. ʻOku ʻi he Fale Alea ke tuʻutuʻuni ki he ngaahi totongi ʻe fai koeʻuhi ko e ngaahi fakamaauʻanga kehekehe. ʻE tauhi ʻe he Failesisita ʻo e Fakamaauʻanga Lahi ʻa e ngaahi tohi ʻo e ngaahi fakamaau ʻoku fai ʻi he ngaahi Fakamaauʻanga.
+97. ʻE ʻikai ngofua ki ha ʻofisa ʻi ha fakamaauʻanga ke maʻu ha konga ʻo ha tautea paʻanga kuo totongi ʻe ha taha naʻe moʻua koeʻuhi ko ha maumau lao pe ke vahe ʻe he Puleʻanga ha kau popula ke ngaue ki ha ʻofisa fakamaauʻanga, ʻofisa polisi, tangata sula, pe ko ha taha kehe koeʻuhi ko e totongi koeʻuhi ko e ngaue naʻa nau fai.
+98. ʻE ʻi he Fale Alea ke tuʻutuʻuni ʻa e anga ʻo e ngaahi tohi fekau ʻo e ui ʻo e kau sula mo hono lahi ʻo e totongi (ka ʻi ai) ʻoku totonu ke nau maʻu.
+99. Ka ʻi ai ha taha kuo tuku ke fakamaauʻi ʻi he Fakamaauʻanga Lahi koeʻuhi kuo ne fai ha hia ʻa ia ʻoku tautea ʻaki ʻa e ngaue popula ʻo lahi hake ʻi he taʻu ʻe ua pe ha tautea paʻanga ko e paʻanga ʻe nimangeau pe ki he ongo tautea fakatouʻosi ko ia kuo pau ʻe fai ʻaki ʻa e sula kapau te ne loto ki ai; pea ka ʻi ai ha fakakikihi ʻe hoko ʻi ha hopo sivile ʻe fai ʻi he Fakamaauʻanga Lahi, ʻe ngofua ki ha faʻahi ʻi he hopo ko ia ke fili ke fai ʻaki ʻa e sula; pea ʻe ʻikai tamateʻi ʻa e lao ni ʻo taʻengata.
+~(Lao Fika 9 ʻo e 1918; Lao Fika 7 ʻo e 1933; Lao Fika 25 ʻo e 1942; Fakatonutonu ʻe he Lao 25 ʻo e 1984.)
+100. Ko e ngaue ʻa e kau sula kapau ko e hopo hia ʻoku fai ke fakaha pe ʻoku halaia pe tonuhia ʻa ia kuo fakaʻilo pea ke fakaha pe ʻo hangē ko e ngaahi fakamoʻoni ʻoku fai ʻi he ʻao ʻo e Fakamaauʻanga. ʻI he ngaahi hopo sivile ʻoku ʻi he kau sula ke fakaha ko e ha ʻa e totongi pe totongi huhuʻi (ʻo hangē ko ia ʻe hoko) ʻoku totonu ke fai ʻo hangē ʻoku ha mai kiate kinautolu ʻoku totonu ke fai.
+101. ʻOku ʻi he fakamaau lahi kapau ko e fakamaauʻi ʻo ha hiamatea pe ko ha moʻua paʻanga ke fakamatala ki he kau sula ʻa e lao ʻoku kau ki ai pea ke tokoni kiate kinautolu koeʻuhi ke nau ʻilo ʻa e ngaahi meʻa ʻoku kau ki he meʻa ʻoku fakamaauʻi koeʻuhi ke nau lava ke fakakaukau totonu ko e ha ʻa e meʻa ʻoku totonu ke nau fai. Pea ʻoku ʻi he fakamaau lahi ke fakaha mo taʻofi ʻa e ngaahi lea mo e ngaahi fakamoʻoni ʻoku taʻe kau pe taʻetaau mo e meʻa ʻoku fakamaauʻi.
+102. ʻE fai ʻa e tohi fakamatala ʻe he Tuʻi Fakamaau Lahi tuʻo taha ʻi he taʻu kotoa pe ki he Tuʻi ko e meʻa ʻi he anga ʻo ʻene potungaue mo e anga ʻo e fonua ʻa hono lelei mo hono kovi pea ko e tuʻutuʻuni mo e lao fe ʻoku ha mai kiate ia ʻoku totonu ke fakatonutonu. Pea ko e tohi ko ia ʻe ʻave ʻe he Tuʻi ki he Fale Alea ʻo ka fai ʻenau fakataha ʻo hangē ko e ngaahi tohi ʻa e kau minisita.
+103. ʻE ʻi he Fale Alea ke tuʻutuʻuni ki he taimi mo e potu fonua fe ʻe fai ai ʻa e ngaahi Fakamaauʻanga pea kuo pau foki ke nau fakangatangata ʻa e ngaahi mafai ʻa e kau fakamaau polisi ʻi he ngaahi meʻa ʻoku kau ki he hopo hia mo e sivile pea te nau tuʻutuʻuni foki ki he ngaahi meʻa ʻoku totonu ke tuku atu ke hopo ʻi he Fakamaauʻanga Lahi.
+@KONGA III.—KO E FONUA
+104. ʻOku ʻi he Tuʻi ʻa e fonua kotoa pe mo e kelekele mo e ngaahi tofiʻa mo e ngaahi ʻapi pea ʻoku ngofua kiate ia ke finangalo ke tuku ki ha houʻeiki nopele mo ha houʻeiki maʻu hingoa pe ha kau matāpule ʻoku ne finangalo ki ai ha tofiʻa pe ko ha ngaahi tofiʻa ke hoko ko honau ngaahi tofiʻa ke tukufakaholo. ʻOku toe fakapapau ʻi he Konisitutone ni ʻe tapu ʻaupito ʻaupito ʻo taʻengata ki ha toko taha pe ko e Tuʻi pe ko ha taha ʻo e houʻeiki mo e kakai ʻo e fonua ni ke fakatau ha konga siʻi ʻo e kelekele ʻo e Puleʻanga ʻo Tonga ngata pe ke lisi ʻo hangē ʻoku tuʻu ʻi he Konisitutone pea ke mokisi (mortgage) ia ʻo fakatatau ki he Lao ʻo e Kelekele. Pea ʻe hoko ʻa e tohi ni ko e fuakava fakapapau ʻe he Tuʻi mo e houʻeiki ʻo e Puleʻanga ni koeʻuhi ko kinautolu mo kinautolu ʻe hoko kiate kinautolu ʻo lauikuonga.
+~(Fakatonutonu ʻe he Lao 3 ʻo e 1976.)
+105. ʻOku ʻi he Kapineti ʻa hono tuʻutuʻuni pe ʻe fiha taʻu ʻe fai ki ai ʻa e ngaahi lisi ka ʻe ʻikai ngofua ke fai ha lisi ʻi he Puleʻanga ni ki ha taʻu lahi hake ʻi he taʻu ʻe hivangofulu ma hiva ka kuo pau he ʻikai foaki ha lisi ki ha taʻu lahi hake ʻi he taʻu ʻe hivangofulu ma hiva ʻo ka ʻoku ʻikai finangalo ki ai ʻa ʻEne ʻAfio ʻi he Fakataha Tokoni. Pea ʻe ʻi he Kapineti ke tuʻutuʻuni foki ko e ha ʻa e totongi ʻe fai ka lisi ha konga fonua ʻo e ngaahi ʻapi Puleʻanga.
+~(Fakatonutonu ʻe he Lao 11 ʻo e 1974.)
+106. Ko e ngaahi lea ʻe ha ʻi he tohi lisi pe ko e fetongi lisi pe ko ha tohi fakangofua ʻoku ʻi he ʻEne ʻAfio ʻi he Fakataha Tokoni ke ne fakahoko ha ngaahi fakatonutonu ʻe fai ki ai mei he taimi ki he taimi pea ko ia hono founga mo e anga ʻe fai ʻaki ki ha ngaahi tohi lisi pe fetongi lisi pea mo e ngaahi tohi fakangofua.
+~(Lao Fika 25 ʻo e 1916; Fakatonutonu ʻe he Lao 17 ʻo e 1981.)
+107. ʻE ʻikai ueʻi ʻe he Konisitutone ʻa e ngaahi lisi kuo ʻosi hono fai ʻe he Puleʻanga pea mo e ngaahi lisi kuo aleaʻi ʻe he Puleʻanga pe ko e lisi ʻo ha ʻapi ʻi ʻuta pe ʻi loto kolo. ʻE maluʻi ʻa e ngaahi lisi ko ia ʻe he Puleʻanga ka ʻoku ʻikai kau ʻa e tuʻutuʻuni ni ki he ngaahi lisi ʻe fai hili ʻa e foaki ʻo e Konisitutone.
+108. Kuo pau he ʻikai toe fai ha lisi ʻo ha ʻapi kolo ki ha Lotu ʻi ha ngaahi taumuʻa kae ʻoua kuo ʻi ai ha kakai lalahi, tangata pea mo fefine ʻe tolungofulu ʻi he siasi ko ia ʻi he kolo ko ia, pea ʻe ʻikai ngofua ki ha Lotu ke ngaueʻaki e kelekele lisi ko ia ki ha toe taumuʻa ʻo kehe ange mei he ngaahi meʻa fakalotu pe toe fai ha lisi ki ha taha kehe taʻe tomuʻa loto ki ai e Kapineti, pea kuo pau ʻi he ʻi ai ha fakamoʻoni fakafiemalie ʻi he ʻao ʻo ha Fakamaauʻanga kuo ʻi ai ha kelekele pehe kuo toe lisi ʻo taʻe tomuʻa loto ki ai e Kapineti, ʻe foki e kelekele ko ia ki he toko taha ko ia naʻe lisi mei ai ʻa e kelekele pe ko hono ʻea ʻo hangē pe ko ʻene hā.
+~(Fetongi ʻe he Lao 13 ʻo e 1973.)
+109. Ko e matātahi kotoa pe ʻo e Puleʻanga ni ʻoku ʻi he Tuʻi lau mei he huʻa mai ʻa e tahi ko e fute ʻe nimangofulu ka ʻe ngofua ki he Puleʻanga ke lisi ha konga matātahi koeʻuhi ke tuʻu ai ha fale koloa pe ko ha sete pe pae maka pea ʻe ʻi he Minisita Fonua ʻa hono lisi ʻi he loto ki ai ʻa e Kapineti.
+110. ʻIlonga ha tohi lisi ʻe ʻikai ʻai ʻe he Tuʻi ʻa hono Huafa ki ai ʻe ʻai ʻe he Minisita Fonua ʻa hono hingoa ki ai pea mo e sila ʻo ʻene potungaue pea ʻe fakamoʻoni ki ai ha taha ʻo e kau Minisita pea ʻe ʻai hono hingoa ki ai mo e sila foki ʻo ʻene potungaue. Pea ʻe ʻikai lau ʻoku totonu ha lisi pe ha toe lisi pe maluʻi ia ʻe he lao ka ʻikai hiki ia ki he tohi ʻi he ʻofisi ʻo e Minisita Fonua.
+111. Ko eni ʻa e lao ʻo e hokohoko ki he ngaahi tofiʻa mo e ngaahi hingoa tukufakaholo: ʻE ngofua ke kau ʻi he hokohoko ni ʻa e fānau tupu mali pe ʻe hoko ki he ʻuluaki tamasiʻi tangata mo e ngaahi ʻea ʻo hono sino pea ka hala ia ʻo ʻikai hano hako ʻe hoko ki hono ua ʻo e tamasiʻi tangata mo e ngaahi ʻea ʻo hono sino pea fai pehē kae ʻoua kuo ʻosi ʻa e fānau tangata. Ka ʻikai ha tamasiʻi tangata ʻe hoko ki he ʻuluaki tamasiʻi fefine mo e ngaahi ʻea ʻo hono sino pea fai pehē kae ʻoua kuo ʻosi ʻa e fānau fefine. Ka hala ia ʻo ʻikai ha hako ʻe foki ki he ngaahi tokoua tangata ʻo ia ʻa ia naʻe ʻoʻona ʻa e tofiʻa pea fai mei he ʻuluaki ʻo aʻu ki he ki mui pea mo honau hako ʻo hangē ko e lao ʻo e hokohoko. Pea ka hala ʻa e ngaahi tokoua tangata pea ka ʻikai ha taha tonu tupu mali ʻiate kinautolu ʻe foki ki he Puleʻanga ʻo hangē ko hono teau ma hongofulu ma ua ʻo e kupu. Pea koeʻuhi naʻa faifai pea hoko ha fefine ko e ʻea ki ha hingoa ʻo ha nopele pea ka pehē ʻe hoko ʻa e tangata ʻoku hoko ki he fefine ʻo maʻu ʻa e hingoa mo e lakanga ko ia pea ka faifai pea maʻu ha hako tangata ʻe he fefine ko ia pea ka pekia ʻa e tangata naʻe maʻu ʻa e hingoa ʻe toki foki ki he hako ʻo e fefine ko ia:
+Pea ʻe ʻi he fefine ko e ʻea ʻa e tofiʻa tukufakaholo ʻa e ʻapi kolo mo e ʻapi ʻi ʻuta ka ko e tofiʻa lahi ʻoku nofo ai ʻa e kakai ʻe maʻu ʻe he tangata ʻe maʻu ʻa e hingoa ko ia.
+Koeʻuhi ʻi he anga faka-Tonga naʻe faʻa ngaueʻaki maʻu ha ngofua ke lava ha tamasiʻi ohi ʻo hoko ki ha ngaahi tofiʻa mo ha ngaahi hingoa ʻo ʻene tamai-ʻi-he-ohi ko ia ai ʻoku tuʻutuʻuni mamafa heni ka pekia ha taha ʻoku ne maʻu ha tofiʻa pe hingoa ʻa ia ko ʻene maʻu ʻa e tofiʻa pe hingoa ko ia koeʻuhi ko e hako ia ʻi he toto ʻo e tamasiʻi ohi ko ia kuo pau ke foki ʻa e tofiʻa mo e hingoa ko ia ʻo hangē ko e ngaahi tuʻutuʻuni ʻa e kupu ni pea kapau ʻoku ʻikai ha hako ʻi he toto pehē ʻoku kei moʻui ʻoku pau ke ngaueʻaki ʻa e ngaahi tuʻutuʻuni ʻa e kupu ʻoku hoko leva mai pe ki heni.
+~(Fakalahi ʻe he Lao Fika 15 ʻo e 1953; Fakatonutonu ʻe he Lao 3 ʻo e 1976.)
+112. Ka faifai pea ʻikai ha ʻea totonu ki ha konga fonua ʻe foki ia ki he Tuʻi. Pea kapau ʻoku finangalo ʻa e Tuʻi ke toe fakanofo ha taha foʻou ki he tuʻunga mo e hingoa ko ia ʻe ngofua ki he Tuʻi ke fakanofo ha taha pehē pea ʻe maʻu ʻe he tokotaha ko ia mo hono hako ʻa e hingoa mo e tofiʻa ko ia ʻo lauikuonga.
+113. Kuo pau ʻe totonu ke maʻu ʻe he uitou ʻa e ʻapi tukuhau mo e ʻapi kolo ʻo hono mali kuo pekia. ʻIlonga ha taha ʻa ia ʻoku ne maʻu ha ʻapi tukuhau mo e ʻapi kolo kuo pau te ne totongi ʻa e ngaahi totongi lisi ki ai ʻo hangē ko ia ʻe tuʻutuʻuni ki ai ʻe he Fale Alea. Kuo pau ʻe totonu ke maʻu ʻe he tangata tukuhau kotoa pe ha ʻapi tukuhau mo e ʻapi kolo ʻo hangē ko e ngaahi tuʻutuʻuni ki hono lahi pea mo e lisi ko ia ʻe tuʻutuʻuni mei he taimi ki he taimi ʻe he Fale Alea te ne totongi koeʻuhi ko e ʻapi ko ia.
+~(Lao Fika 19 ʻo e 1927.)
+114. ʻE ʻikai foaki ha lisi, toe lisi, fetongi ʻo ha lisi pe ʻo ha toe lisi—
+(a) kae ʻoua kuo tomuʻa maʻu ʻa e fakangofua ʻa e Kapineti ʻa ia ko e vahaʻa tami lisi ʻoku taʻu ʻe hivangofulumahiva pe siʻisiʻ ange ai, pe
+(b) kae ʻoua kuo tomuʻa maʻu ʻa e fakangofua ʻa e Fakataha Tokoni ʻa ia ko e vahaʻa taimi lisi ʻoku laka hake ʻi he taʻu ʻe hivangofulumahiva;
+Tuku kehe kuo pau he ʻikai foaki ha fakangofua ki ha lisi ʻe ha uitou ki he kelekele ʻo hono husepaniti kuo pekia.
+~(Fetongi ʻe he Lao 17 ʻo e 1981.)
+115. ʻE ui ʻa e Konisitutone ni ko e Lao ʻo e Konisitutone ʻo Tonga.
