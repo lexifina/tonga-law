@@ -1,0 +1,15 @@
+# Private Experimental (Amateur) Radio Stations Regulations
+
+Attorney General's Office item 1934-0190. Source: <https://www.ago.gov.to/cms/legislation/current-revised-edition/by-title.html>
+
+Note in the legislation history table: Made by the Queen in Council on 3rd February, 1934 G. 19/34, 43/49, G.S. 123/79 SECTION 6
+
+> PRIVATE EXPERIMENTAL (AMATEUR) RADIO STATIONS REGULATIONS Made by the Queen in Council on 3rd February, 1934 G. 19/34, 43/49, G.S. 123/79 SECTION 6 RADIOCOMMUNICATION ACT 1. Private experimental (amateur) radioelectric station licences, in the form of the Schedule hereto, may be issued in respect of stations to be established and operated by persons solely with a personal aim and without pecuniary interest. 2. (1) The licensee shall observe at the said station the provisions of the Radiocommunication Act and any Act amending or replacing the same for the time being in force and the regulations from time to time in force thereunder. (2) All the general rules laid down in the General Radiocommunication Regulations annexed to the International Telecommunication Convention shall apply to amateur stations. 3. Any person over the age of 14 desirous of erecting or operating an amateur station must prove to the satisfaction of the General Manager of the Tonga Telecommunications Commission that he is capable of sending and receiving in the Morse code at least twelve words per minute, five letters to the word, and that he has an adequate knowledge of the principles of the adjustment and oper
+
+| Version | In force | Basis | PDF |
+| --- | --- | --- | --- |
+| 1 | 1988-12-31 | revised-edition-1988 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/1934/1934-0190/PrivateExperimentalAmateurRadioStationsRegulations_1.pdf> |
+
+| File | Provision |
+| --- | --- |
+| [sch.md](sch.md) | SCHEDULE |
