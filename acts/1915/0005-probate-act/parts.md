@@ -1,0 +1,3 @@
+# Parts and headings
+- THE SCHEDULE
+- DIVISION OF PROPERTY ON AN INTESTACY
