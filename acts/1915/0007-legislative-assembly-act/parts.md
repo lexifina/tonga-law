@@ -1,0 +1,4 @@
+# Parts and headings
+- PART I - ELECTIONS (before sec-002)
+- PART II - GRATUITIES FOR MEMBERS AND STAFF OF THE LEGISLATIVE ASSEMBLY (before sec-010)
+- PART III - SESSIONS (before sec-014)
