@@ -1,0 +1,23 @@
+# Bicycle Registration Act
+
+Tongan title: Lao ki he Lesisita 'o e Pasikala
+
+Attorney General's Office item 1944-0013, subject 24 - Roads and Traffic. Source: <https://www.ago.gov.to/cms/legislation/current-revised-edition/by-title.html>
+
+Note in the legislation history table: AN ACT TO PROVIDE FOR THE REGISTRATION OF BICYCLES
+
+> BICYCLE REGISTRATION ACT Acts Nos. 13 of 1944, 10 of 1955, 20 of 1973, 11 of 1986, 44 of 1988. AN ACT TO PROVIDE FOR THE REGISTRATION OF BICYCLES Commencement [3rd August, 1944]
+
+| Version | In force | Basis | PDF |
+| --- | --- | --- | --- |
+| 1 | 1988-12-31 | revised-edition-1988 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/1944/1944-0013/BicycleRegistrationAct_1.pdf> |
+
+| File | Provision |
+| --- | --- |
+| [sec-001.md](sec-001.md) | Section 1. Short title. |
+| [sec-002.md](sec-002.md) | Section 2. Interpretation. |
+| [sec-003.md](sec-003.md) | Section 3. Registration of bicycle. |
+| [sec-004.md](sec-004.md) | Section 4. Fine. |
+| [sch-1.md](sch-1.md) | SCHEDULE 1 |
+| [sch-2.md](sch-2.md) | SCHEDULE 2 |
+| [sch-3.md](sch-3.md) | SCHEDULE 3 |
