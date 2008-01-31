@@ -1,0 +1,6 @@
+# Parts and headings
+- PART 1 - PRELIMINARY (before sec-001)
+- PART 2 - IMPOSITION OF CUSTOMS DUTIES (before sec-003)
+- PART 3 - CUSTOMS VALUATION OF IMPORTED GOODS (before sec-009)
+- PART 4 - REFUNDS, REMISSIONS AND DRAWBACKS (before sec-022)
+- PART 5 - MISCELLANEOUS (before sec-025)
