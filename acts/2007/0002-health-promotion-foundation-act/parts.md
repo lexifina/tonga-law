@@ -1,0 +1,7 @@
+# Parts and headings
+- PART 1 - PRELIMINARY (before sec-001)
+- PART 2 - ESTABLISHMENT OF THE HEALTH PROMOTION FOUNDATION (before sec-004)
+- PART 3 - ADMINISTRATION OF THE FOUNDATION (before sec-006)
+- PART 4 - FINANCIAL MATTERS (before sec-015)
+- PART 5 - REPORTING (before sec-021)
+- PART 6 - MISCELLANEOUS (before sec-024)
