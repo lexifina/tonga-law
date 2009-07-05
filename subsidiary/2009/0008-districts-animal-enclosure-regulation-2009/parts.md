@@ -1,0 +1,3 @@
+# Parts and headings
+- TONGA GOVERNMENT GAZETTE SUPPLEMENT (before reg-008)
+- FAKALAHI KI HE KASETE 'A E PULE'ANGA TONGA (before reg-008)
