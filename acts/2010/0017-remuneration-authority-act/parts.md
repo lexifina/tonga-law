@@ -1,0 +1,6 @@
+# Parts and headings
+- PART I - PRELIMINARY (before sec-001)
+- PART II - REMUNERATION AUTHORITY (before sec-004)
+- PART III - FUNCTIONS OF THE AUTHORITY (before sec-013)
+- PART IV - PROCEDURES OF THE AUTHORITY (before sec-014)
+- PART V - MISCELLANEOUS (before sec-018)
