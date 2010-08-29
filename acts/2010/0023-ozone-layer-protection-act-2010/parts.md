@@ -1,0 +1,5 @@
+# Parts and headings
+- PART I - PRELIMINARY (before sec-001)
+- PART II - PROHIBITIONS RELATING TO CONTROLLED SUBSTANCES (before sec-005)
+- PART III - PERMITS (before sec-012)
+- PART IV - ENFORCEMENT AND OFFENCES (before sec-019)
