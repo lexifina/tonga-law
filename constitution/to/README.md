@@ -24,3 +24,14 @@ reflected. Current text: English, in [../](../).
   115; the English version of that date has no files for clauses 85, 87, 92 and 95. It has no clauses 29A, 31A-31C,
   50A, 50B, 83A-83C, 86A, 89A or 103A and no schedule; those were added later.
 - Rebuild and check: `python tools/constitution/append_to.py --check` (source text: `tools/constitution/to_1988_source.txt`).
+
+## The 2010 amending Acts (Tongan)
+
+`amendments/` holds the three Acts of 2010 that amended the Constitution, in Tongan, from the PDFs published on PacLII
+(read from the Internet Archive's copies; the PDFs have a text layer, from which the text was taken; running headers
+and page footers are left out, and the glottal stop and quotation marks are written as above). They are separate
+files: the files in this folder are the 1988 text, which is not amended by them.
+
+- [`amendments/2010-05-06-lao-fika-14-2010.md`](amendments/2010-05-06-lao-fika-14-2010.md): Lao Fika 14 ʻo e 2010, Lao (Fakatonutonu) ki he Lao ʻo e Konisitutone ʻo Tonga 2010; assent and in force 2010-05-06. PDF: <http://www.paclii.org/to/legis/num_act/lkhlekt2010470.pdf> (copy: <http://web.archive.org/web/20220707220220id_/http://www.paclii.org/to/legis/num_act/lkhlekt2010470.pdf>), sha256 `cd1f082f43dd4ed4d4cd60f7b3e15b3b3e5cabbdea58744f50ec60450ebca770`.
+- [`amendments/2010-09-24-lao-fika-39-2010.md`](amendments/2010-09-24-lao-fika-39-2010.md): Lao Fika 39 ʻo e 2010, Lao (Fakatonutonu) (Fika 3) ki he Lao ʻo e Konisitutone ʻo Tonga 2010; assent and in force 2010-09-24. PDF: <http://www.paclii.org/to/legis/num_act/l3khlekt2010493.pdf> (copy: <http://web.archive.org/web/20220708032801id_/http://www.paclii.org/to/legis/num_act/l3khlekt2010493.pdf>), sha256 `2a647792d3de98abf45d8f430aac68848440bca5e28b3ac41d2e68bdbeea0cb5`.
+- [`amendments/2010-11-24-lao-fika-20-2010.md`](amendments/2010-11-24-lao-fika-20-2010.md): Lao Fika 20 ʻo e 2010, Lao (Fakatonutonu) (Fika 2) ki he Lao ʻo e Konisitutone ʻo Tonga 2010; assent and in force 2010-11-24. PDF: <https://www.paclii.org/to/legis/num_act/l2khlekt2010493.pdf> (copy: <http://web.archive.org/web/20241213180429id_/https://www.paclii.org/to/legis/num_act/l2khlekt2010493.pdf>), sha256 `1a6bcd6e5ec0c408f05a981ab1d096c3d2f4c901faeb9ea2a7d21f3ded2bb79e`.
