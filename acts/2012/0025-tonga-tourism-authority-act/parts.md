@@ -1,0 +1,9 @@
+# Parts and headings
+- PART I - PRELIMINARY (before sec-001)
+- PART II - OBJECTIVES AND GUIDING PRINCIPLES (before sec-003)
+- PART III - TONGA TOURISM AUTHORITY (before sec-006)
+- PART IV - ADMINISTRATION (before sec-008)
+- PART V - POWERS, FUNCTIONS AND DUTIES (before sec-015)
+- PART VI - FINANCE (before sec-021)
+- PART VII - ACCOUNTABILITY (before sec-027)
+- PART VIII - MISCELLANEOUS (before sec-030)
