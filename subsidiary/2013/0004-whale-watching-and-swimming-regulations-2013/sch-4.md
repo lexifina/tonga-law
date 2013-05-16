@@ -1,0 +1,4 @@
+# SCHEDULE 4
+FEES
+Item Activity Notes Fee ($TOP) 1 Application fee for any Payable whether application 100 Licence or Permit is approved or not 2 Whale Watching Licence Payable when Licence is 3,000 per Granted certified vessel 3 Annual Notification Fee for a 1,000 Whale Watching Licence 4 Renewal of Whale Watching Payable when renewal of 2,000 per Licence Licence is granted certified vessel
+5 Whale Swimming Licence The licence allows Whale 3,450 per combined with Whale Swimming and Whale certified vessel Watching Licence Watching and is a combined licence. Payable when Licence is granted 6 Annual Notification Fee for a This licence relates to Whale 1,150 Whale Swimming Licence Swimming and Whale combined Whale Watching Watching Licence 7 Renewal of Whale Swimming Payable when renewal of 2,300 per Licence combined with Whale Licence is granted certified vessel Watching Licence 8 Special Interaction Permit Payable when permit is 2,500 granted, not exceeding one year
