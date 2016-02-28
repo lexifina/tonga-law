@@ -1,0 +1,4 @@
+# Parts and headings
+- PART I - PRELIMINARY (before sec-001)
+- PART II - THE COMMUNICATIONS COMMISSION (before sec-003)
+- PART III - FINANCES, REPORTING AND ACCOUNTABILITY (before sec-022)
