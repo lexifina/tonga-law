@@ -1,0 +1,7 @@
+# Parts and headings
+- PART I - PRELIMINARY (before reg-001)
+- PART II - LITTER CONTROL MEASURES (before reg-003)
+- PART III - WASTE RELATED OFFENCES (before reg-005)
+- PART IV - ENFORCEMENT PROVISIONS (before reg-015)
+- PART V - INFRINGEMENT NOTICES (before reg-018)
+- PART VI - MISCELLANEOUS (before reg-020)
