@@ -6,11 +6,12 @@ Attorney General's Office item 2010-0043, subject 07 - Police and Public Order. 
 
 Note in the legislation history table: AN ACT TO REGULATE PRISONS AND TO REPLACE THE PRISONS ACT
 
-> PRISONS ACT 2010 Act No. 43 of 2010 PRISONS ACT 2010 Act No. 43 of 2010 AN ACT TO REGULATE PRISONS AND TO REPLACE THE PRISONS ACT (CAP 36)AN ACT TO REGULATED PRISONS AND TO REPLACE THE PRISONS ACT (CAP 36) I assent, GEORGE TUPOU V, 1 October 2010. BE IT ENACTED by the King and the Legislative Assembly of Tonga in the Legislature of the Kingdom as follows: ________________________________________________________________________
+> PRISONS ACT AN ACT TO REGULATE PRISONS AND TO REPLACE THE PRISONS ACT Commencement [13 October 2010]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2010-10-13 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2010/2010-0043/PrisonsAct2010_1.pdf> |
+| 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2010/2010-0043/PrisonsAct_2.pdf> |
 
 | File | Provision |
 | --- | --- |
@@ -145,5 +146,5 @@ Note in the legislation history table: AN ACT TO REGULATE PRISONS AND TO REPLACE
 | [sec-129.md](sec-129.md) | Section 129. Regulations |
 | [sec-130.md](sec-130.md) | Section 130. Rules |
 | [sec-131.md](sec-131.md) | Section 131. Savings and transitional |
-| [sch-1.md](sch-1.md) | SCHEDULE I |
-| [sch-2.md](sch-2.md) | SCHEDULE II |
+| [sch-1.md](sch-1.md) | SCHEDULE 1 |
+| [sch-2.md](sch-2.md) | SCHEDULE 2 |
