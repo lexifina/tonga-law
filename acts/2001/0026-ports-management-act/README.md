@@ -6,15 +6,16 @@ Attorney General's Office item 2001-0026, subject 22 - Marine. Source: <https://
 
 Note in the legislation history table: AN ACT TO THE MANAGEMENT OF HARBOURS AND WHARVES
 
-> PORTS MANAGEMENT ACT 2001 No. 26 of 2001 PORTS MANAGEMENT ACT 2001 No. 26 of 2001 AN ACT TO THE MANAGEMENT OF HARBOURS AND WHARVES I assent, TAUFA'AHAU TUPOU IV, 21st September, 2002 [30th October, 2001] BE IT ENACTED by the King and Legislative Assembly of Tonga in the Legislature of the Kingdom as follows: -
+> PORTS MANAGEMENT ACT AN ACT TO THE MANAGEMENT OF HARBOURS AND WHARVES Commencement [1st October, 2003]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2001-10-30 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2001/2001-0026/PortsManagementAct2001_1.pdf> |
+| 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2001/2001-0026/PortsManagementAct_2.pdf> |
 
 | File | Provision |
 | --- | --- |
-| [sec-001.md](sec-001.md) | Section 1. Short title and commencement |
+| [sec-001.md](sec-001.md) | Section 1. Short title |
 | [sec-002.md](sec-002.md) | Section 2. Interpretation |
 | [sec-003.md](sec-003.md) | Section 3. Application and mandate |
 | [sec-004.md](sec-004.md) | Section 4. Appointments and responsibilities |
@@ -38,8 +39,8 @@ Note in the legislation history table: AN ACT TO THE MANAGEMENT OF HARBOURS AND 
 | [sec-022.md](sec-022.md) | Section 22. Exemptions |
 | [sec-023.md](sec-023.md) | Section 23. Evasion |
 | [sec-024.md](sec-024.md) | Section 24. Interest on overdue accounts |
-| [sec-025.md](sec-025.md) | Section 25. Pilotage Authority |
-| [sec-026.md](sec-026.md) | Section 26. Pilotage Areas |
+| [sec-025.md](sec-025.md) | Section 25. Pilotage authority |
+| [sec-026.md](sec-026.md) | Section 26. Pilotage areas |
 | [sec-027.md](sec-027.md) | Section 27. Pilotage |
 | [sec-028.md](sec-028.md) | Section 28. Exemptions from pilotage |
 | [sec-029.md](sec-029.md) | Section 29. Compulsory pilotage |
@@ -49,7 +50,7 @@ Note in the legislation history table: AN ACT TO THE MANAGEMENT OF HARBOURS AND 
 | [sec-033.md](sec-033.md) | Section 33. The role of pilot and master |
 | [sec-034.md](sec-034.md) | Section 34. Owner and master liable for damage |
 | [sec-035.md](sec-035.md) | Section 35. Civil liability for loss or damage |
-| [sec-036.md](sec-036.md) | Section 36. Dangerous Goods |
+| [sec-036.md](sec-036.md) | Section 36. Dangerous goods |
 | [sec-037.md](sec-037.md) | Section 37. Penalty for obstructing Ministry |
 | [sec-038.md](sec-038.md) | Section 38. Reporting false information |
 | [sec-039.md](sec-039.md) | Section 39. False information as to vessel characteristics |
@@ -59,8 +60,8 @@ Note in the legislation history table: AN ACT TO THE MANAGEMENT OF HARBOURS AND 
 | [sec-043.md](sec-043.md) | Section 43. Master, owner or agent liable for damage |
 | [sec-044.md](sec-044.md) | Section 44. Power to detain |
 | [sec-045.md](sec-045.md) | Section 45. Evidence of identity |
-| [sec-046.md](sec-046.md) | Section 46. Confidential Documents |
+| [sec-046.md](sec-046.md) | Section 46. Confidential documents |
 | [sec-047.md](sec-047.md) | Section 47. Equipment not subject to distraint |
 | [sec-048.md](sec-048.md) | Section 48. Regulations |
-| [sch-1.md](sch-1.md) | SCHEDULE 1 |
+| [sch-1.md](sch-1.md) | SCHEDULE I |
 | [sch-2.md](sch-2.md) | SCHEDULE II |

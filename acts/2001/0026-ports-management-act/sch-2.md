@@ -13,4 +13,3 @@ LEGAL DESCRIPTION OF WHARVES AND WHARF AREAS
 1. Pasivulangi Wharf - Falehau
 5. NIUA FO'OU
 1. Futu Wharf - Futu
-Passed in the Legislative Assembly this 30th day of October, 2001.

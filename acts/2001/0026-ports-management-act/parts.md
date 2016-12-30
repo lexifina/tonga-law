@@ -7,5 +7,5 @@
 - PART VI - PORT FEES AND RATES (before sec-012)
 - PART VII - PILOTAGE (before sec-013)
 - PART VIII - DANGEROUS GOODS (before sec-036)
-- PART IX -OFFENCES (before sec-037)
+- PART IX - OFFENCES (before sec-037)
 - PART X - MISCELLANEOUS PROVISIONS (before sec-043)
