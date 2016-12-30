@@ -6,11 +6,12 @@ Attorney General's Office item 2004-0008, subject 06 - Family. Source: <https://
 
 Note in the legislation history table: AN ACT TO REGULATE GUARDIANSHIP, ACCESS, CUSTODY AND CUSTOMARY ADOPTION
 
-> GUARDIANSHIP ACT 2004 No. 8 of 2004 GUARDIANSHIP ACT 2004 No. 8 of 2004 AN ACT TO REGULATE GUARDIANSHIP, ACCESS, CUSTODY AND CUSTOMARY ADOPTION I assent, TAUFA'AHAU TUPOU IV, 23rd August, 2004 [29th July, 2004] BE IT ENACTED by the King and the Legislative Assembly of Tonga in the Legislature of the Kingdom as follows:
+> GUARDIANSHIP ACT AN ACT TO REGULATE GUARDIANSHIP, ACCESS, CUSTODY AND CUSTOMARY ADOPTION Commencement [23 August 2004]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2004-07-29 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2004/2004-0008/GuardianshipAct2004_1.pdf> |
+| 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2004/2004-0008/GuardianshipAct_2.pdf> |
 
 | File | Provision |
 | --- | --- |
@@ -24,6 +25,7 @@ Note in the legislation history table: AN ACT TO REGULATE GUARDIANSHIP, ACCESS, 
 | [sec-008.md](sec-008.md) | Section 8. Wards of Court |
 | [sec-009.md](sec-009.md) | Section 9. Removal of guardian |
 | [sec-010.md](sec-010.md) | Section 10. Custody orders |
+| [sec-010a.md](sec-010a.md) | Section 10A. Order for name change |
 | [sec-011.md](sec-011.md) | Section 11. Disputes between guardians |
 | [sec-012.md](sec-012.md) | Section 12. Access rights |
 | [sec-013.md](sec-013.md) | Section 13. Variation or discharge of orders |
@@ -31,5 +33,5 @@ Note in the legislation history table: AN ACT TO REGULATE GUARDIANSHIP, ACCESS, 
 | [sec-015.md](sec-015.md) | Section 15. Welfare of the child paramount |
 | [sec-016.md](sec-016.md) | Section 16. Proceedings not open to public |
 | [sec-017.md](sec-017.md) | Section 17. Costs |
-| [sec-018.md](sec-018.md) | Section 18. Power of court to appoint counsel |
+| [sec-018.md](sec-018.md) | Section 18. Power of Court to appoint counsel |
 | [sec-019.md](sec-019.md) | Section 19. Regulations |
