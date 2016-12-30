@@ -1,8 +1,6 @@
-PLANT QUARANTINE (FEES) REGULATION 1997
-GS 7 of 1997
-PLANT QUARANTINE ACT
-[24th October 1997]
-IN EXERCISE of the powers conferred on him by Section 3 of the Plant Quarantine Act, Cap 127, as amended, the Minister of Agriculture and Forestry, with the consent of the Privy Council, makes the following regulations:
+PLANT QUARANTINE (FEES) REGULATION
+Made under section 3 of the Plant Quarantine Act
+Commencement [24th October 1997]
 1. This regulation may be cited as the Plant Quarantine (Fees) Regulation 1997.
 2. The fees payable in respect of plant quarantine are set out below.
 2A TREATMENT
@@ -10,8 +8,7 @@ FUMIGATION
 (a) Small Chamber (1.1 m3) $10.00
 (b) All other fumigation chambers including sheet fumigation
 $7.75 per m3 or part thereof (maximum) of $130.00 per container and/or chamber).
-HEAT STERILISATION Sterilisation of goods by heat in an oven $7.75 per 0.2 m3 or
-part thereof for each 24 period or part thereof.
+HEAT STERILISATION Sterilisation of goods by heat in an oven $7.75 per 0.2 m3 or part thereof for each 24 period or part thereof.
 WASTE DISPOSAL Disposal/incineration of quarantinable material e.g. war ships
 $0.40 per kilogram.
 STEAM CLEANING Per consignment $15.00 per hour or part thereof.
@@ -26,8 +23,7 @@ EXAMINATION FOR IMPORT OR EXPORT
 $2.00
 (e) Examination of goods, other than at an airport for the issuing of a Phytosanitary Certificate (Max. 30 mins)
 $4.00
-AIRCRAFT CLEARANCE (NORMAL HOURS)
-(a) Light aircraft $50.00
+AIRCRAFT CLEARANCE (NORMAL HOURS) (a) Light aircraft $50.00
 (b) Narrow-bodied aircraft (untreated) $80.00
 (c) Narrow-bodied aircraft (treated) $50.00
 (d) Wide-bodied aircraft (untreated) $120.00
@@ -48,4 +44,4 @@ $2.00 per hour
 2E MISCELLANEOUS FEES
 (a) Hire of forklift and driver $25.00per hour
 (b) Any other activity not specified in these Regulations $4.00 per officer per half hour or part thereof including travelling
-Made this 31 day of October 1997
+ENDNOTES
