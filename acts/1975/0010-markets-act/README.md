@@ -6,17 +6,18 @@ Attorney General's Office item 1975-0010, subject 17 - Commerce. Source: <https:
 
 Note in the legislation history table: AN ACT TO PROVIDE FOR THE ESTABLISHMENT AND REGULATION OF MARKETS
 
-> MARKETS ACT Acts 10 of 1975, 14 of 1977, 37 of 1988, 46 of 1988 AN ACT TO PROVIDE FOR THE ESTABLISHMENT AND REGULATION OF MARKETS Commencement [30th January, 1976]
+> MARKETS ACT AN ACT TO PROVIDE FOR THE ESTABLISHMENT AND REGULATION OF MARKETS Commencement [30th January, 1976]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 1988-12-31 | revised-edition-1988 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/1975/1975-0010/MarketsAct_1.pdf> |
+| 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/1975/1975-0010/MarketsAct_2.pdf> |
 
 | File | Provision |
 | --- | --- |
-| [sec-001.md](sec-001.md) | Section 1. Short title. |
-| [sec-002.md](sec-002.md) | Section 2. Interpretation. |
-| [sec-003.md](sec-003.md) | Section 3. Minister may establish Government markets. |
-| [sec-004.md](sec-004.md) | Section 4. Market Authorities. |
-| [sec-005.md](sec-005.md) | Section 5. Regulations. |
-| [sec-006.md](sec-006.md) | Section 6. Application. |
+| [sec-001.md](sec-001.md) | Section 1. Short title |
+| [sec-002.md](sec-002.md) | Section 2. Interpretation |
+| [sec-003.md](sec-003.md) | Section 3. Minister may establish Government markets |
+| [sec-004.md](sec-004.md) | Section 4. Market Authorities |
+| [sec-005.md](sec-005.md) | Section 5. Regulations |
+| [sec-006.md](sec-006.md) | Section 6. Application |
