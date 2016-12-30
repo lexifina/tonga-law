@@ -6,15 +6,16 @@ Attorney General's Office item 2003-0029, subject 11 - Revenue. Source: <https:/
 
 Note in the legislation history table: AN ACT TO PROVIDE FOR CONSUMPTION TAX AND MATTERS INCIDENTAL THERETO
 
-> CONSUMPTION TAX ACT 2003 Act 29 of 2003 CONSUMPTION TAX ACT 2003 Act 29 of 2003 AN ACT TO PROVIDE FOR CONSUMPTION TAX AND MATTERS INCIDENTAL THERETO I assent, TAUFA 'AHAU TUPOU IV, 17th March, 2004 [27th October, 2003] BE IT ENACTED by the King and Legislative Assembly of Tonga in the Legislature of the Kingdom as follows:
+> CONSUMPTION TAX ACT AN ACT TO PROVIDE FOR CONSUMPTION TAX AND MATTERS INCIDENTAL THERETO Commencement [see endnotes]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2003-10-27 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2003/2003-0029/ConsumptionTaxAct2003_1.pdf> |
+| 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2003/2003-0029/ConsumptionTaxAct_2.pdf> |
 
 | File | Provision |
 | --- | --- |
-| [sec-001.md](sec-001.md) | Section 1. Short title and commencement |
+| [sec-001.md](sec-001.md) | Section 1. Short title |
 | [sec-002.md](sec-002.md) | Section 2. Interpretation |
 | [sec-003.md](sec-003.md) | Section 3. Fair market value |
 | [sec-004.md](sec-004.md) | Section 4. Supplies |
@@ -28,6 +29,7 @@ Note in the legislation history table: AN ACT TO PROVIDE FOR CONSUMPTION TAX AND
 | [sec-012.md](sec-012.md) | Section 12. Post sale adjustments |
 | [sec-013.md](sec-013.md) | Section 13. Time of import |
 | [sec-014.md](sec-014.md) | Section 14. Value of import |
+| [sec-014a.md](sec-014a.md) | Section 14A. Alternate means of valuation of import |
 | [sec-015.md](sec-015.md) | Section 15. Reverse charge on supply of foreign services |
 | [sec-016.md](sec-016.md) | Section 16. Consumption Tax in a Consumption Tax period |
 | [sec-017.md](sec-017.md) | Section 17. Input tax credits |

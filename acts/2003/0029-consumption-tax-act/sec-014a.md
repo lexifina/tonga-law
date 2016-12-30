@@ -1,0 +1,2 @@
+# Section 14A. Alternate means of valuation of import
+The Minister may, if the value of an import of goods cannot be determined under section 14(a) or if he is satisfied that the value of an import of goods ascertained under section 14(a) is not the correct value of the goods, treat the import of goods as a supply of goods made in Tonga at the relevant time and the value shall be determined in accordance with section 3.
