@@ -1,9 +1,10 @@
-# SCHEDULE I
+# SCHEDULE 1
 (Section 2)
 ILLICIT DRUGS
-The following drugs, designated by their international non-proprietary names or the names used in international conventions in force their isomers, esters and ethers, their salts, including the salts of any such isomer, ester or ether, and any preparations including any such substances are illicit drugs unless exempted by law;
+The following drugs, designated by their international non-proprietary names or the names used in international conventions in force their isomers, esters and ethers, their salts, including the salts of any such isomer, ester or ether, and any preparations including any such substances are illicit drugs unless exempted by law -
+CLASS A
 (FROM SCHEDULE IV OF THE CONVENTION ON NARCOTIC DRUGS, 1961)
-Acetorphine Acetyl-alpha-methyl- Methyl-3fentanyl Cannabis and fentanyl Methyl-3thio - cannabis resin Alphacetylmethadol fentanyl Desomorphine Alpha-methylfentanyl MPPP Etorphine Beta-hydroxyfentanyl Para-fluorofentanyl Heroin Beta-hydroxy-methyl-3- PEPAP Ketobemidone fentanyl Thiofentanyl
+Acetorphine Acetyl-alpha-methyl- Methyl-3fentanyl fentanyl Methyl-3thio - Alphacetylmethadol fentanyl Desomorphine Alpha-methylfentanyl MPPP Etorphine Beta-hydroxyfentanyl Para-fluorofentanyl Heroin Beta-hydroxy-methyl-3- PEPAP Ketobemidone fentanyl Thiofentanyl
 (FROM SCHEDULE I OF THE CONVENTION ON PSYCHOTROPIC SUBSTANCES, 1971)
 Brolamphetainine Etryptamine Parahexyl Cathinone (+)-Lysergide PMA DET MDA Psilocine, psilotsin DMA Mescaline Psilocybine DMHP Methcathinone Rolicyclidine DMT Methyl-4 anuinorex STP, DOM DOET MMDA Tenamphetamine Eticyclidine MDMA Tenocyclidine N-ethyl MDA Tetrahydrocannabinol N-hydroxy MDA TMA
 (FROM SCHEDULE I OF THE CONVENTION ON NARCOTIC DRUGS, 1961)
@@ -13,8 +14,7 @@ Acetyldihydrocodeine Ethylmorphine Pholcodine Codeine Nicodicodine Propiram Dext
 (FROM SCHEDULE II OF THE CONVENTION ON PSYCHOTROPIC SUBSTANCES, 1971)
 Amphetamine Methamphetamine Phenmetrazine Dexamphetamine Methamphetamine racemate Secobarbital Fenetylline Methaqualone Zipeprol Levamphetamine Methylphenidate Mecloqualone Phencyclidine
 (FROM SCHEDULE III OF THE CONVENTION ON PSYCHOTROPIC SUBSTANCES, 1971)
-Amobarbital Cathine Pentazocine Buprenorphine Cyclobarbital Pentobarbital Butalbital Glutethimide Flunitrazepam
-(FROM SCHEDULE IV OF THE CONVENTION ON PSYCHOTROPIC SUBSTANCES, 1971)
+Amobarbital Cathine Pentazocine Buprenorphine Cyclobarbital Pentobarbital Butalbital Glutethimide Flunitrazepam (FROM SCHEDULE IV OF THE CONVENTION ON PSYCHOTROPIC SUBSTANCES, 1971)
 Allobarbital Ethinamate Methylprylon Alprazolam Ethyl loflazepate Midazolam Aminorex Etilamphetamine Nimetazepam Amphepramone Fencamfamin Nitrazepam Barbital Fenproporex Nordazepam Benzphetamine Fludiazepam Oxazepam Bromazepam Flurazepam Oxazolam Brotizolam Halazepam Pemoline Butobarbital Haloxazolam Phendimetrazine Camazepam Ketazolam Phenobarbital Chlordiazepoxide Lefetamine Phentermine Clobazam Loprazolam Pinazepam Clonazepam Lorazepam Pipradrol Clorazepate Lormetazepam Prazepam Clotiazepam Mazindol Pyrovalerone Clozazolam Medazepam Secbutabarbital Delorazepam Mefenorex Temazepam Diazepam Meprobamate Tetrazepam Estazolam Mesocarb Triazolam Ethchlorvynol Methylpheno-barbital Vinylbital
 OTHER ILLICIT DRUGS
 Ketamine
@@ -24,8 +24,10 @@ Gamma-butyrolactone (GBL)
 1, 4-butanediol (tetramethylene glycol)
 Anabolic and androgenic substances
 Growth hormones
+4-bromo 2, 5 dimethoxyamphetamine (Bromo DMA)
+CLASS Bb
+Cannabis and Cannabis resin
 Cannabis fruit
 Cannabis plant (whether fresh, dried, or otherwise) - that is, any part of any plant of the genus cannabis
 Cannabis seed
-Cannabis oil
-4-bromo 2, 5 dimethoxyamphetamine (Bromo DMA)
+Cannabis oil.

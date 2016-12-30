@@ -6,11 +6,12 @@ Attorney General's Office item 2003-0007, subject 04 - Crime. Source: <https://w
 
 Note in the legislation history table: AN ACT TO CONTROL ILLICIT DRUGS, CONTROLLED CHEMICALS AND EQUIPMENT
 
-> ILLICIT DRUGS CONTROL ACT 2003 Act 7 of 2003 ILLICIT DRUGS CONTROL ACT 2003 Act 7 of 2003 AN ACT TO CONTROL ILLICIT DRUGS, CONTROLLED CHEMICALS AND EQUIPMENT I assent, HRH PRINCE TUPOUTO'A, 23rd October, 2003 [18th of August, 2003] BE IT ENACTED by the King and the Legislative Assembly of Tonga in the Legislature of the Kingdom as follows:
+> ILLICIT DRUGS CONTROL ACT AN ACT TO CONTROL ILLICIT DRUGS, CONTROLLED CHEMICALS AND EQUIPMENT Commencement [18th of August, 2003]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2003-08-18 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2003/2003-0007/IllicitDrugsControlAct2003_1.pdf> |
+| 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2003/2003-0007/IllicitDrugsControlAct_2.pdf> |
 
 | File | Provision |
 | --- | --- |
@@ -48,10 +49,10 @@ Note in the legislation history table: AN ACT TO CONTROL ILLICIT DRUGS, CONTROLL
 | [sec-032.md](sec-032.md) | Section 32. Disposal and storage of seized illicit drugs |
 | [sec-033.md](sec-033.md) | Section 33. Forfeiture |
 | [sec-034.md](sec-034.md) | Section 34. Factual presumption relating to samples |
-| [sec-035.md](sec-035.md) | Section 35. Proof of prohibited import or export of an illicit drug under |
+| [sec-035.md](sec-035.md) | Section 35. Proof of prohibited import or export of an illicit drug under foreign law |
 | [sec-036.md](sec-036.md) | Section 36. Scientific analyst certificate |
 | [sec-037.md](sec-037.md) | Section 37. Offence of interfering with evidence |
 | [sec-038.md](sec-038.md) | Section 38. Regulations |
-| [sch-1.md](sch-1.md) | SCHEDULE I |
+| [sch-1.md](sch-1.md) | SCHEDULE 1 |
 | [sch-2.md](sch-2.md) | SCHEDULE 2 |
 | [sch-3.md](sch-3.md) | SCHEDULE 3 |
