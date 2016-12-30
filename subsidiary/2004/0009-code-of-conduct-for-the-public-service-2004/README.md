@@ -4,11 +4,12 @@ Attorney General's Office item 2004-0009. Source: <https://www.ago.gov.to/cms/le
 
 Note in the legislation history table: GS 9 of 2004 - Made under section 19 of the Public Service Act 2002
 
-> CODE OF CONDUCT FOR THE PUBLIC SERVICE 2004 GS 9 of 2004 CODE OF CONDUCT FOR THE PUBLIC SERVICE 2004 GS 9 of 2004 THE PUBLIC SERVICE ACT 2002 I assent, TAUFA'AHAU TUPOU IV, Date of Assent [Date] IN EXERCISE of the powers conferred by section 19 of the Public Service Act 2002, the Public Service Commission issues the following Code of Conduct with effect from the date of Gazetting.
+> CODE OF CONDUCT FOR THE PUBLIC SERVICE Made under section 19 of the Public Service Act Commencement [28 June 2004]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2004-01-01 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2004/2004-0009/CodeofConductforthePublicService2004_1.pdf> |
+| 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2004/2004-0009/CodeofConductforthePublicService2004_2.pdf> |
 
 | File | Provision |
 | --- | --- |
