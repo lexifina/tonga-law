@@ -4,11 +4,12 @@ Attorney General's Office item 2014-0004. Source: <https://www.ago.gov.to/cms/le
 
 Note in the legislation history table: GE 57/2014 This Regulations sets out the appointment, termination and duties of Justices of the Peace in Tonga.
 
-> MAGISTRATES' COURT (JUSTICE OF THE PEACE) REGULATIONS 2014 MAGISTRATES' COURT (JUSTICE OF THE PEACE) REGULATIONS 2014 MAGISTRATES COURT ACT The Lord Chief Justice, in exercise of the powers conferred by section 94A(5) of the Magistrates' Court Act, makes the following Regulations -
+> MAGISTRATES' COURT (JUSTICE OF THE PEACE) REGULATIONS Made under section 94A(5) of the Magistrates' Court Act Commencement [16 October, 2014]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2014-10-16 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2014/2014-0004/MagistratesCourtJusticeofthePeaceRegulations_1.pdf> |
+| 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2014/2014-0004/MagistratesCourtJusticeofthePeaceRegulations_2.pdf> |
 
 | File | Provision |
 | --- | --- |
@@ -23,4 +24,4 @@ Note in the legislation history table: GE 57/2014 This Regulations sets out the 
 | [reg-009.md](reg-009.md) | Regulation 9. Absence from office |
 | [reg-010.md](reg-010.md) | Regulation 10. Fees |
 | [reg-011.md](reg-011.md) | Regulation 11. Honorarium |
-| [sch.md](sch.md) | SCHEDULE 1 |
+| [sch.md](sch.md) | SCHEDULE |
