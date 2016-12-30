@@ -1,0 +1,2 @@
+# Section 9B. Other products associated with tobacco product
+Any person who manufactures or sells any product designed for or likely to appeal to children or young people under the age of 18 years that evokes or is likely to evoke an association with a tobacco product or brand, including but not limited to candy cigarettes, toys in the shape of cigarettes or other tobacco products, and similar products, commits an offence.

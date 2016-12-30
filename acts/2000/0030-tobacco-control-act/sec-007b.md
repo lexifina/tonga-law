@@ -1,0 +1,4 @@
+# Section 7B. Misleading labelling prohibited
+(1) Any person who packages or labels a tobacco product in a manner that allows a consumer or purchaser of tobacco products to be deceived or misled concerning its characteristics, properties, toxicity, composition, merit or safety commits an offence.
+(2) Any person who sells, distributes, or displays for sale or distribution, imports, or exports any tobacco product that displays any words, terms, markings or other identifiers on its package or label that are prescribed by regulations made under this Act as being misleading commits an offence.
+(3) Any requirements arising from this section do not exempt a manufacturer, importer or retailer of tobacco products of other obligations or liabilities to warn consumers of the risks of using tobacco products.
