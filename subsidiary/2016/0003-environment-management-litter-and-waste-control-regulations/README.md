@@ -4,15 +4,16 @@ Attorney General's Office item 2016-0003. Source: <https://www.ago.gov.to/cms/le
 
 Note in the legislation history table: The Regulations came into force on 30 May 2016 by Gazette Supplement Extraordinary No.24 of 2016.
 
-> ENVIRONMENT MANAGEMENT (LITTER AND WASTE CONTROL) REGULATIONS 2016 ENVIRONMENT MANAGEMENT (LITTER AND WASTE CONTROL) REGULATIONS 2016 ENVIRONMENT MANAGEMENT ACT 2010 IN EXCERCISE of the powers conferred by sections 19(1)(c) of the Environment Management Act 2010, the Minister of Environment with the consent of Cabinet, hereby makes the following Regulations -
+> ENVIRONMENT MANAGEMENT (LITTER AND WASTE CONTROL) REGULATIONS2016 2016 Revised Edition ENVIRONMENT MANAGEMENT ACT 2010 IN EXCERCISE of the powers conferred by sections 19(1)(c) of the Environment Management Act 2010, the Minister of Environment with the consent of Cabinet, hereby makes the following Regulations - Commencement [30 May, 2016]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2016-05-30 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2016/2016-0003/EnvironmentManagementLitterandWasteControlRegulations2016_1.pdf> |
+| 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2016/2016-0003/EnvironmentManagementLitterandWasteControlRegulations2016_2.pdf> |
 
 | File | Provision |
 | --- | --- |
-| [reg-001.md](reg-001.md) | Regulation 1. Short title |
+| [reg-001.md](reg-001.md) | Regulation 1. Short Title |
 | [reg-002.md](reg-002.md) | Regulation 2. Interpretation |
 | [reg-003.md](reg-003.md) | Regulation 3. Offence to litter |
 | [reg-004.md](reg-004.md) | Regulation 4. Duty to keep land and premises clean |
