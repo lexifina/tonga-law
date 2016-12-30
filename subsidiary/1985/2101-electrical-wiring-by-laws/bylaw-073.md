@@ -1,0 +1,2 @@
+# By-law 73. Additional requirements for flexible conduit systems
+Where flexible conduit is used, bonding of metallic parts shall be by means of a separate earth-continuity conductor complying with the requirements of by-law 149 hereof, and any adaptor connecting the flexible conduit to any metal conduit, duct or troughing shall be of a type suitable for the connection of the earth-continuity conductor thereto. Where necessary, flexible conduit shall be adequately supported.

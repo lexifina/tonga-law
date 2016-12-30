@@ -1,0 +1,3 @@
+# By-law 101. Control of appliances
+(1) Every appliance, excepting a clock, or a bell transformer fed from a separate subcircuit, that is not supplied from an adjacent plug socket shall be controlled by a manually operated switch, fuse switch, or push-button switch mounted within easy reach for normal operation and which shall be additional to any automatic control device, and arranged to isolate the appliance effectively from the supply.
+(2) If a manually operated switch, fuse switch, or push button referred to in paragraph (1) of this by-law, is remote from the appliance, an additional means of isolation shall be provided adjacent to the appliance or, alternatively, provision shall be made for the remote means of isolation to be effectively locked in the off position.

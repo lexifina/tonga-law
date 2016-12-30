@@ -1,0 +1,3 @@
+# By-law 127. Screening of live parts
+(1) All live parts of an installation, including all apparatus and conductors but excluding the lamps except in the neighbourhood of their terminals, shall be provided with effective screens of earthed metal or insulating material of mechanical strength adequate to withstand the conditions of normal service, save that for installations on the exterior of a building those live parts may alternatively be so situated as to be accessible only to authorised persons.
+(2) Insulating material used for the purposes of subsection (1) of this by-law shall be incombustible, non-hygroscopic, and non-tracking.

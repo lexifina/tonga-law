@@ -1,0 +1,3 @@
+# By-law 17. Marking of cables
+(1) Every cable, flexible cable, and flexible cord insulated, or sheathed, or both insulated and sheathed, with rubber or thermoplastic material shall have an acceptable marking or equivalent means of identifying throughout its entire length that it is the product of a particular manufacturer.
+(2) Cables, flexible cables, and flexible cords insulated, or sheathed, or both insulated and sheathed, with rubber or thermoplastic material and having a grade of insulation other than 300-volt grade shall have a readily identifiable permanent marking to indicate the grade. The marking shall appear at intervals of not more than 300 mm.

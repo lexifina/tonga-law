@@ -1,0 +1,6 @@
+# By-law 150. Earthing lead
+(1) In every installation connected to a multiple earthed-neutral system, or to some other source of supply having one conductor connected to earth, the following shall apply -
+(a) A separate and independent earthing lead shall, except as provided in subsection (2) of this by-law, be taken from the neutral busbar fitted to the main switchboard controlling the installation to an earth electrode that complies with the requirements of by-law 153 hereof;
+(b) At the main switchboard, the earthing lead shall terminate in a separate cable socket which shall be either a soldering socket, or a permanently attached cable socket of some other approved type, and which shall be securely and effectively connected to the neutral busbar (or stud) by means of a nut and locknut in a manner that will permit separation of the cable socket from the busbar (or stud) for the purpose of testing;
+(c) The earthing lead shall be of high-conductivity copper having a cross-sectional area in accordance with table 8 of these by-laws.
+(2) Where the provisions of by-law 152(3) hereof apply, the separate and independent earthing lead shall be connected to the Board's distribution line neutral.

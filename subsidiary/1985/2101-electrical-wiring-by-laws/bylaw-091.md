@@ -1,0 +1,7 @@
+# By-law 91. Risk of overheating
+Every item of apparatus, including any resistor, inductor, capacitor, transformer, or rectifier, shall comply with the following requirements:
+(a) Fixed apparatus of rating exceeding 60 watts shall be adequately ventilated and either enclosed in a suitably designed incombustible enclosure or so mounted that no wood (except hardwood) or other combustible material is within 300 mm measured vertically above, or 150 mm measured in any other direction from the apparatus:
+(b) Where the temperature of any part of the enclosure of fixed apparatus is liable to exceed 80° C, the case shall be so located or guarded as to prevent accidental contact therewith:
+(c) Every rotating electrical machine fixed in a situation in which the surrounding air exceeds the limit of temperature permitted for the cooling air in the appropriate standard specification shall be of special construction or reduced rating, or (alternatively) of the pipe-ventilated, forced-draught, or induced-draught type, connected by ventilating ducts to a cool-air supply:
+(d) A lamp which is near to, or might come into contact with, flammable material, shall be enclosed or protected by a robust shade or guard of non-flammable material. Celluloid shall not be used near a lamp or other source of heat:
+(e) Where oil-filled apparatus of capacity exceeding a total of 100 litres is used, means .shall be provided to prevent the escape of oil into any other part of the building.

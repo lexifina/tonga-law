@@ -1,0 +1,2 @@
+# By-law 27. Position of apparatus
+Every piece of electrical apparatus which requires operation or attention in normal use shall be so installed that adequate means of access and working space are afforded for its operation or attention. Every electric motor shall be controlled by an effective switch or switches for starting and stopping, and the Switch or switches shall be so placed as to be readily accessible to and easily operated by the person in charge of the motor.

@@ -1,0 +1,72 @@
+# By-law 2. Interpretation
+(1) In these by-laws, unless the context otherwise requires -
+"Accessible" means not permanently closed in by the structure or finish of the building;
+"Accessory" means any device, other than a lighting fitting associated with the wiring and current using appliances of an installation; and includes a switch, a fuse, a plug, a socket, a lampholder, and a ceiling rose;
+"Adaptor" means a lampholder adaptor as defined in this subsection;
+"Aerial conductor" means any conductor which is supported above the ground and which, or the covering of which, is directly exposed to the open air; "All-insulated", in relation to any accessory, appliance, fitting, or other device, means covered with a non-conducting material in such manner that it is impossible when the device is in use for any person to make accidental or unintentional contact with any metal liable to become alive;
+"Appliance" means any device which utilises electricity for a particular purpose;
+"Authorised Inspector" means in respect of any electrical installation, a person authorised under the Electric Power Boards Act, Regulation or By-laws as an Inspector of electrical wiring and authorised by the Board to inspect the installation;
+"Board" means the Tonga Electric Power Board;
+"Cable" means a length of insulated single conductor (solid or stranded), or two or more such conductors, each provided with its own insulation which are laid up together, which insulated conductor or conductors may or may not be provided with an overall mechanical protective covering;
+"Caravan" means any structure designed or adapted for human habitation which is designed to be moved from one place to another (whether by being towed or being transported on a motor vehicle or trailer) and any other vehicle designed or adapted for human habitation; but does not include a tent;
+"Circuit" means an arrangement of conductors for the purpose of carrying current;
+"Circuit breaker" means a mechanical device for making and breaking a circuit, both under normal conditions and abnormal conditions, the breaking of the circuit being by automatic operation;
+"Conductor" means any wire, cable, bar or tube used for conducting electricity;
+"Consumer" means any body or person supplied, or entitled to be supplied with electricity by the Tonga Electric Power Board; and includes any person who, being under no disability and being competent to receive a supply, is willing to enter into a contract with the Board for electricity to be supplied to him at a point within the Board's area of supply on the terms and subject to the conditions generally prevailing for those contracts within the Board's area of supply;
+"Damp situation" means a situation in which moisture is either permanently present, or intermittently present to such an extent as to be likely to impair the effectiveness or safety of an installation conforming to the requirements for ordinary situations;
+"Distribution board" means an assembly of parts, including one or more fuses or other excess-current protective devices, arranged for the distribution of electricity to subcircuits or to other distribution board or both; "Distribution line" means an electric line from which electricity can be supplied to the service lines of consumers;
+"Double insulation" means -
+(a) in the case of a conductor, that insulating material intervenes not only between the conductor and its surrounding envelope (if a cable) or immediate support (if bare), but also between the envelope or support and earth;
+(b) in the case of a portable appliance having accessible metal parts, that protective insulation is provided in addition to the normal functional insulation in order to protect against electric shock in case of a breakdown of the functional insulation;
+"Earthed" means effectually connected to the general mass of the earth;
+"Earth-continuity conductor" means the conductor, including any clamp, connecting to the earthing lead or to each other those parts of an installation which are required to be earthed, which conductor may be in whole or in part the metal conduit or the metal sheath of the cables, or the special continuity conductor of a cable or flexible cord incorporating the conductor;
+"Earth electrode" means a metal rod or rods, or a system of underground metal water pipes or other conducting object, providing an effectual connection with the general mass of earth;
+"Earthed metal" means metal that is directly or indirectly in electrical contact with earth;
+"Earthing lead" means the final conductor by which the connection to the earth electrode is made;
+"Electric-discharge lamp" means an electric lamp comprising a hermetically sealed bulb or tube containing gas or metal or both intended to be vapourised during operation and fitted with electrodes between which a discharge of electricity takes place, the useful light being emitted from or excited by the discharge through the gas or vapour on being so emitted and excited;
+"Electric line" means any conductor or conductors used for conveying, transmitting, or distributing electricity;
+"Electrical hazard" means danger from electricity to life or property or both;
+"Electrode boiler" or "electrode water heater" means apparatus for the electrical heating of water or other liquid by the passage of electric current between electrode immersed therein or through a resistor which owing to its being in electrical contact with the water or other liquid is in this respect indistinguishable from an electrode;
+"Extra-high voltage" means any voltage exceeding 6,600 volts;
+"Extra-low voltage" means any voltage normally not exceeding 32 volts alternating current or 50 volts direct current; "Fixed wiring" means all conductors forming part of the electrical installation between the point of entry and any point;
+"Flameproof enclosure" means an enclosure for electrical apparatus which will withstand without injury any explosion of prescribed flammable gas that may occur within it under practical conditions of operations within the rating of the apparatus and recognised overloads (if any) associated therewith, and will prevent the transmission of flame such as will ignite any prescribed flammable gas that may be present in the surrounding atmosphere;
+"Flammable" means capable of being easily ignited;
+"Flexible cable" means a cable consisting of one or more cores, each formed of a group of wires, the diameters of the wires and the insulating material being such as to afford flexibility;
+"Flexible cord" means a flexible cable in which the cross-sectional area of each conductor does not exceed 4 mm (56.30 mm) or equivalent;
+"Fuse" means a device for opening a circuit by means of a conductor designed to melt when an excessive current flows: and includes all the parts that form the complete device;
+"Manager" means the Manager of the Tonga Electric Power Board established under the Tonga Electric Power Board Act, as amended;
+"High voltage" means any voltage exceeding 650 volts but not exceeding 6,600 volts;
+"Incombustible" or "non-ignitable" in relation to a material means that the material neither burns nor gives off flammable vapours in sufficient quantity to ignite at a pilot flame when heated;
+"Intrinsically safe" -
+(a) in relation to a circuit, means that any electrical sparking that may occur in normal working under specified conditions and with the prescribed components, is incapable of causing an ignition of the prescribed flammable gas or vapour;
+(b) in relation to apparatus, means that it is so constructed that when installed and operated under specified conditions any electrical sparking that may occur in normal working, either in the apparatus or in the circuit associated therewith, is incapable of causing an ignition of the prescribed flammable gas or vapour;
+"Isolating switch" means a switch suitable for disconnecting a circuit under no-load conditions only;
+"Joint box" means a box forming part of wiring installation and provided to contain joints in the conductors of the cables of the installation;
+"Lampholder adaptor" means an accessory for insertion into a lampholder for the purpose of connecting to the supply a current-using appliance; "Lighting fitting" means a device for supporting or containing a lamp or lamps together with any lampholder, shade, or reflector, and includes a pendant with a ceiling rose, an electrolier, or a portable standard;
+"Live" or "alive" in relation to a conductor of electricity, means charged with electricity so that a difference in electrical potential exists between the conductor and earth;
+"Low voltage" means any voltage normally exceeding 32 volts alternating current or 50 volts direct current, but not exceeding 250 volts in either case;
+"Medium voltage" means any voltage normally exceeding 250 volts but not exceeding 650 volts;
+"Multiple-earthed-neutral" or "M.E.N." means a neutral conductor of any low-voltage or medium-voltage alternating-current system, being a conductor that is earthed at the source of supply and at one or more other points along the distribution of service line, and at each consumer's premises, the resistance between any point of the neutral conductor and earth not exceeding 10 ohms;
+"Neutral-screened cable" means a cable consisting of one or more insulated cores surrounded by an outer stranded conductor;
+"Non-reversible", in relation to any accessory in the nature of an adaptor, or a plug and socket, for connecting apparatus, means so constructed and installed that the respective conductors between the adaptor or plug and accessory are always connected to the same pole, phase, neutral or earthed conductor as the case may be;
+"Point" means a termination of the fixed wiring intended for the attachment of a lighting fitting or of a device for connecting to the supply a current-using appliance;
+"Point of attachment" means the point at which the aerial conductors of a service line or, as the case may be, of a consumer's line are terminated on a building or structure;
+"Point of entry" means the point at which a service main or a combined overhead or underground service-line and service-main cable enters a building;
+"Point of supply" means the point at which connection is made between the service-line conductors and the service-main conductors; and where an overhead-line connector box is used, the connection between service line and service main is deemed to be made at the terminals of the box; and where an overhead or underground cable is used as a combined service line and service main the terminals at which the cable terminates on the premises are deemed to be the point of supply;
+"Portable appliance" means an appliance that from the nature of its use requires to be moved while it is working or is so designed that it can readily be moved while it is working and is connected to the fixed wiring by means of a flexible cord and plug or adaptor;
+"Premises" include any land owned or occupied by a consumer or the Board, as the case may be, on which electricity is generated, transmitted, or used; but does not include any public street or road;
+"Readily accessible" means able to be reached quickly and without climbing over or removing any obstruction or resorting to any device for climbing;
+"Semi-portable appliance" means an appliance, not being a portable appliance as defined in these regulations, that from the nature of its use requires to be moved or is capable of being moved to a new position from time to time while it is working or between the periods when it is working;
+"Service fuse" means a fuse installed by the Board for interrupting the supply to an installation on a consumer's premises from the Board's lines;
+"Service lift" means a lift the car of which has a floor area not exceeding 1 m and a height not exceeding 1.25 m and which is used only for the purpose of carrying goods or material or both and which is operated from outside the lift well;
+"Service line" means an electric line connecting a consumer's installation to a distribution line;
+"Service main" means that portion of the wiring on a consumer's premises between the main switchboard and the service line from which supply is obtained;
+"Source of supply" means either the generating station, the substation, the transformer, or the secondary battery as the case may be, which is the place where electricity at the voltage at which it is delivered to the consumer, is derived;
+"Subcircuit" means that portion of a circuit extending beyond the final circuit breaker or set of fuses;
+"Submain" means those cables connecting a main switchboard or distribution board to any other distribution board, which cables shall be deemed to have their origin at the load terminals of the fuses or circuit breaker protecting them;
+"Switchboard" means an assemblage of switchgear with or without instruments, but does not include a group of local switches on a subcircuit or any panel, on the premises of a consumer, that is used exclusively to house any meter, or control device, owned by the Board;
+"Switchgear" means any apparatus for controlling the distribution of electricity, or for controlling or protecting electrical circuits, machines, and current-using appliances;
+"Theatre" means any building -
+(a) In respect of which an exhibitor's licence for the projection of cinematograph, television or video films under the Cinematograph Act and Regulations;
+"Unattended", in relation to a motor, means that it is automatically controlled or that there is no person normally in attendance on it or on a machine or machines which it operates;
+"Voltage" means the difference of potential between conductors or between conductors and earth.

@@ -1,0 +1,4 @@
+# By-law 100. Semi-portable appliances
+(1) Subject to the provisions of paragraph (2) of this by-law every semi-portable appliance shall be provided with or used in conjunction with a safeguard suitable for the purpose of ensuring the safe operation of the appliance under the conditions of its use.
+(2) Every curd mill or similar appliance in a dairy factory, and every concrete mixer and concrete vibrator, that is connected to the fixed wiring by means of a flexible cord or flexible cable and plug or adaptor shall be provided with or used in conjunction with a safeguard of a type which is one of the types described in by-law 99(4) hereof and which is specified in paragraph (5) of that by-law as suitable for the conditions of use that for the time being apply.
+(3) No semi-portable appliance connected to the fixed wiring by means of a plug or adaptor shall be used in any bathroom.

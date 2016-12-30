@@ -1,0 +1,4 @@
+# By-law 69. Additional requirements for cables that are metal sheathed or
+armoured or both
+(1) Metal sheaths and armour of cables and associated accessories shall be earthed in accordance with the requirements of Part VIII of these by-laws which relates to earthing, and if the sheath and armour of either is used as the earth-continuity conductor the requirements of by-law 149 hereof shall be complied with. Where non-metallic joint boxes are used, means shall be provided to maintain the continuity, such as a metal strip having a resistance not greater than that of the sheath of the largest cable entering the box.
+(2) Unarmoured metal-sheathed cables in which each core within the sheathing is independent mechanically of any other core and where unfilled interstices exist between the cores and the sheathing shall contain a bare earth-continuity conductor within the sheathing.

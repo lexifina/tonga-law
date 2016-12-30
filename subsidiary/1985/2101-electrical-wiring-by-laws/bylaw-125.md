@@ -1,0 +1,2 @@
+# By-law 125. Switches
+Any switch not specifically designed to break an inductive load of its full rated capacity shall, if used to control a discharge-lamp circuit, have a current rating of not less than twice the total steady current which it is required to carry, or, if used to control filament lamps and discharge lamps, have a current rating of not less than the sum of the current flowing in the filament lamps and twice the total steady current flowing in the discharge-lamp circuit.

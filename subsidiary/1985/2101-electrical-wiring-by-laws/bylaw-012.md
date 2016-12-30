@@ -1,0 +1,8 @@
+# By-law 12. Conditions of issue of permit
+(1) Every permit issued in accordance with by-law 10 hereof shall be deemed to authorise the installation of the electrical wiring and appliances only on condition that -
+(a) the work is commenced within a reasonable period from the date of issue thereof and as notified on the permit and if the work is not commenced within the period the permit shall be void and of no effect;
+(b) the work is completed within a reasonable time from the commencement thereof, and if the work be not in the opinion of the Board so completed the Board may by notice in writing to the person to whom the permit was issued withdraw the same and the same shall thereupon cease to have effect;
+(c) during the currency of the permit no further permit shall be issued for the same work;
+(d) the person undertaking to carry out the work shall, on completion of such work, notify the Board in writing that the work is completed, and that the tests prescribed in Part IX hereof have been satisfied and that, to the best of his knowledge and belief, the installation may be safely connected with the source from which electricity is available. The notice shall include the name and registration number of the electrician in charge of the work, and the results of the prescribed tests;
+(e) when instructed in writing by the owner or occupant of the premises in which work is to be done, the Board may by notice in writing to the person to whom the permit was issued, withdraw the same.
+(2) Every person who fails to comply with an obligation to notify the Board imposed on him by subsection (1)(d) of this by-law commits an offence and shall be liable on summary conviction to a fine not exceeding $20.

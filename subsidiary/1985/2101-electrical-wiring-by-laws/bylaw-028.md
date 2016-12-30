@@ -1,0 +1,2 @@
+# By-law 28. Precautions for special conditions
+All electrical apparatus and conductors exposed to weather, corrosive atmospheres, or other adverse conditions shall be so constructed or protected as may be necessary to prevent danger arising from such exposure. Where the conditions comprise exposure to flammable surroundings or an explosive atmosphere, the conductor or apparatus shall be protected by an enclosure of an appropriate standard of construction, or be otherwise of such construction or intrinsically safe characteristics as to prevent danger.

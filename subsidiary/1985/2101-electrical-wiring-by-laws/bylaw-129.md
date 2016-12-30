@@ -1,0 +1,2 @@
+# By-law 129. Voltage of 300-650 volts
+Discharge-lamp equipment which operates under steady running conditions at an r.m.s, voltage exceeding 300 volts but does not use a voltage exceeding 650 volts r.m.s, measured on open circuit, shall either be inaccessible to unauthorised persons or be so designed and installed that no live metal is exposed in such a manner that it may be touched when a lamp is inserted or removed.

@@ -1,0 +1,2 @@
+# By-law 110. Additional requirements for electric toys
+Electric toys shall be operated only at extra-low voltage from a battery or from the secondary side of a double-wound transformer connected to a low-voltage alternating-current circuit, and the transformer shall comply with the requirements relating to transformers for use with electrically operated toys which may be stipulated under these by-laws.

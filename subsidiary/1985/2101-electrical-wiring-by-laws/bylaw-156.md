@@ -1,0 +1,2 @@
+# By-law 156. Responsibility for inspection and testing
+The inspection and testing prescribed in by-laws 157 to 160 hereof are to be carried out by, or under the direction of the electrician in charge of the work; and that electrician shall commit an offence and shall be liable on summary conviction to a fine not exceeding $20 if he fails to carry out or ensure the carrying out of any such inspection or test.

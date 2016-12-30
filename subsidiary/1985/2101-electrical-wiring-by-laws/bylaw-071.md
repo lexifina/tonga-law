@@ -1,0 +1,5 @@
+# By-law 71. Additional requirements for metal conduit systems
+(1) Metal conduits shall be earthed in accordance with the requirements of part VIII of these by-laws, which relates to earthing, and shall be mechanically and electrically continuous across all joints. If the conduit is used as an earth-continuity conductor the requirements of by-law 149 hereof shall be complied with.
+(2) Cables of alternating current systems installed in steel conduit shall always be so bunched that the cables of all phases and the neutral (if any) are drawn into the same conduit.
+(3) Conduit systems not intended to be gas tight be self ventilating, and drainage outlets shall be provided at any points in the installation and drainage outlets shall be provided at any points in the installation where condensed moisture might otherwise collect.
+(4) Where aluminium-alloy or zinc-base-alloy conduits and conduit fittings are used they shall be installed in compliance with the relevant requirements of by-laws 61, 64, and 70.

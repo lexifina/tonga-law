@@ -1,0 +1,2 @@
+# By-law 23. Protection against excess current
+Every distinct circuit shall be protected against excess current and energy by means of a suitable fuse or automatic circuit breaker of adequate breaking capacity suitably located and of such construction as to prevent danger from over-heating, arcing, or the scattering of hot metal when it comes into operation and as to permit the ready renewal of fusible metal without danger.

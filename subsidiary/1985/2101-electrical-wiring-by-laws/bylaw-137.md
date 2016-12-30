@@ -1,0 +1,4 @@
+# By-law 137. Bare or lightly insulated conductors
+Bare or lightly insulated conductors of copper (preferably tinned) or nickel, having a cross-sectional area not less than 0.5 mm may be used for high-voltage or extra-high-voltage series connections, if either -
+(a) the conductor does not exceed 1 m in length, is supported at intervals not greater than 500 mm, is not exposed to the likelihood of mechanical damage, and is completely protected by incombustible, non-hygroscopic, insulating material which is so arranged as to be reasonably secure against being so displaced as to expose any part of the live metal, and if in the form of glass tubing, has a wall thickness of not less than 1 mm, and an overall diameter not less than 5 mm; or
+(b) the conductor is in an enclosure to the interior of which only authorised persons can have access.

@@ -1,0 +1,7 @@
+# By-law 152. Use of supply system earthed conductor for earthing
+(1) Except as provided in paragraphs (2) and (3) of this by-law the earthed conductor of any system of supply shall not be used as an earthing conductor.
+(2) The neutral of a multiple earthed-neutral system may be used, in the case of aerial conductors, for the earthing of stays, outdoor lamp brackets, isolated overhead-line connector boxes, earthing guards, or other line hardware if the stays, brackets, boxes, guards, or hardware are mounted on poles at a height of not less than 3 m above ground level.
+(3) Where mobile units are required to be connected temporarily to a Board's aerial lines for a short period in locations where, in the opinion of the Board a separate connection with earth cannot be established without unreasonable expenditure or undue inconvenience, the distribution-line neutral of a multiple-earthed-neutral system may be used for the purpose of earthing if -
+(a) the neutral and earthing conductors from the unit are run separately and are insulated from each other except where connection is made to the neutral bar and to the distribution-line neutral; and
+(b) the connection of the neutral conductor and the earthing conductor to the distribution-line neutral are separately made, one on each side of the distribution-line pole; and
+(c) the Board is satisfied that no increase in electrical hazard will result from the method of earthing.

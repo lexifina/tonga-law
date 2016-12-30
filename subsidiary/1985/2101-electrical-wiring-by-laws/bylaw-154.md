@@ -1,0 +1,10 @@
+# By-law 154. Connections of earth-continuity conductors and earthing leads
+(1) The connection of every earth-continuity conductor to any pipe, trough, duct or cable sheath or armour, and the connection of every earthing-lead to an earth electrode shall be made by a substantial clamp or other device of non-ferrous metal in such a manner that the earth-continuity conductor or earthing lead may be readily detached for the purpose of testing.
+(2) For metal-sheathed or armoured cables the clamp or device shall firmly grip the sheathing or armouring without damage to the insulation.
+(3) For metal-sheathed and armoured cables, the armouring shall be bonded to the sheathing and the principal connection of the clamp or device shall be to the sheathing.
+(4) Every earthing clamp or device shall be readily accessible.
+(5) Every earth-continuity conductor and earthing lead connected to an earth electrode shall be labelled at or immediately adjacent to the point at which the connection is made. The label shall be of copper, or suitable plastic material, shall be securely attached to the earth-continuity conductor or earthing lead, and shall be permanently and legibly marked with the words "EARTHING CONDUCTOR-DO NOT DISCONNECT".
+(6) Where supply to a device is given by means of flexible cable or flexible cord and plug and plug socket -
+(a) the earth-continuity conductor shall form part of the flexible cable or flexible cord and shall be connected to a separate terminal at the plug; and
+(b) if the flexible cable or flexible cord has a metallic covering, the covering shall, in addition, be effectively connected electrically and mechanically to the metal frame of the device and to the earthed metal of the plug and plug-socket connection; and
+(c) the connection to earth shall be made automatically before the making of the corresponding current-carrying connections when the plug is inserted in the plug socket, and shall break after the current-carrying connections when the plug is withdrawn from the plug socket.

@@ -1,0 +1,2 @@
+# By-law 37. Protection against spread of fire
+Every switchboard shall be of such design and construction as to minimise the risk of fire on the switchboard itself or in its associated wiring, and also to minimise the risk of any fire, arcing, or sparking on the switchboard causing ignition of adjacent ignitable material, including wooden walls and ceilings. The ends of all cable ducts shall be made draught-proof.

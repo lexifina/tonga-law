@@ -1,0 +1,3 @@
+# By-law 64. Protection of cables and metal conduit against corrosion
+(1) Unless they are suitably designed and installed, cables shall be fixed in positions where they, will not be exposed to rain, dripping, water, or condensed water, or accumulations of water or oil, or to corrosive substances.
+(2) In damp situations and wherever they are exposed to weather, metal conduit or ducts, metal sheaths or armour of cables, and clips and their fixings, shall be of corrosion-resisting material or finish and shall not be placed in contact with other metals with which they are liable to set up electrolytic action. Aluminium-sheathed cables installed in underground pipes or in concrete ducts shall be provided with a suitable corrosion-resistant finish.

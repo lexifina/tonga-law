@@ -1,0 +1,2 @@
+# By-law 29. Addition to an installation
+No addition, temporary or permanent, shall be made to the load of an existing installation, unless it has been ascertained that the current rating and the condition of any existing apparatus and conductors (including that of the Board) which will have to carry the additional load are adequate for the increased loading. The earthing arrangements shall also be adequate.

@@ -1,0 +1,2 @@
+# By-law 34. Isolation
+Provision shall be made for the isolating of all conductors of the installation from the supply for the purpose of tests. To avoid risk of interruption of a neutral conductor when any other conductor is energised, any link used in a neutral conductor shall be arranged so that either it is in contact before the switches in the other conductors can be closed or it shall be securely fixed by bolts or screws.

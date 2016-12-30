@@ -1,0 +1,3 @@
+# By-law 126. Loading of subcircuits
+(1) In every subcircuit the sum of the normal steady currents shall not exceed the rating of the subcircuit in amperes, and in every subcircuit by which induction-operated discharge lamps are exclusively supplied, the total steady current in the subcircuit, multiplied by one and one-quarter, shall not exceed the rating of the subcircuit.
+(2) Where inductor-operated discharge lamps and filament lamps are both supplied by a single subcircuit, the sum of the total steady current taken by the filament lamps and one and one-quarter times the total steady current taken by the inductor-operated discharge lamps shall not exceed the rating of the subcircuit.

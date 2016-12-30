@@ -1,0 +1,9 @@
+# By-law 9. Dispute on technical matters
+(1) Any question as to the application of any technical electrical requirement of these by-laws to any electrical installation, appliance, apparatus, material, or method of construction, whether existing or proposed, or as to whether any such requirement that applies to any such installation, appliance, apparatus, material, or method has been or would be complied with, may be referred to the Manager for his advice.
+(2) Where the question arises out of a dispute between an electrical contractor; electrician, consumer, or technical adviser of a consumer and the Manager the decision of the Board shall be final.
+(3) Except where a final decision has been given by the Board in accordance with subsection (2) of this by-law, if any interested party is not satisfied with the advice given by the Manager, or if the Manager so determines, the question may be referred to the Board for its opinion.
+(4) Where the question arises out of a dispute of the kind referred to in subsection
+(2) of this by-law, and the parties have not agreed to accept the decision of the Manager, the Board's decision shall be final.
+(5) The cost of making any investigation under this by-law may be claimed by the Electric Power Board from any of the parties to the dispute as Manager may determine or may be apportioned by him in such manner as he thinks fit, and the amount of the cost shall constitute a debt to and recoverable by the Board.
+(6) Nothing in this by-law shall compel the Manager or the said Board to decide any such question as aforesaid, and nothing in this by-law shall preclude any court from deciding any such question as aforesaid, unless a final decision thereon has been given by the Board under subsection (2) or subsection (3) of this by-law.
+(7) In this by-law, the Board means the Board of that name that is constituted at the commencement of these by-laws.

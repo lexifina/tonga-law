@@ -1,0 +1,5 @@
+# By-law 93. Lampholders
+(1) Lampholders for filament lamps shall normally be used on low-voltage and extra-low-voltage circuits only.
+(2) Where centre-contact bayonet, or Edison-type screw lampholders are used, the outer or screwed contact shall be connected to the neutral or earthed conductor.
+(3) Except where separate fuse protection is provided, or the lampholders and their wiring are enclosed in earthed metal or incombustible insulating material, lampholders shall not be connected to circuits having excess-current protection of rating exceeding the appropriate value stated in the following table: Excess-current Protection of Lampholders Type of Lampholder Maximum Rating of Fuse or Miniature Circuit Breaker Protecting the Circuit (amperes) Small bayonet-type (B.15) 5 Small Edison-type screw (E.14) 5 Bayonet-type (B.22) 15 Edison-type screw (E.27) 15 Bi-pin type 15
+(4) Lampholders in domestic installations shall not be fixed on a wall at a height less than 1.2 m above floor level unless suitably protected to prevent contact being made by any person with the contacts in the lampholder.
