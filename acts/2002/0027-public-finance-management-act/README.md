@@ -6,15 +6,16 @@ Attorney General's Office item 2002-0027, subject 02 - Government. Source: <http
 
 Note in the legislation history table: AN ACT TO REGULATE ECONOMIC, FISCAL AND FINANCIAL MANAGEMENT BY GOVERNMENT
 
-> PUBLIC FINANCE MANAGEMENT ACT 2002 No. 27 of 2002 PUBLIC FINANCE MANAGEMENT ACT 2002 No. 27 of 2002 AN ACT AN ACT TO REGULATE ECONOMIC, FISCAL AND FINANCIAL MANAGEMENT BY GOVERNMENT I assent, TAUFA'AHAU TUPOU IV, 14th April, 2003 [5th of November, 2002] BE IT ENACTED by the King and Legislative Assembly of Tonga in the Legislature of the Kingdom as follows:
+> PUBLIC FINANCE MANAGEMENT ACT AN ACT TO REGULATE ECONOMIC, FISCAL AND FINANCIAL MANAGEMENT BY GOVERNMENT Commencement []
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2002-11-05 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2002/2002-0027/PublicFinanceManagementAct2002_1.pdf> |
+| 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2002/2002-0027/PublicFinanceManagementAct_2.pdf> |
 
 | File | Provision |
 | --- | --- |
-| [sec-001.md](sec-001.md) | Section 1. Short title and commencement |
+| [sec-001.md](sec-001.md) | Section 1. Short title |
 | [sec-002.md](sec-002.md) | Section 2. Interpretation |
 | [sec-003.md](sec-003.md) | Section 3. Responsibilities of the Minister |
 | [sec-004.md](sec-004.md) | Section 4. Minister may delegate powers |
@@ -55,7 +56,7 @@ Note in the legislation history table: AN ACT TO REGULATE ECONOMIC, FISCAL AND F
 | [sec-039.md](sec-039.md) | Section 39. Offences and penalties |
 | [sec-040.md](sec-040.md) | Section 40. Disciplining of accountable officers |
 | [sec-041.md](sec-041.md) | Section 41. Write off losses |
-| [sec-042.md](sec-042.md) | Section 42. Minister responsible for payment of remuneration to Public |
+| [sec-042.md](sec-042.md) | Section 42. Minister responsible for payment of remuneration to Public Servants |
 | [sec-043.md](sec-043.md) | Section 43. Indemnity |
 | [sec-044.md](sec-044.md) | Section 44. Regulations |
 | [sec-045.md](sec-045.md) | Section 45. Treasury Instructions |
