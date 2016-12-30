@@ -4,11 +4,12 @@ Attorney General's Office item 2007-0100. Source: <https://www.ago.gov.to/cms/le
 
 Note in the legislation history table: Made under section 18 of the Foreign Investment Act 2002
 
-> FOREIGN INVESTMENT REGULATIONS 2006 FOREIGN INVESTMENT REGULATIONS 2006 In exercise of the powers conferred by section 18 of the Foreign Investment Act 2002, the Minister with the consent of Cabinet hereby makes the following Regulations Commencement [2 April 2007]
+> FOREIGN INVESTMENT REGULATIONS Made under section 18 of the Foreign Investment Act Commencement [2nd April 2007]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2007-04-02 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2007/2007-0100/ForeignInvestmentRegulations_1.pdf> |
+| 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2007/2007-0100/ForeignInvestmentRegulations_2.pdf> |
 
 | File | Provision |
 | --- | --- |
@@ -18,7 +19,7 @@ Note in the legislation history table: Made under section 18 of the Foreign Inve
 | [reg-004.md](reg-004.md) | Regulation 4. Restricted list |
 | [reg-005.md](reg-005.md) | Regulation 5. Prohibited list |
 | [reg-006.md](reg-006.md) | Regulation 6. Application for Foreign Investment Registration Certificate |
-| [reg-007.md](reg-007.md) | Regulation 7. Issue or Refusal of Foreign Investment Registration Certificate |
+| [reg-007.md](reg-007.md) | Regulation 7. Issue or refusal of Foreign Investment Registration Certificate |
 | [reg-008.md](reg-008.md) | Regulation 8. Foreign Investment Register |
 | [reg-009.md](reg-009.md) | Regulation 9. Transfer of certificate |
 | [reg-010.md](reg-010.md) | Regulation 10. Cancellation of Certificate |
