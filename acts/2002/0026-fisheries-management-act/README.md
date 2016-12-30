@@ -6,15 +6,16 @@ Attorney General's Office item 2002-0026, subject 18 - Fisheries. Source: <https
 
 Note in the legislation history table: AN ACT TO PROVIDE FOR THE CONSERVATION, MANAGEMENT AND SUSTAINABLE UTILISATION AND DEVELOPMENT OF FISHERIES RESOURCES IN THE KINGDOM AND OTHER MATTERS INCIDENTAL THERETO
 
-> FISHERIES MANAGEMENT ACT 2002 Act 26 of 2002 FISHERIES MANAGEMENT ACT 2002 Act 26 of 2002 AN ACT TO PROVIDE FOR THE CONSERVATION, MANAGEMENT AND SUSTAINABLE UTILISATION AND DEVELOPMENT OF FISHERIES RESOURCES IN THE KINGDOM AND OTHER MATTERS INCIDENTAL THERETO I assent, TAUFA'AHAU TUPOU IV, 12th February, 2004 [22nd October, 2002] BE IT ENACTED by the King and Legislative Assembly of Tonga in the Legislature of the Kingdom as follows:
+> FISHERIES MANAGEMENT ACT AN ACT TO PROVIDE FOR THE CONSERVATION, MANAGEMENT AND SUSTAINABLE UTILISATION AND DEVELOPMENT OF FISHERIES RESOURCES IN THE KINGDOM AND OTHER MATTERS INCIDENTAL THERETO Commencement [10 April 2004]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2002-10-22 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2002/2002-0026/FisheriesManagementAct2002_1.pdf> |
+| 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2002/2002-0026/FisheriesManagementAct_2.pdf> |
 
 | File | Provision |
 | --- | --- |
-| [sec-001.md](sec-001.md) | Section 1. Short title and commencement |
+| [sec-001.md](sec-001.md) | Section 1. Short title |
 | [sec-002.md](sec-002.md) | Section 2. Interpretation |
 | [sec-003.md](sec-003.md) | Section 3. Responsibility of the Minister |
 | [sec-004.md](sec-004.md) | Section 4. Considerations in the exercise of powers |
@@ -57,7 +58,7 @@ Note in the legislation history table: AN ACT TO PROVIDE FOR THE CONSERVATION, M
 | [sec-041.md](sec-041.md) | Section 41. Foreign fishing licences issued by administrator |
 | [sec-042.md](sec-042.md) | Section 42. Validity of foreign fishing licence |
 | [sec-043.md](sec-043.md) | Section 43. Stowage of fishing gear |
-| [sec-044.md](sec-044.md) | Section 44. Notification and certification by the Secretary |
+| [sec-044.md](sec-044.md) | Section 44. Notification and certification by the Chief Executive Officer |
 | [sec-045.md](sec-045.md) | Section 45. Use of Tongan ships for fishing on the high seas |
 | [sec-046.md](sec-046.md) | Section 46. Tongan subjects fishing on the high seas |
 | [sec-047.md](sec-047.md) | Section 47. Exemption from section 46 |
@@ -79,6 +80,7 @@ Note in the legislation history table: AN ACT TO PROVIDE FOR THE CONSERVATION, M
 | [sec-063.md](sec-063.md) | Section 63. Powers of foreign high seas fisheries inspector |
 | [sec-064.md](sec-064.md) | Section 64. Offences relating to high seas fishing |
 | [sec-065.md](sec-065.md) | Section 65. Illegal importation of fish |
+| [sec-065a.md](sec-065a.md) | Section 65A. Fish which are living modified organisms |
 | [sec-066.md](sec-066.md) | Section 66. Foreign fishing to be authorised |
 | [sec-067.md](sec-067.md) | Section 67. Driftnet fishing |
 | [sec-068.md](sec-068.md) | Section 68. Visits by foreign ships |
@@ -111,11 +113,11 @@ Note in the legislation history table: AN ACT TO PROVIDE FOR THE CONSERVATION, M
 | [sec-095.md](sec-095.md) | Section 95. Compounding offences |
 | [sec-096.md](sec-096.md) | Section 96. Inspectors |
 | [sec-097.md](sec-097.md) | Section 97. Immunity |
-| [sec-098.md](sec-098.md) | Section 98. Liability of Master |
+| [sec-098.md](sec-098.md) | Section 98. Liability of master |
 | [sec-099.md](sec-099.md) | Section 99. Correct information |
 | [sec-100.md](sec-100.md) | Section 100. Confidentiality |
 | [sec-101.md](sec-101.md) | Section 101. Regulations |
-| [sec-102.md](sec-102.md) | Section 102. Breach of Regulations |
+| [sec-102.md](sec-102.md) | Section 102. Breach of regulations |
 | [sec-103.md](sec-103.md) | Section 103. Delegation of powers |
 | [sec-104.md](sec-104.md) | Section 104. Continuation of agreements |
 | [sec-105.md](sec-105.md) | Section 105. Repeal and saving |
