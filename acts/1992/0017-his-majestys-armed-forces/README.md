@@ -6,31 +6,32 @@ Attorney General's Office item 1992-0017, subject 09 - Defence. Source: <https:/
 
 Note in the legislation history table: AN ACT TO RAISE HIS MAJESTY'S ARMED FORCES AND TO PROVIDE FOR THEIR MAINTENANCE CONTROL AND REGULATION AND FOR RELATED MATTERS
 
-> TONGA DEFENCE SERVICES ACT 1992 Act 17 of 1992 TONGA DEFENCE SERVICES ACT 1992 Act 17 of 1992 AN ACT TO RAISE THE TONGA DEFENCE SERVICES AND TO PROVIDE FOR THEIR MAINTENANCE CONTROL AND REGULATION AND FOR RELATED MATTERS I assent, TAUFA'AHAU TUPOU IV, 7th May, 1993 BE IT ENACTED by the King and Legislative Assembly of Tonga in the Legislature of the Kingdom as follows:
+> HIS MAJESTY'S ARMED FORCES ACT AN ACT TO RAISE HIS MAJESTY'S ARMED FORCES AND TO PROVIDE FOR THEIR MAINTENANCE CONTROL AND REGULATION AND FOR RELATED MATTERS Commencement [4th May, 1994]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 1993-05-07 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/1992/1992-0017/TongaDefenceServicesAct1992_1.pdf> |
+| 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/1992/1992-0017/HisMajestysArmedForces_2.pdf> |
 
 | File | Provision |
 | --- | --- |
-| [sec-001.md](sec-001.md) | Section 1. Short Title and commencement |
+| [sec-001.md](sec-001.md) | Section 1. Short title |
 | [sec-002.md](sec-002.md) | Section 2. Interpretation |
 | [sec-003.md](sec-003.md) | Section 3. Application of the Act |
-| [sec-004.md](sec-004.md) | Section 4. Establishment of the Services |
-| [sec-005.md](sec-005.md) | Section 5. Functions of the Services |
-| [sec-006.md](sec-006.md) | Section 6. Aid to the Civil authorities |
+| [sec-004.md](sec-004.md) | Section 4. Establishment of the Force |
+| [sec-005.md](sec-005.md) | Section 5. Functions of the Force |
+| [sec-006.md](sec-006.md) | Section 6. Aid to the civil authorities |
 | [sec-007.md](sec-007.md) | Section 7. Support of the civil authorities |
-| [sec-008.md](sec-008.md) | Section 8. Employment in the public services |
-| [sec-009.md](sec-009.md) | Section 9. Composition of the Services |
+| [sec-008.md](sec-008.md) | Section 8. Employment in the public Force |
+| [sec-009.md](sec-009.md) | Section 9. Composition of the Force |
 | [sec-010.md](sec-010.md) | Section 10. The Regular Force |
 | [sec-011.md](sec-011.md) | Section 11. The Territorial Force |
 | [sec-012.md](sec-012.md) | Section 12. The Reserve |
 | [sec-013.md](sec-013.md) | Section 13. Designation of units |
 | [sec-014.md](sec-014.md) | Section 14. Declaration of operational service |
 | [sec-015.md](sec-015.md) | Section 15. Service outside the Kingdom |
-| [sec-016.md](sec-016.md) | Section 16. Commander of the Services |
-| [sec-017.md](sec-017.md) | Section 17. Responsibilities of Commander |
+| [sec-016.md](sec-016.md) | Section 16. Chief of the Defence Staff of the Force |
+| [sec-017.md](sec-017.md) | Section 17. Responsibilities of Chief of the Defence Staff |
 | [sec-018.md](sec-018.md) | Section 18. Co-operation with other forces |
 | [sec-019.md](sec-019.md) | Section 19. Composition of Defence Board |
 | [sec-020.md](sec-020.md) | Section 20. Functions of the Board |
@@ -89,12 +90,12 @@ Note in the legislation history table: AN ACT TO RAISE HIS MAJESTY'S ARMED FORCE
 | [sec-073.md](sec-073.md) | Section 73. Attempt to commit military offences |
 | [sec-074.md](sec-074.md) | Section 74. Conduct to the prejudice of military discipline |
 | [sec-075.md](sec-075.md) | Section 75. Civil offences |
-| [sec-076.md](sec-076.md) | Section 76. Punishment by Defence Services Judge |
+| [sec-076.md](sec-076.md) | Section 76. Punishment by Defence Force Judge |
 | [sec-077.md](sec-077.md) | Section 77. Arrest |
 | [sec-078.md](sec-078.md) | Section 78. Charge reports |
 | [sec-079.md](sec-079.md) | Section 79. Powers of commanding officer |
-| [sec-080.md](sec-080.md) | Section 80. Appointment of Defence Services Judge |
-| [sec-081.md](sec-081.md) | Section 81. Procedures at trial by Defence Services Judge |
+| [sec-080.md](sec-080.md) | Section 80. Appointment of Defence Force Judge |
+| [sec-081.md](sec-081.md) | Section 81. Procedures at trial by Defence Force Judge |
 | [sec-082.md](sec-082.md) | Section 82. Appointment of prosecutors and defenders |
 | [sec-083.md](sec-083.md) | Section 83. Representation of the accused |
 | [sec-084.md](sec-084.md) | Section 84. Alternate findings |
@@ -138,7 +139,7 @@ Note in the legislation history table: AN ACT TO RAISE HIS MAJESTY'S ARMED FORCE
 | [sec-122.md](sec-122.md) | Section 122. Discharge |
 | [sec-123.md](sec-123.md) | Section 123. Complaints by officers |
 | [sec-124.md](sec-124.md) | Section 124. Complaints by soldiers |
-| [sec-125.md](sec-125.md) | Section 125. Exemption from jury Service |
+| [sec-125.md](sec-125.md) | Section 125. Exemption from jury service |
 | [sec-126.md](sec-126.md) | Section 126. Exemption of military property from civil action |
 | [sec-127.md](sec-127.md) | Section 127. Arrest of deserters and absence without leave |
 | [sec-128.md](sec-128.md) | Section 128. Procedure where illegal absence admitted |
@@ -161,6 +162,6 @@ Note in the legislation history table: AN ACT TO RAISE HIS MAJESTY'S ARMED FORCE
 | [sec-145.md](sec-145.md) | Section 145. Effect of determinations |
 | [sec-146.md](sec-146.md) | Section 146. Repeal and savings |
 | [sch-1.md](sch-1.md) | FIRST SCHEDULE |
-| [sch-2.md](sch-2.md) | SCHEDULE |
+| [sch-2.md](sch-2.md) | SECOND SCHEDULE |
 | [sch-3.md](sch-3.md) | THIRD SCHEDULE |
 | [sch-4.md](sch-4.md) | FOURTH SCHEDULE |
