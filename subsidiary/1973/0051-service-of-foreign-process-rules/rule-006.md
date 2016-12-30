@@ -1,2 +1,2 @@
-# Rule 6. Affidavit of Service.
+# Rule 6. Affidavit of service
 After service of the process has been effected or (if such be the case) attempts to effect service of it have failed, the process server shall leave with the Registrar of the Supreme Court an affidavit made by the person who served, or attempted to serve, the process stating when, where and how he did or attempted to do so, and a statement of the costs incurred in effecting, or attempting to effect, service.
