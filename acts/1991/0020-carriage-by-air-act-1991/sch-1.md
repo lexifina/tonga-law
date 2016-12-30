@@ -10,14 +10,13 @@ ARTICLE 1
 ARTICLE 2
 (1) This Convention applies to carriage performed by the State or by legally constituted public bodies provided it falls within the conditions laid down in Article 1.
 (2) This Convention does not apply to carriage performed under the terms of any international postal Convention.
-CHAPTER H
-DOCUMENT OF CARRIAGE
-SECTION 1 - PASSENGER TICKET
+CHAPTER II
+DOCUMENT OF CARRIAGE SECTION 1 - PASSENGER TICKET
 ARTICLE 3
 (1) For the carriage of passengers the carrier must deliver a passenger ticket which shall contain the following particulars -
 (a) the place and date of issue;
 (b) the place of departure and of destination;
-(c) the agreed stopping places, provided that the carrier may reserve the right to alter the stopping places in case of necessity, and that if he exercises that right, the alteration shall not have the effect of depriving the carriage of its international character
+(c) the agreed stopping places, provided that the carrier may reserve the right to alter the stopping places in case of necessity, and that if he exercises that right, the alteration shall not have the effect of depriving the carriage of its international character;
 (d) the name and address of the carrier or carriers;
 (e) a statement that the carriage is subject to the rules relating to liability established by the Convention.
 (2) The absence, irregularity or loss of the passenger ticket does not affect the existence or the validity of the contract of carriage, which shall none the less be subject to the rules of this Convention. Nevertheless, if the carrier accepts a passenger without a passenger ticket having been delivered he shall not be entitled to avail himself of those provisions of this Convention which exclude or limit his liability.
@@ -66,7 +65,8 @@ The air consignment note shall contain the following particulars -
 (p) the time fixed for the completion of the carriage and a brief note of the route to be followed, if these matters have been agreed upon;
 (q) a statement that the carriage is subject to the rules relating to liability established by this Convention.
 ARTICLE 9
-If the carrier accepts goods without an air consignment note having been made out, or if the air consignment notes does not contain all the particulars set out in Article 8 (a) to (i) inclusive and (q), the carrier shall not be entitled to avail himself of the provisions of this Convention which exclude or limit his liability,
+If the carrier accepts goods without an air consignment note having been made out, or if the air consignment notes does not contain all the particulars set out in Article 8
+(a) to (i) inclusive and (q), the carrier shall not be entitled to avail himself of the provisions of this Convention which exclude or limit his liability,
 ARTICLE 10
 (1) The consignor is responsible for the correctness of the particulars and statements relating to the goods which he inserts in the air consignment note.
 (2) The consignor will be liable for all damage suffered by the carrier or any other person by reason of the irregularity, incorrectness or incompleteness of the said particulars and statement.
@@ -95,7 +95,7 @@ LIABILITY OF THE CARRIER
 ARTICLE 17
 The carrier is liable for damage sustained in the event of the death or wounding of a passenger or any other bodily injury suffered by a passenger, if the accident which caused the damage so sustained took place on board the aircraft or in the course of any of the operations of embarking or disembarking.
 ARTICLE 18
-(1) The carrier is liable for damage sustained in the event of the destruction or loss of, or of damage to any registered luggage or any goods. if the occurrence which caused the damage so sustained took place during the carriage by air.
+(1) The carrier is liable for damage sustained in the event of the destruction or loss of, or of damage to any registered luggage or any goods, if the occurrence which caused the damage so sustained took place during the carriage by air.
 (2) The carriage by air within the meaning of the preceding paragraph comprises the period during which the luggage or goods are in charge of the carrier, whether in an aerodrome or on board an aircraft or in the case of a landing outside an aerodrome, in any place whatsoever.
 (3) The period of the carriage by air does not extend to any carriage by land, by sea or by river performed outside an aerodrome. If, however, such a carriage takes place in the performance of a contract for carriage by air, for the purpose of 1oading, delivery or trans-shipment, any damage is presumed, subject to proof to the contrary, to have been the result of an event which took place during the carriage by air.
 ARTICLE 19
@@ -106,7 +106,7 @@ ARTICLE 20
 ARTICLE 21
 If the carrier proves that the damage was caused by or contributed to by the negligence of the injured person the Court may, in accordance with the provisions of its own law, exonerate the carrier wholly or partly from his liability.
 ARTICLE 22
-(1) In the carriage of passengers the liability of the carrier for each passenger is limited to the sum of 125,000 francs. Where, in accordance with the law of the Court seised of the case, damages may be awarded in the form of periodical payments, the equivalent capital value of the said payments shall not exceed 125,000 francs. Nevertheless, by special contract, the carrier and the passenger may agree to a higher limit of liability.
+(1) In the carriage of passengers the liability of the carrier for each passenger is limited to the sum of 125,000 francs. Where, in accordance with the law of the Court seized of the case, damages may be awarded in the form of periodical payments, the equivalent capital value of the said payments shall not exceed 125,000 francs. Nevertheless, by special contract, the carrier and the passenger may agree to a higher limit of liability.
 (2) In the carriage of registered luggage and of goods, the liability of the carrier is limited to a sum of 250 francs per kilogram, unless the consignor has made, at the time when the package was handed over to the carrier, a special declaration of the value at delivery and has paid a supplementary sum if the case so requires. In that case the carrier will be liable to pay a sum not exceeding the declared sum, unless he proves that the sum is greater than the actual value to the consignor at delivery.
 (3) As regards objects of which the passenger takes charge himself the liability of the carrier is limited to 5,000 francs per passenger.
 (4) The sums mentioned above shall be deemed to refer to the French franc consisting of 65 1/2 milligrams gold of millesimal fineness 900. These sums may he converted into any national currency in round figures.
@@ -116,7 +116,7 @@ ARTICLE 24
 (1) In the cases covered by Article 18 and 19 any action for damages, however founded, can only be brought subject to the conditions and limits set out in this Convention.
 (2) In the cases covered by Article 17 the provisions of the preceding paragraph also apply, without prejudice to the questions as to who are the persons who have the right to bring suit and what are their respective rights.
 ARTICLE 25
-(1) The carrier shall not be entitled to avail himself of the provisions of this Convention which exclude or limit his liability, if the damage is caused by his wilful misconduct or by such default on his part as, in accordance with the law of the Court seised of the case, is considered to be equivalent to wilful misconduct.
+(1) The carrier shall not be entitled to avail himself of the provisions of this Convention which exclude or limit his liability, if the damage is caused by his wilful misconduct or by such default on his part as, in accordance with the law of the Court seized of the case, is considered to be equivalent to wilful misconduct.
 (2) Similarly the carrier shall not be entitled to avail himself of the said provisions, if the damage is caused as aforesaid by any agent of the carrier acting within the scope of his employment.
 ARTICLE 26
 (1) Receipt by the person entitled to delivery of luggage or goods without complaint is prima facie evidence that the same have been delivered in good condition and in accordance with the document of carriage.
@@ -126,10 +126,10 @@ ARTICLE 26
 ARTICLE 27 In the case of the death of the person liable, an action for damages lies in accordance with the terms of this Convention against those legally representing his estate.
 ARTICLE 28
 (1) An action for damages must be brought, at the option of the plaintiff, in the territory of one of the High Contracting Parties, either before the Court having jurisdiction where the carrier is ordinary resident, or has his principal place of business, or has an establishment by which the contract has been made or before the Court having jurisdiction at the place of destination.
-(2) Questions of procedure shall be governed by the law of the Court seised of the case.
+(2) Questions of procedure shall be governed by the law of the Court seized of the case.
 ARTICLE 29
 (1) The right to damages shall be extinguished if an action is not brought within two years, reckoned from the date of arrival at the destination, or from the date on which the aircraft ought to have arrived, or from the date on which the carriage stopped.
-(2) The method of calculating the period of limitation shall be determined by the law of the Court seised of the case.
+(2) The method of calculating the period of limitation shall be determined by the law of the Court seized of the case.
 ARTICLE 30
 (1) In the case of carriage to be performed by various successive carriers and falling within the definition set out in the third paragraph of Article 1, each carrier who accepts passengers, luggage or goods is subjected to the rules set out in this Convention, and is deemed to be one of the contracting parties to the contract of carriage in so far as the contract deals with that part of the carriage which is performed under his supervision.
 (2) In the case of carriage of this nature, the passenger or his representative can take action only against the carrier who performed the carriage during which the accident or the delay occurred, save in the case where, by express agreement, the first carrier has assumed liability for the whole journey.
