@@ -1,2 +1,2 @@
-# Rule 63. Security by treasurer.
+# Rule 63. Security by treasurer
 The treasurer and assistant treasurer may be required to give security for such amount as may be determined by, and to the satisfaction of, the committee.

@@ -1,4 +1,4 @@
-# Rule 68. Audit and supervision fund.
+# Rule 68. Audit and supervision fund
 (1) There shall be constituted a fund to be known as the Audit and Supervision Fund and every registered society shall, when called upon to do so by the Registrar, make annually a contribution to such fund.
 (2) Until such time as a society has been established and registered for the purposes of supervision and audit, such contributions shall be held by the Registrar and administered by him on behalf of the contributing registered societies.
 (3) So long as the Registrar administers the fund on behalf of the contributing registered societies, he shall report in every year to the government in respect of the income derived from contributions, the expenditure he has sanctioned from the fund and return of the receipts and expenditure, funds and effects and of the balance in his hands.

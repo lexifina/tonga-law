@@ -1,4 +1,4 @@
-# Rule 31. Election of committee.
+# Rule 31. Election of committee
 (1) The committee shall be elected at the annual general meeting. The number of members shall not be even and the size of the committee and its quorum shall be in accordance with the by-laws of the registered society.
 (2) Each member on election shall serve for a period of 3 years and be eligible for election thereafter:
 Provided that at the first annual general meeting members receiving the lowest number of votes in ascending order of votes shall serve for periods of one or 2 years as the by-laws of the society shall prescribe; and

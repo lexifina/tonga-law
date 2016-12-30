@@ -1,9 +1,9 @@
-# Rule 73. Reference to arbitration by the Registrar.
-(1) Where, in pursuance of the provisions of Section 54(2)(b) of the Act the Registrar decides to refer a dispute to arbitration, such decision shall be embodied in an order of reference under his hand.
+# Rule 73. Reference to arbitration by the Registrar
+(1) Where, in pursuance of the provisions of section 54(2)(b) of the Act the Registrar decides to refer a dispute to arbitration, such decision shall be embodied in an order of reference under his hand.
 (2) Every order of reference under this rule shall-
 (a) specify the name, surname, place of abode and occupation of the arbitrator or arbitrators;
 (b) set out the dispute and full particulars thereof; and
-(c) limit the time within which the award shall be forwarded by the arbitrator or arbitrators to the Registrar;
+(c) limit the time within which the award shall be forwarded by the arbitrator or arbitrators to the Registrar:
 Provided that, on good cause shown to his satisfaction, the Registrar may by a further order enlarge the time whether before or after the time limited by the order of reference has expired.
 (3) Where the Registrar decides to refer a dispute to more than one arbitrator, such reference shall be to 3 arbitrators, of whom one shall be nominated by each of the parties to the dispute and the third shall be nominated by the Registrar and shall act as chairman.
 (4) Where under paragraph (3) of this rule reference is made to 3 arbitrators, the following provisions shall have effect -

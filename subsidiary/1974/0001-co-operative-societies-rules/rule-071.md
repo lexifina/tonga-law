@@ -1,2 +1,2 @@
-# Rule 71. Copies of entries.
-For the purposes of Section 21 of the Act a copy of an entry in the book of a society may be certified by a certificate written at the foot of such copy, declaring that it is a true copy of such entry and that the book containing the entry is still in the custody of the society; such certificate being dated and signed by the secretary and one member of the committee.
+# Rule 71. Copies of entries
+For the purposes of section 21 of the Act a copy of an entry in the book of a society may be certified by a certificate written at the foot of such copy, declaring that it is a true copy of such entry and that the book containing the entry is still in the custody of the society; such certificate being dated and signed by the secretary and one member of the committee.

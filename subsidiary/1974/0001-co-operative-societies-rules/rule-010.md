@@ -1,4 +1,4 @@
-# Rule 10. Register of members.
+# Rule 10. Register of members
 Every registered society shall keep a Register to be called "the Register of Members" wherein shall be entered-
 (a) the name, address and occupation of each member and a statement of the shares, if any, held by him;
 (b) the date on which each member's name was entered in the register;

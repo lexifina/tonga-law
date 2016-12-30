@@ -1,2 +1,2 @@
-# Rule 52. Bad debts.
+# Rule 52. Bad debts
 The committee may, with the approval of the Registrar, cause bad debts to be written off the books of the registered society in such manner and at such times as the Registrar may deem fit.

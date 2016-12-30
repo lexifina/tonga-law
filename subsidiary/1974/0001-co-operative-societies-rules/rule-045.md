@@ -1,3 +1,3 @@
-# Rule 45. Purposes of loans.
+# Rule 45. Purposes of loans
 (1) No loan shall be made except for a purpose to be approved in each case by the committee.
 (2) All loans made shall be applied by the borrowing members to such purpose as the committee has approved.

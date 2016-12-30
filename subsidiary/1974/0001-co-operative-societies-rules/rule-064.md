@@ -1,4 +1,4 @@
-# Rule 64. Duties of treasurer.
+# Rule 64. Duties of treasurer
 (1) The duties of the treasurer shall be-
 (a) To satisfy himself from time to time that all moneys received and paid in the name of, and on behalf of the registered society are properly recorded in the books of the registered society and faithfully accounted for;
 (b) To report his findings to the committee at frequent intervals;

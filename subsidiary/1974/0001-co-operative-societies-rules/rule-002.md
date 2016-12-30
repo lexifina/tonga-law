@@ -1,2 +1,2 @@
-# Rule 2. Register of Societies.
+# Rule 2. Register of Societies
 The Registrar shall keep or cause to be kept at his office a register to be called "the Register of Societies" wherein shall be entered particulars relating to the registration of societies and their by-laws.

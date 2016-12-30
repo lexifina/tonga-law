@@ -1,2 +1,2 @@
-# Rule 14. Expulsion.
-If a member acts in contravention of the rules or by-laws or acts in any way detrimental to the interests of the registered society such member may be expelled by a vote of two-thirds of the members present at a general meeting upon a charge communicated to him in writing by the committee no less than one week before the meeting. Such expulsion shall, however, be without prejudice to Section 33(1) of the Act.
+# Rule 14. Expulsion
+If a member acts in contravention of the rules or by-laws or acts in any way detrimental to the interests of the registered society such member may be expelled by a vote of two-thirds of the members present at a general meeting upon a charge communicated to him in writing by the committee no less than one week before the meeting. Such expulsion shall, however, be without prejudice to section 33(1) of the Act.

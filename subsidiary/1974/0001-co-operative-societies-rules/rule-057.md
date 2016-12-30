@@ -1,2 +1,2 @@
-# Rule 57. Payment of secretary.
+# Rule 57. Payment of secretary
 The remuneration of the secretary, if any, shall be paid from the funds of the registered society monthly in arrears.

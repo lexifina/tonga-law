@@ -1,4 +1,4 @@
-# Rule 24. Functions of annual general meeting.
+# Rule 24. Functions of annual general meeting
 The functions of the annual general meeting shall be-
 (a) to confirm the minutes of the previous annual meeting and of any intervening special general meeting; meeting;
 (b) to consider the reports of the committee and the balance sheet together with the report on the audit of the accounts of the registered society for the previous year as prepared by the Registrar or the person authorised by him.

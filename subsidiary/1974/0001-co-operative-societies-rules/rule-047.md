@@ -1,4 +1,4 @@
-# Rule 47. Restrictions on loans to defaulters.
+# Rule 47. Restrictions on loans to defaulters
 Where a member-
 (a) is in default in the payment of a loan or of an instalment of a loan; and
 (b) does not satisfy the committee that such default is due to a good cause,

@@ -1,2 +1,2 @@
-# Rule 39. Borrowing powers.
+# Rule 39. Borrowing powers
 The committee may borrow money on behalf of the registered society to an amount not exceeding such total amount as may have been fixed in accordance with Rule 20.

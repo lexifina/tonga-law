@@ -1,4 +1,4 @@
-# Rule 70. Amendment of by-laws.
-(1) Where, in pursuance of the provisions of Section 11(1) of the Act, a registered society amends its by-laws, such amendment shall be made by a resolution of the members of the registered society at a general meeting.
+# Rule 70. Amendment of by-laws
+(1) Where, in pursuance of the provisions of section 11(1) of the Act, a registered society amends its by-laws, such amendment shall be made by a resolution of the members of the registered society at a general meeting.
 (2) Every resolution under paragraph (1) of this rule shall not be valid and effective unless it was taken by a majority of not less than three-fourths of the members present at the general meeting at which the resolution was proposed.
 (3) A copy of a resolution under paragraph (1) of this rule shall be forwarded to the Registrar together with two copies in Tongan and English of the amendment.

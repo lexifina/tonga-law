@@ -1,4 +1,4 @@
-# Rule 27. Chairman of meetings.
+# Rule 27. Chairman of meetings
 (1) The chairman of the committee or in his absence the vice-chairman or in his absence any other person elected by a majority of those present shall preside at the annual or special general meeting:
 Provided that the Registrar or a person appointed by him shall preside at any meeting convened by himself or on his demand.
 (2) The secretary or in his absence any other person nominated in writing by the chairman shall act as secretary at the meeting. The chairman, if necessary, may nominate other officers to assist at the meeting.

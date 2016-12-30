@@ -1,4 +1,4 @@
-# Rule 41. Employees.
+# Rule 41. Employees
 (1) The committee may-
 (a) appoint such clerks or employees as it considers necessary; and
 (b) fix the salary, wages or remuneration and determine the conditions of employment of every such clerk or employee.

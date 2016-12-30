@@ -1,4 +1,4 @@
-# Rule 61. Duties of secretary.
+# Rule 61. Duties of secretary
 The duties of the secretary shall be-
 (a) To summon and attend all meetings of the registered society and of the committee and carry out all the instructions in accordance with the Act, Rules and By-laws by such meetings and by the committee;
 (b) To attend to the business of the society at the office of the society during the normal hours of business and at such other times as may be required by the committee:

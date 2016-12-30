@@ -1,2 +1,2 @@
-# Rule 12. Election and admission of members.
+# Rule 12. Election and admission of members
 The election and admission of members to a registered society, other than original members, shall be in such manner and on such conditions as the by-laws shall prescribe.

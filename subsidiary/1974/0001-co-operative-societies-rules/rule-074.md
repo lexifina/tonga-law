@@ -1,4 +1,4 @@
-# Rule 74. Proceedings before the arbitrator or arbitrators.
+# Rule 74. Proceedings before the arbitrator or arbitrators
 (1) The proceedings before the arbitrator or arbitrators shall, as nearly as possible, be conducted in the same way as proceedings before a court of law, and in particular the following provisions shall have effect in respect thereof -
 (a) notice of the time and place at which the proceedings are to be held shall be given to the parties to the dispute, and such notice shall be a 10 days' notice;
 (b) a record of the evidence adduced before the arbitrator or arbitrators shall be made, dated and signed by the arbitrator or arbitrators;

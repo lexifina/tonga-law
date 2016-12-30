@@ -1,4 +1,4 @@
-# Rule 36. Minutes of meetings of committee.
+# Rule 36. Minutes of meetings of committee
 (1) Minutes of committee meetings shall be recorded in the minute book by the Secretary or by a person, other than the Secretary, appointed by the committee for the purpose, and shall contain the following particulars-
 (a) the names of the members present and the date of the meeting;
 (b) the name of the chairman or other presiding member; and

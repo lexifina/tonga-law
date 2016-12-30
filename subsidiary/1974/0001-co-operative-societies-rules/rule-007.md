@@ -1,2 +1,2 @@
-# Rule 7. Registration.
+# Rule 7. Registration
 Where the Registrar decides to register a proposed society the society and its by-laws shall be registered in the Register of Societies.

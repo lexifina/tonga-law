@@ -1,5 +1,5 @@
-# Rule 72. Reference of a dispute to the registrar for decision.
-(1) Reference of a dispute to the Registrar for decision under the provisions of Section 54(1) of the Act may be made-
+# Rule 72. Reference of a dispute to the registrar for decision
+(1) Reference of a dispute to the Registrar for decision under the provisions of section 54(1) of the Act may be made-
 (a) by the committee; or
 (b) by the registered society in pursuance of a resolution in that behalf taken in general meeting; or
 (c) by any party to the dispute; or
