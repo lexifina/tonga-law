@@ -6,20 +6,20 @@ Attorney General's Office item 2010-0036, subject 02 - Government. Source: <http
 
 Note in the legislation history table: AN ACT TO MAKE PROVISION FOR A NATIONAL SCHEME OF REGISTRATION OF RESIDENTS AND FOR NATIONAL IDENTITY CARDS TO BE ISSUED TO RESIDENTS OF TONGA; AND FOR RELATED PURPOSES
 
-> NATIONAL IDENTITY CARD ACT 2010 Act No. 36 of 2010 NATIONAL IDENTITY CARD ACT 2010 Act No. 36 of 2010 AN ACT TO MAKE PROVISION FOR A NATIONAL SCHEME OF REGISTRATION OF RESIDENTS AND FOR NATIONAL IDENTITY CARDS TO BE ISSUED TO RESIDENTS OF TONGA; AND FOR RELATED PURPOSES I assent, GEORGE TUPOU V, 24 September 2010. BE IT ENACTED by the King and the Legislative Assembly of Tonga in the Legislature of the Kingdom as follows:
+> NATIONALITY IDENTITY CARD ACT AN ACT TO MAKE PROVISION FOR A NATIONAL SCHEME OF REGISTRATION OF RESIDENTS AND FOR NATIONAL IDENTITY CARDS TO BE ISSUED TO RESIDENTS OF TONGA; AND FOR RELATED PURPOSES Commencement [] 1 Short title, commencement (1) This Act may be cited as the National Identity Card Act. (2) This Act shall come into force on such date as is specified by Notice published by the Minister.
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2010-09-30 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2010/2010-0036/NationalIdentityCardAct2010_1.pdf> |
+| 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2010/2010-0036/NationalityIdentityCardAct_2.pdf> |
 
 | File | Provision |
 | --- | --- |
-| [sec-001.md](sec-001.md) | Section 1. Short title, commencement |
 | [sec-002.md](sec-002.md) | Section 2. Interpretation |
 | [sec-003.md](sec-003.md) | Section 3. Establishment of National Identity Card Office |
 | [sec-004.md](sec-004.md) | Section 4. Director's duties |
 | [sec-005.md](sec-005.md) | Section 5. Funding of Office |
-| [sec-006.md](sec-006.md) | Section 6. Accounting and Audit |
+| [sec-006.md](sec-006.md) | Section 6. Accounting and audit |
 | [sec-007.md](sec-007.md) | Section 7. Residents to apply for identity card |
 | [sec-008.md](sec-008.md) | Section 8. Definition of resident |
 | [sec-009.md](sec-009.md) | Section 9. National Identity Card Office to issue identity cards |
