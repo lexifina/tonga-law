@@ -6,15 +6,16 @@ Attorney General's Office item 2012-0025, subject 17 - Commerce. Source: <https:
 
 Note in the legislation history table: AN ACT TO PROVIDE FOR THE ESTABLISHMENT AND ADMINISTRATION OF THE TONGA TOURISM AUTHORITY AND TO PROVIDE FOR MATTERS RELATING TO THE DEVELOPMENT OF TOURISM IN THE KINGDOM
 
-> TONGA TOURISM AUTHORITY ACT 2012 Act No. 25 of 2012 TONGA TOURISM AUTHORITY ACT 2012 Act No. 25 of 2012 AN ACT TO PROVIDE FOR THE ESTABLISHMENT AND ADMINISTRATION OF THE TONGA TOURISM AUTHORITY AND TO PROVIDE FOR MATTERS RELATING TO THE DEVELOPMENT OF TOURISM IN THE KINGDOM I assent, TUPOU VI, 4January 2013. BE IT ENACTED by the King and Legislative Assembly of Tonga in the Legislature of the Kingdom as follows:
+> TONGA TOURISM AUTHORITY ACT AN ACT TO PROVIDE FOR THE ESTABLISHMENT AND ADMINISTRATION OF THE TONGA TOURISM AUTHORITY AND TO PROVIDE FOR MATTERS RELATING TO THE DEVELOPMENT OF TOURISM IN THE KINGDOM Commencement [21 January 2013]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2013-01-21 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2012/2012-0025/TongaTourismAuthorityAct2012_1.pdf> |
+| 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2012/2012-0025/TongaTourismAuthorityAct_2.pdf> |
 
 | File | Provision |
 | --- | --- |
-| [sec-001.md](sec-001.md) | Section 1. Short title and commencement |
+| [sec-001.md](sec-001.md) | Section 1. Short title |
 | [sec-002.md](sec-002.md) | Section 2. Interpretation |
 | [sec-003.md](sec-003.md) | Section 3. Objectives |
 | [sec-004.md](sec-004.md) | Section 4. Guiding principles |
@@ -51,4 +52,3 @@ Note in the legislation history table: AN ACT TO PROVIDE FOR THE ESTABLISHMENT A
 | [sec-035.md](sec-035.md) | Section 35. Forms and Fees |
 | [sec-036.md](sec-036.md) | Section 36. Regulations |
 | [sec-037.md](sec-037.md) | Section 37. Public Services Act and Public Enterprises Act |
-| [sec-038.md](sec-038.md) | Section 38. Tourist Act repeal |
