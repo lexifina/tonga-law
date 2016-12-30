@@ -1,0 +1,6 @@
+# Parts and headings
+- HAKAUMAMA'O REEF RESERVE (before sch-2)
+- PANGAIMOTU REEF RESERVE (before sch-3)
+- MONUAFE ISLAND PARK AND REEF RESERVE (before sch-4)
+- HA'ATAFU BEACH RESERVE (before sch-5)
+- MALINOA ISLAND PARK AND REEF RESERVE (before sch-6)
