@@ -1,6 +1,6 @@
-# Rule 5. Registering judgment.
+# Rule 5. Registering judgment
 (1) If the Court is satisfied by the applicant that the judgment is one that should (on the evidence before it) be registered, it shall register the judgment in a register which shall be kept by the Registrar in the Central Registry of the Supreme Court.
-(2) Upon the judgment being registered the applicant must obtain from the Central Registry a Certificate of registration and this certificate shall state-
+(2) Upon the judgment being registered the applicant must obtain from the Central Registry a Certificate of registration and this certificate shall state -
 (a) the exact wording of the registration;
 (b) the time allowed for applying to set aside the registration;
 (c) the means by which the certificate is to be served on the judgment debtor.
