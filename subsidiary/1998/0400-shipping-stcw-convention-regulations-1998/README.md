@@ -4,11 +4,12 @@ Attorney General's Office item 1998-0400. Source: <https://www.ago.gov.to/cms/le
 
 Note in the legislation history table: GS 4 of 1998 - Made under section 206 of the Shipping Act (Cap. 136)
 
-> SHIPPING (STCW CONVENTION) REGULATIONS 1998 GS 4 of 1998 SHIPPING (STCW CONVENTION) REGULATIONS 1998 GS 4 of 1998 SHIPPING ACT [31st July 1998] IN EXERCISE of the powers conferred by Section 206 of the Shipping Act (Cap. 136), the Minister of Marine and Ports with the consent of Cabinet makes the following Regulations:
+> SHIPPING (STCW CONVENTION) REGULATIONS Made under section 206 of the SHIPPING ACT Commencement [31st July 1998]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 1998-07-31 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/1998/1998-0400/ShippingSTCWConventionRegulations1998_1.pdf> |
+| 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/1998/1998-0400/ShippingSTCWConventionRegulations1998_2.pdf> |
 
 | File | Provision |
 | --- | --- |
@@ -58,7 +59,7 @@ Note in the legislation history table: GS 4 of 1998 - Made under section 206 of 
 | [reg-044.md](reg-044.md) | Regulation 44. Radio Regulations |
 | [reg-045.md](reg-045.md) | Regulation 45. Certification of Radio Personnel |
 | [reg-046.md](reg-046.md) | Regulation 46. Radio Certificates |
-| [reg-047.md](reg-047.md) | Regulation 47. Offences and Penalties. |
+| [reg-047.md](reg-047.md) | Regulation 47. Offences and Penalties |
 | [reg-048.md](reg-048.md) | Regulation 48. Validity of the South Pacific Maritime Code |
 | [reg-049.md](reg-049.md) | Regulation 49. Recognition of Certificates |
 | [reg-050.md](reg-050.md) | Regulation 50. Repeal |
