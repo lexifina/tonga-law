@@ -1,4 +1,12 @@
-# SCHEDULE 2
-(Substituted by Act 11 of 1986.)
-Annual fee for registration of a bicycle ……………………………………………..$2
-Annual fee for registration of a bicycle for hire …………………………………….$3
+# SCHEDULE 3
+GOVERNMENT OF TONGA
+CERTIFICATE OF REGISTRATION FOR A BICYCLE
+District ……………………………………………………… No ...
+Dated the ………………………………………day of ...
+Bicycle No ... , whereof ... of ...
+is the owner, is hereby registered for use within the Kingdom of Tonga until the 31st day of December, 20 ...
+Make of Bicycle ...
+To be used privately.
+for letting for hire.
+…………………………………………….
+Police Office
