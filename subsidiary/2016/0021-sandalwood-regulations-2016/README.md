@@ -2,15 +2,16 @@
 
 Attorney General's Office item 2016-0021. Source: <https://www.ago.gov.to/cms/legislation/current-revised-edition/by-title.html>
 
-> SANDALWOOD REGULATIONS 2016 SANDALWOOD REGULATIONS 2016 FORESTS ACT (CAP 126) IN EXERCISE of the powers conferred by section 4 of the Forests Act , the Minister responsible for Forestry with the consent of Cabinet, makes the following Regulations-
+> SANDALWOOD REGULATIONS 2016 2016 Revised Edition FORESTS ACT (CAP 126) IN EXERCISE of the powers conferred by section 4 of the Forests Act , the Minister responsible for Forestry with the consent of Cabinet, makes the following Regulations - Commencement [16 June, 2016]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2016-06-16 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2016/2016-0021/SandalwoodRegulations2016_1.pdf> |
+| 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2016/2016-0021/SandalwoodRegulations2016_2.pdf> |
 
 | File | Provision |
 | --- | --- |
-| [reg-001.md](reg-001.md) | Regulation 1. Short title |
+| [reg-001.md](reg-001.md) | Regulation 1. Short Title |
 | [reg-002.md](reg-002.md) | Regulation 2. Interpretation |
 | [reg-003.md](reg-003.md) | Regulation 3. Purpose |
 | [reg-004.md](reg-004.md) | Regulation 4. Scope |
@@ -60,4 +61,4 @@ Attorney General's Office item 2016-0021. Source: <https://www.ago.gov.to/cms/le
 | [reg-048.md](reg-048.md) | Regulation 48. Delegation of powers |
 | [reg-049.md](reg-049.md) | Regulation 49. Survey |
 | [reg-050.md](reg-050.md) | Regulation 50. Transitional provision |
-| [sch.md](sch.md) | SCHEDULE 1 |
+| [sch.md](sch.md) | SCHEDULE I |
