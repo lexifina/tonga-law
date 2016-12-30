@@ -6,11 +6,12 @@ Attorney General's Office item 2013-0023, subject 13 - Education and Heritage. S
 
 Note in the legislation history table: AN ACT RELATING TO EDUCATION
 
-> EDUCATION ACT 2013 Act 25 of 2013 EDUCATION ACT 2013 Act 25 of 2013 AN ACT RELATING TO EDUCATION I assent, TUPOU VI, 26 February 2014. BE IT ENACTED by the King and Legislative Assembly of Tonga in the Legislature of the Kingdom as follows:
+> 20Procedure at meetings ... 22 21Chief Executive Officer to report ... 22 22Sub-committee of the Council ... 23 23Establishment of Government schools ... 23 24Minister to have control ... 23 25Boards of Governors or Advisory Committee ... 23 26Regulations under this Part ... 24 27Registration ... 24 28Responsibilities and functions ... 24 29General Managers ... 24 30Offence ... 25 SCHOOLS 25 31Registration ... 25 32Minister may refuse to register ... 26 33Offence ... 26 34Classification of schools ... 26 35Establishment of non-government schools... 27 36Health and safety in schools ... 30 37Corporal Punishment prohibited ... 30 38Duty to maintain records, registers and reports ... 30 39Notification of the Chief Executive Officer of notifiable diseases, natural disasters or health and safety issues ... 31 40Medical and dental care examinations ... 31 41Transfer of student ... 31 42Inspection of schools and teachers... 31 43Closing of schools... 32 44Offences and penalties ... 33 45Establishment of the Curriculum Development Unit ... 33 46Functions of the Head of the Unit ... 33 47Functions of the Curriculum Development Unit ... 34 81Reports from employers on provisional registrants 
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2014-02-26 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2013/2013-0023/EducationAct2013_1.pdf> |
+| 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2013/2013-0023/EducationAct_2.pdf> |
 
 | File | Provision |
 | --- | --- |
@@ -79,7 +80,7 @@ Note in the legislation history table: AN ACT RELATING TO EDUCATION
 | [sec-063.md](sec-063.md) | Section 63. Constitution of Scholarships Committee |
 | [sec-064.md](sec-064.md) | Section 64. Procedure at meetings |
 | [sec-065.md](sec-065.md) | Section 65. Public Notice of Scholarships and administrative arrangements |
-| [sec-066.md](sec-066.md) | Section 66. Interpretation |
+| [sec-066.md](sec-066.md) | Section 66. Definitions |
 | [sec-067.md](sec-067.md) | Section 67. Scope of this Part |
 | [sec-068.md](sec-068.md) | Section 68. Person shall register to teach |
 | [sec-069.md](sec-069.md) | Section 69. Functions of the Chief Executive Officer under this Part |
