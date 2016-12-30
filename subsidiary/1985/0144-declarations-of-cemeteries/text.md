@@ -1,185 +1,183 @@
-1988 Revised Edition
+2016 Revised Edition
+Chapter 46.02.01
 DECLARATIONS OF CEMETERIES
 DECLARATIONS OF CEMETERIES
 Arrangement of Sections
 Section
 AFA 13
-'AHAU CEMETERY...13
-NANAVEA CEMETERY ...14
+'AHAU CEMETERY ... 13
+NANAVEA CEMETERY ... 13
 FUA'AMOTU TOWNSHIP 14
-FĒFĒ CEMETERY ...14
-VAI-KO-LATAI CEMETERY ...14
-LIKUTONGA CEMETERY...15
-LOMA CEMETERY ...15
+FĒFĒ CEMETERY ... 14
+VAI-KO-LATAI CEMETERY... 14
+LIKUTONGA CEMETERY ... 14
+LOMA CEMETERY ... 15
 FAHEFA TOWNSHIP 15
-TOAHOLA CEMETERY ...15
-FATAI TOWNSHIP 16
-NAPUA CEMETERY ...16
+TOAHOLA CEMETERY ... 15
+FATAI TOWNSHIP 15
+NAPUA CEMETERY ... 15
 FATUMU TOWNSHIP 16
-LAULEA CEMETERY...16
-LAULEA II CEMETERY...16
-FOLAHA 17
-SOSEFINA CEMETERY ...17
-NAKAU CEMETERY ...17
-PULEKATOLIO CEMETERY...17
-FO'UI TOWNSHIP 18
-TUTULU-PEA-TAU CEMETERY...18
-FO'UI TOWNSHIP 18
-FASI CEMETERY...18
+LAULEA CEMETERY ... 16
+LAULEA II CEMETERY ... 16
+FOLAHA 16
+SOSEFINA CEMETERY ... 16
+NAKAU CEMETERY ... 16
+PULEKATOLIO CEMETERY ... 17
+FO'UI TOWNSHIP 17
+TUTULU-PEA-TAU CEMETERY ... 17
+FO'UI TOWNSHIP 17
+FASI CEMETERY ... 17
 HA'AKAME TOWNSHIP 18
-TU'AKOLO CEMETERY...18
-TU'ALIKU CEMETERY...19
-HA'ALALO TOWNSHIP 19
-PANGAIFO'OU CEMETERY...19
+TU'AKOLO CEMETERY ... 18
+TU'ALIKU CEMETERY... 18
+HA'ALALO TOWNSHIP 18
+PANGAIFO'OU CEMETERY ... 18
 HA'ASINI 19
-FEAUAKI CEMETERY ...19
-HA'ATEIHO 20
-MAKAMAKA II CEMETERY ...20
-MAKAMAKA I CEMETERY ...20
-MAMANA-MA'U'AHO CEMETERY ...20
-HA'AVAKATOLO TOWNSHIP 21
-NUKUMA'ANU CEMETERY...21
-HAMULA 21
-MATOTO CEMETERY ...21
-'AUNOA CEMETERY ...21
-ROMAN CATHOLIC CEMETERY...22
-HA'UTU TOWNSHIP 22
-NOFOMAI CEMETERY...22
-HA'UTU TOWNSHIP 22
-HA'ANGAFA CEMETERY ...22
-HAVELULIKU TOWNSHIP 23
-'ANAHULU CEMETERY...23
-HOFOA TOWNSHIP 23
-LOMOLOMA CEMETERY...23
-HOI 23
-MAKAMAKA 'A LEVA CEMETERY...23
-HOLONGA 24
-KALEVALIO CEMETERY...24
-HOLONGA 24
-FEHI'A-KAE-AFE CEMETERY...24
+FEAUAKI CEMETERY ... 19
+HA'ATEIHO 19
+MAKAMAKA II CEMETERY ... 19
+MAKAMAKA I CEMETERY ... 19
+MAMANA-MA'U'AHO CEMETERY ... 19
+HA'AVAKATOLO TOWNSHIP 20
+NUKUMA'ANU CEMETERY ... 20
+HAMULA 20
+MATOTO CEMETERY ... 20
+'AUNOA CEMETERY ... 20
+ROMAN CATHOLIC CEMETERY... 21
+HA'UTU TOWNSHIP 21
+NOFOMAI CEMETERY ... 21
+HA'UTU TOWNSHIP 21
+HA'ANGAFA CEMETERY ... 21
+HAVELULIKU TOWNSHIP 22
+'ANAHULU CEMETERY ... 22
+HOFOA TOWNSHIP 22
+LOMOLOMA CEMETERY ... 22
+HOI 22
+MAKAMAKA 'A LEVA CEMETERY ... 22
+HOLONGA 23
+KALEVALIO CEMETERY ... 23
+HOLONGA 23
+FEHI'A-KAE-AFE CEMETERY ... 23
+HOUMA TOWNSHIP 23
+MALA'E LAHI CEMETERY ... 23
 HOUMA TOWNSHIP 24
-MALA'E LAHI CEMETERY...24
-HOUMA TOWNSHIP 25
-SIA CEMETERY...25
-LOMA CEMETERY ...25
-KALA'AU TOWNSHIP 25
-MATANGISIU-MEI-NIUE CEMETERY...25
-FOTUA CEMETERY ...26
-KANOKUPOLU TOWNSHIP 26
-HAVELULAHI CEMETERY ...26
-KOLOFO'OU (POPUA) TOWNSHIP 26
-POPUA CEMETERY...26
-KOLONGA 27
-MATAKIMOANA LOTOTO CEMETERY ...27
-KALEVALIO CEMETERY...27
-NAMALATA CEMETERY ...27
-KOLOVAI TOWNSHIP 28
-POUVALU CEMETERY ...28
-MASIATA CEMETERY...28
-HAKAUMALIE CEMETERY ...28
-LAKEPA TOWNSHIP 29
-TEKILELE CEMETERY...29
-PUNGA CEMETERY...29
-LAKEPA I'AHAU 29
-TEFISI CEMETERY ...29
-LAPAHA TOWNSHIP 30
-LO'AMANU CEMETERY ...30
-LOMA CEMETERY ...30
-PAEPAE-'O-TELE'A CEMETERY ...30
-LAVENGATONGA 31
-FALESIUKIMOANA CEMETERY...31
-LOLOA 31
-MUIFONUA CEMETERY ...31
-LOMA CEMETERY ...31
-LONGOTEME 32
-TEFISI CEMETERY ...32
-LO'AMANU CEMETERY ...32
-LOTOHA'APAI 32
-PAEAMOELOTU CEMETERY ...32
-MAKAUNGA 33
-'UTUANGIANGI CEMETERY...33
-MALAPO 33
-TALIHOUI CEMETERY...33
-MANAKAULI CEMETERY...33
-MANUKA CEMETERY ...34
-MASILAMEA TOWNSHIP 34
-HALAKAFUEFU CEMETERY ...34
-KALELI CEMETERY ...34
-MATAFONUA TOWNSHIP 35
-'OTU'OTU SIA CEMETERY ...35
-MATAHAU TOWNSHIP 35
-LOMA CEMETERY ...35
-MA'UFANGA TOWNSHIP 35
-FINE'UPEPE CEMETERY ...35
-NAVUTOKA 36
-TONO CEMETERY ...36
-MUSIE CEMETERY ...36
-PAKO CEMETERY...36
-NIUTOUA 37
-LOKUPO CEMETERY...37
-'ALO'ALO TOKELAU CEMETERY...37
-SINAI CEMETERY ...37
-NUKUHETULU TOWNSHIP 37
-LEVA CEMETERY ...37
-TOKONOFO CEMETERY...38
-NUKULEKA 38
-TU'UTA-'I-FALEKAKAU CEMETERY...38
-NUKUNUKU TOWNSHIP 38
-NEAU CEMETERY...38
-NUKUNUKU 39
-MATOTO CEMETERY ...39
-FATULELE CEMETERY ...39
-NUKUNUKUMOTU ISLAND 39
-NUKUNUKUMOTU CEMETERY...39
-PEA (KAHOUA) TOWNSHIP 40
-PALATAISI CEMETERY ...40
-PEA 40
-MAHOLA CEMETERY ...40
-FELETOA CEMETERY ...40
-LUSIA CEMETERY ...41
-NUKUHEFALA CEMETERY ...41
-VAILEA CEMETERY...41
-HA'ATOKA CEMETERY...41
-PELEHAKE TOWNSHIP 42
-MALU-'A-MAPA CEMETERY...42
-PELEHAKE TOWNSHIP 42
-MATEKIFANGA CEMETERY...42
-PELEHAKE TOWNSHIP 43
-MALUMALU-'A-FULILANGI CEMETERY ...43
-PUKE 43
-IFI CEMETERY ...43
-FOTUMOE'UMU CEMETERY...43
-TALASIU 44
-FALIKILOUTOA CEMETERY...44
-VAKATALATA CEMETERY ...44
-TATAKAMOTONGA 44
-SIALE CEMETERY ...44
-IKUTAVAKE CEMETERY ...44
-TATAKAMOTONGA 45
-MALA'E PULE 'ANGA AND SI'AMOKA CEMETERY...45
-TE'EKIU TOWNSHIP 45
-FAKA'ULUNAFA CEMETERY...45
-TOKOMOLOLO 46
-HA'ATOKA CEMETERY...46
-'AHOMATAVAKA CEMETERY ...46
-'UTULAU TOWNSHIP 47
-FALEAATA CEMETERY ...47
-'UTULAU TOWNSHIP 47
-VAOLONGOLONGO CEMETERY...47
-VAINI TOWNSHIP 47
-LO'AMANU CEMETERY ...47
-VAINI 48
-ALALATE CEMETERY...48
-VAOTU'U TOWNSHIP 48
-FALEAATA CEMETERY ...48
-TUFUHU CEMETERY...49
-FEINGAFONO CEMETERY...49
-VEITONGO 49
-HA'ANGOLO CEMETERY ...49
-DECLARATIONS OF CEMETERIES
-Made by the Minister of Lands,
-Survey and Natural Resources
-G.144/85, G. 192/87, G. 202/87, G. 205/87, G. 220/87
+SIA CEMETERY ... 24
+LOMA CEMETERY ... 24
+KALA'AU TOWNSHIP 24
+MATANGISIU-MEI-NIUE CEMETERY ... 24
+FOTUA CEMETERY ... 24
+KANOKUPOLU TOWNSHIP 25
+HAVELULAHI CEMETERY ... 25
+KOLOFO'OU (POPUA) TOWNSHIP 25
+POPUA CEMETERY ... 25
+KOLONGA 25
+MATAKIMOANA LOTOTŌ CEMETERY ... 25
+KALEVALIO CEMETERY ... 26
+NAMALATA CEMETERY ... 26
+KOLOVAI TOWNSHIP 26
+POUVALU CEMETERY ... 26
+MASIATA CEMETERY ... 27
+HAKAUMALIE CEMETERY ... 27
+LAKEPA TOWNSHIP 27
+TEKILELE CEMETERY ... 27
+PUNGA CEMETERY ... 28
+LAKEPA I'AHAU 28
+TEFISI CEMETERY ... 28
+LAPAHA TOWNSHIP 28
+LO'ĀMANU CEMETERY ... 28
+LOMA CEMETERY ... 29
+PAEPAE-'O-TELE'A CEMETERY ... 29
+LAVENGATONGA 29
+FALESIUKIMOANA CEMETERY ... 29
+LOLOA 30
+MUIFONUA CEMETERY ... 30
+LOMA CEMETERY ... 30
+LONGOTEME 30
+TEFISI CEMETERY ... 30
+LO'ĀMANU CEMETERY ... 31
+LOTOHA'APAI 31
+PAEAMOELOTU CEMETERY ... 31
+MAKAUNGA 31
+'UTUANGIANGI CEMETERY ... 31
+MALAPO 32
+TALIHOUI CEMETERY ... 32
+MANAKAULI CEMETERY ... 32
+MANUKA CEMETERY ... 32
+MASILAMEA TOWNSHIP 33
+HALAKAFUEFU CEMETERY ... 33
+KALELI CEMETERY ... 33
+MATAFONUA TOWNSHIP 33
+'OTU'OTU SIA CEMETERY ... 33
+MATAHAU TOWNSHIP 33
+LOMA CEMETERY ... 33
+MA'UFANGA TOWNSHIP 34
+FINE'UPEPE CEMETERY ... 34
+NAVUTOKA 34
+TONO CEMETERY ... 34
+MUSIE CEMETERY ... 34
+PAKO CEMETERY ... 35
+NIUTOUA 35
+LOKUPO CEMETERY ... 35
+'ALO'ALO TOKELAU CEMETERY ... 35
+SINAI CEMETERY ... 35
+NUKUHETULU TOWNSHIP 36
+LEVA CEMETERY ... 36
+TOKONOFO CEMETERY ... 36
+NUKULEKA 36
+TU'UTA-'I-FALEKAKAU CEMETERY ... 36
+NUKUNUKU TOWNSHIP 37
+NEAU CEMETERY ... 37
+NUKUNUKU 37
+MATOTO CEMETERY ... 37
+FATULELE CEMETERY ... 37
+NUKUNUKUMOTU ISLAND 37
+NUKUNUKUMOTU CEMETERY ... 37
+PEA (KAHOUA) TOWNSHIP 38
+PALATAISI CEMETERY ... 38
+PEA 38
+MAHOLA CEMETERY... 38
+FELETOA CEMETERY ... 38
+LUSIA CEMETERY ... 39
+NUKUHEFALA CEMETERY ... 39
+VAILEA CEMETERY ... 39
+HA'ATOKA CEMETERY ... 39
+PELEHAKE TOWNSHIP 40
+MALU-'A-MAPA CEMETERY ... 40
+PELEHAKE TOWNSHIP 40
+MATEKIFANGA CEMETERY ... 40
+PELEHAKE TOWNSHIP 40
+MALUMALU-'A-FULILANGI CEMETERY ... 40
+PUKE 41
+IFI CEMETERY ... 41
+FOTUMOE'UMU CEMETERY ... 41
+TALASIU 41
+FALIKILOUTOA CEMETERY ... 41
+VAKATALATĀ CEMETERY ... 42
+TATAKAMOTONGA 42
+SIALE CEMETERY ... 42
+IKUTAVAKE CEMETERY ... 42
+TATAKAMOTONGA 43
+MALA'E PULE 'ANGA AND SI'AMOKA CEMETERY... 43
+TE'EKIU TOWNSHIP 43
+FAKA'ULUNAFA CEMETERY ... 43
+TOKOMOLOLO 43
+HA'ATOKA CEMETERY ... 43
+'AHOMATAVAKA CEMETERY ... 44
+'UTULAU TOWNSHIP 44
+FALEAATA CEMETERY ... 44
+'UTULAU TOWNSHIP 45
+VAOLONGOLONGO CEMETERY ... 45
+VAINI TOWNSHIP 45
+LO'ĀMANU CEMETERY ... 45
+VAINI 45
+ALALATE CEMETERY ... 45
+VAOTU'U TOWNSHIP 46
+FALEAATA CEMETERY ... 46
+TUFUHŪ CEMETERY ... 46
+FEINGAFONO CEMETERY ... 46
+VEITONGO 47
+HA'ANGOLO CEMETERY ... 47
+DECLARATIONS OF CEMETERIES1
 THE FOLLOWING AREAS OF LAND ARE DECLARED TO BE CEMETERIES-
 AFA
 'AHAU CEMETERY
@@ -187,7 +185,8 @@ All that parcel of land, known as 'Ahau cemetery containing an area of 2398 m² 
 NANAVEA CEMETERY
 All that parcel of land, known as Public Cemetery, containing an area of 936 m² more or less situated in the Village of Afa and bounded by the following directions:
 Commencing at Boundary Pillar No. 47362, thence runs in a northerly direction on a bearing of 17 30' 10" for a distance of 18.67 metres to B.P.
-No. 47363, thence runs in an easterly direction on a bearing of 111° 09' 50" for a distance of 54.96 metres to B.P. No. 49965, thence runs in a southerly direction on a bearing of 197° 34' for a distance of 22.75 metres to B.P. No. 50264, thence runs in a westerly direction on a bearing of 291° 04' 50" for a distance of 13.31 metres to B.P. No. 47360, thence runs in a northerly direction on a bearing of 14° 54' for a distance of 3.57 metres to B.P. No. 47361, thence runs in a westerly direction on a bearing of 289° 54' 30" for a distance of 41.39 metres to the point of commencement.
+No. 47363, thence runs in an easterly direction on a bearing of 111° 09' 50" for a distance of 54.96 metres to B.P. No. 49965, thence runs in a southerly direction on a
+bearing of 197° 34' for a distance of 22.75 metres to B.P. No. 50264, thence runs in a westerly direction on a bearing of 291° 04' 50" for a distance of 13.31 metres to B.P. No. 47360, thence runs in a northerly direction on a bearing of 14° 54' for a distance of 3.57 metres to B.P. No. 47361, thence runs in a westerly direction on a bearing of 289° 54' 30" for a distance of 41.39 metres to the point of commencement.
 FUA'AMOTU TOWNSHIP
 FĒFĒ CEMETERY
 All that parcel of land, known as Féfé Cemetery, containing an area of 2401 m² more or less situated at Fua'amotu beach and bounded as follows:
@@ -197,7 +196,8 @@ All that parcel of land, known as Vaikolatai Cemetery, containing an area of 213
 Commencing at Boundary Pillar No. 41364, the said Pillar being situated on the 15 metres traverse line from the High Water Mark, thence follows the 15 metres traverse line in an easterly direction on a bearing of 119° 24' 15" for a distance of 81.409 metres to B.P. No. 41361, thence runs on a southerly direction on a bearing of 212° 05' 20" for a distance of 25.816 metres to B.P. No. 41365, thence runs in a westerly direction on a bearing of 296° 49' 50" for a distance of 73.879 metres to B.P. No. 41366, thence runs in a northerly direction on a bearing of 17° 01' 50" for a distance of 29.803 metres to the point of commencement.
 LIKUTONGA CEMETERY
 All that parcel of land, known as Likutonga Cemetery, containing an area of 333.8 m² more or less, situated in the Village of Fua'amotu and bounded as follows:
-Commencing at Boundary Pillar No. 50360, thence follows the southern boundary of Liku Road in an easterly direction on bearings successively, 101° 41' for a distance of 10.847 metres to B.P. No. 22228, 105° 38' 20" for a distance of 4.498 metres to B.P. No. 22270, thence runs on a southerly direction on a bearing of 197° 13' for a distance of 19.215 metres to B.P. No. 22271, thence runs on a westerly direction on a bearing of 285° 31' 40" for a distance of 15.868 metres to B.P. No. 22272, thence follows the eastern side of a 7.322 metres Road in a northerly direction on a bearing of 350° 43' 50" for a distance of 12.659 metres to B.P. No. 50359, thence runs on a bearing of 50° 54' 55" for a distance of 7.711 metres to the point of commencement.
+Commencing at Boundary Pillar No. 50360, thence follows the southern boundary of Liku Road in an easterly direction on bearings successively, 101° 41' for a distance of 10.847 metres to B.P. No. 22228, 105° 38' 20" for a distance of 4.498 metres to B.P. No. 22270, thence runs on a southerly direction on a bearing of 197° 13' for a distance of 19.215 metres to B.P. No. 22271, thence runs on a westerly direction on a bearing of 285° 31' 40" for a distance of 15.868 metres to B.P. No. 22272, thence follows the eastern side of a 7.322 metres Road in a northerly direction on a bearing of 350° 43' 50" for a distance of 12.659 metres to B.P. No.
+50359, thence runs on a bearing of 50° 54' 55" for a distance of 7.711 metres to the point of commencement.
 LOMA CEMETERY
 All that parcel of land, as Loma Cemetery, containing an area of 1963 m² more or less, situated in the Village of Fua'amotu and bounded as follows:
 Commencing at Boundary Pillar No. 50457, thence follows the southern boundary of the said cemetery on a bearing of 304° 43' 10" for a distance of 54.59 metres to B.P. No. 58940, thence follows the western side of this cemetery on a bearing of 33° 13' for a distance of 35.099 metres to B.P. No. 51189, thence follows the northern boundary on a bearing of 124° 48' 10" for a distance of 39.36 metres to B.P. No. 50997, thence follows the western boundary of a 9.145 metres Road on a bearing of 217° 54' 30" for a distance of 35.062 metres to the point of commencement.
@@ -222,7 +222,8 @@ All that piece of land, known as Sosefina Cemetery, containing an area of 3653 m
 Commencing at Boundary Pillar No. 50931, the said Pillar situated at the junction of a 8.05 metres and 10.98 metres Roads, thence runs on a bearing of 10° 30' 50" for a distance of 70.88 metres to B.P. No. 50233, thence runs on a bearing successively 124° 26' 20" for a distance of 45.20 metres to B.P. No. 50857, 100° 58' for a distance of 18.53 metres to B.P. No. 24804, thence runs on a bearing of 192° 36' 20" for a distance of 53.25 metres to B.P. No. 24803 thence runs on a bearing of 275° 18' for a distance of 52.05 metres to B.P. No. 50235, thence runs on a bearing of 322° 54' 25" for a distance of 8.22 metres to the point of commencement.
 NAKAU CEMETERY
 All that parcel of land, containing an area of 2331 m² more or less, situated in the Village of Folaha and bounded as follows:
-Commencing at Boundary Pillar No. 24817, thence runs on a bearing of 7° 19' 20" for a distance of 58.83 metres to B.P. No. 50249, thence runs on a bearing of 95° 41' for a distance of 36.05 metres to B.P. No. 50248, thence runs on a bearing of 179° 08' for a distance of 20.07 metres to B.P. No. 36895, thence runs on a bearing of 176° 14' 30" for a distance of 28.20 metres to B.P. No. 37360, thence runs on a bearing of 213° 02' 30" for a distance of 10.49 metres to B.P. No. 50247, thence runs on a bearing of 273° 11' 30" for a distance of 39.87 metres to the point of commencement.
+Commencing at Boundary Pillar No. 24817, thence runs on a bearing of 7° 19' 20" for a distance of 58.83 metres to B.P. No. 50249, thence runs on a bearing of 95° 41'
+for a distance of 36.05 metres to B.P. No. 50248, thence runs on a bearing of 179° 08' for a distance of 20.07 metres to B.P. No. 36895, thence runs on a bearing of 176° 14' 30" for a distance of 28.20 metres to B.P. No. 37360, thence runs on a bearing of 213° 02' 30" for a distance of 10.49 metres to B.P. No. 50247, thence runs on a bearing of 273° 11' 30" for a distance of 39.87 metres to the point of commencement.
 PULEKATOLIO CEMETERY
 All that piece of land, containing an area of 1283 m² more or less, situated in the Village of Folaha and bounded as follows:
 Commencing at Boundary Pillar No. 39928, thence runs on a bearing of 9° 27' 20" for a distance of 41.00 metres to B.P. No. 35961, thence runs on a bearing of 99° 54' 30" for a distance of 31.55 metres to B.P. No. 50245, thence runs on a bearing of 198° 56' 55" for a distance of 40.84 metres to B.P. No. 50246, thence runs on a bearing of 279° 36' 20" for a distance of 31.19 metres to the point of commencement.
@@ -304,8 +305,7 @@ Commencing at Boundary Pillar No. 49994, thence runs on a bearing of 117° 02' 5
 HOUMA TOWNSHIP
 MALA'E LAHI CEMETERY
 All that piece of land, known as Mala'elahi Cemetery containing an area of 2759 m² more or less, situated in the Town of Houma (Tongatapu) and bounded as follows:
-Commencing at Boundary Pillar No. 50212, thence runs on a bearing of 24° 36' 30" for a distance of 46.46 metres to B.P. No. 25841, thence runs on a bearing of 119° 10' for a distance of 57.13 metres to B.P. No. 25842, thence runs on a bearing of 201° 04' for a distance of 21.35 metres to B.P. No. 50211, thence runs on a bearing of 275° 25' for a distance of 2.08 metres to B.P. No. 50210, thence runs on a bearing of 224° 15" for a distance of 29.07 metres to B.P. No. 50208, thence runs on a bearing of 263° 59' for a distance of 4.69 metres to B.P. No. 50209, thence runs on a bearing of 303° 43' for a distance of 39.95 metres to B.
-P. No. 50211, thence runs on a bearing of 344° 09' 45" for a distance of 4.64 metres to the point of commencement.
+Commencing at Boundary Pillar No. 50212, thence runs on a bearing of 24° 36' 30" for a distance of 46.46 metres to B.P. No. 25841, thence runs on a bearing of 119° 10' for a distance of 57.13 metres to B.P. No. 25842, thence runs on a bearing of 201° 04' for a distance of 21.35 metres to B.P. No. 50211, thence runs on a bearing of 275° 25' for a distance of 2.08 metres to B.P. No. 50210, thence runs on a bearing of 224° 15" for a distance of 29.07 metres to B.P. No. 50208, thence runs on a bearing of 263° 59' for a distance of 4.69 metres to B.P. No. 50209, thence runs on a bearing of 303° 43' for a distance of 39.95 metres to B. P. No. 50211, thence runs on a bearing of 344° 09' 45" for a distance of 4.64 metres to the point of commencement.
 HOUMA TOWNSHIP
 SIA CEMETERY
 All that parcel of land known as Sia Cemetery, containing an area of 3379 m² more or less, situated in the Village of Houma and bounded as follows:-
@@ -319,7 +319,8 @@ All that parcel of land known as Matangisiu-mei-Niue Cemetery, containing an are
 Commencing at Boundary Pillar No. 51458, thence runs in a westerly direction on a bearing of 284°24' 10" for a distance of 64.38 metres to B.P. No. 51429, thence runs in a northerly direction on a bearing of 14° 22' 50" for a distance of 76.81 metres to B.P. No. 51430, thence runs in a southerly direction on a bearing of 140° 22' 50" for a distance of 64.37 metres to B.P. No. 51432, thence runs in a southerly direction on a bearing of 194° 22' 20" for a distance of 76.83 metres to the point of commencement.
 FOTUA CEMETERY
 All that parcel of land known as Fotua Cemetery, containing an area of 759.5 m² more or less, situated in the vicinity of Kala'au Village and bounded as follows:
-Commencing at Boundary Pillar No. 51432, thence runs in a westerly direction on a bearing of 284° 24' 10" for a distance of 38.23 metres to B.P. No. 51433, thence runs in a northerly direction on a bearing of 358° 12' 10" for a distance of 15.72 metres to B.P. No. 51434, thence runs in an easterly direction on a bearing of 89° 22' 20" for a distance of 36.75 metres to B.P. No. 51435, thence runs in a southerly direction on a bearing of 178° 14' 50" for a distance of 25.64 metres to B.P. No. 51432, thence runs in a westerly direction on a bearing of 284° 24' 10" for a distance of 38.23 metres to the point of commencement.
+Commencing at Boundary Pillar No. 51432, thence runs in a westerly direction on a bearing of 284° 24' 10" for a distance of 38.23 metres to B.P. No. 51433, thence
+runs in a northerly direction on a bearing of 358° 12' 10" for a distance of 15.72 metres to B.P. No. 51434, thence runs in an easterly direction on a bearing of 89° 22' 20" for a distance of 36.75 metres to B.P. No. 51435, thence runs in a southerly direction on a bearing of 178° 14' 50" for a distance of 25.64 metres to B.P. No. 51432, thence runs in a westerly direction on a bearing of 284° 24' 10" for a distance of 38.23 metres to the point of commencement.
 KANOKUPOLU TOWNSHIP
 HAVELULAHI CEMETERY
 All that parcel of land known as Havelulahi Cemetery, containing an area of 2500 m² more or less, situated in the Village of Kanokupolu and bounded as follows:
@@ -341,7 +342,8 @@ Commencing at Boundary Pillar No. 45545, thence runs on a bearing of 202° 53' 4
 KOLOVAI TOWNSHIP
 POUVALU CEMETERY
 All that parcel of land known as Pouvalu Cemetery, containing an area of 2678 m² more or less, situated in the Town of Kolovai and bounded as follows:
-Commencing at Boundary Pillar No. 59329, thence runs in a southerly direction on a bearing of 170° 33' 40" for a distance of 52.57 metres to B.P. No. 59332, thence runs in a westerly direction on a bearing of 283° 19' for a distance of 55.2 metres to B.P. No. 50082, thence runs in a northerly direction on a bearing of 14° 35' 20" for a distance of 57.99 metres to B.P. No. 59331, thence runs in an easterly direction on a bearing of 105° 07' 50" for a distance of 40.55 metres to B.P. No. 59330, thence runs in a south easterly direction on a bearing of 141° 50' 40" for a distance of 9.77 metres to the point of commencement.
+Commencing at Boundary Pillar No. 59329, thence runs in a southerly direction on a bearing of 170° 33' 40" for a distance of 52.57 metres to B.P. No. 59332, thence runs in a westerly direction on a bearing of 283° 19' for a distance of 55.2 metres to B.P. No. 50082, thence runs in a northerly direction on a bearing of 14° 35' 20" for a distance of 57.99 metres to B.P. No. 59331, thence runs in an easterly direction on a bearing of 105° 07' 50" for a distance of 40.55 metres to B.P. No. 59330, thence
+runs in a south easterly direction on a bearing of 141° 50' 40" for a distance of 9.77 metres to the point of commencement.
 MASIATA CEMETERY
 All that parcel of land known as Masiata Cemetery, containing an area of 2202 m² more or less, situated in the Town of Kolovai and bounded as follows:
 Commencing at Boundary Pillar No. 53812, the said Pillar being situated on the southern side of a 3.661 metres Road, thence follows the eastern boundary of the cemetery in a southerly direction on a bearing of 185° 47' for a distance of 30.99 metres to B.P. No. 53811, thence follows the southern boundary of the cemetery in a westerly direction on a bearing of 264° 05' for a distance of 61.6 metres to B.P. No. 53801, thence follows the western boundary of the cemetery in a northerly direction on a bearing of 348° 28' for a distance of 31.32 metres to B.P.53809, thence follows the southern boundary of the said Road in a north east and easterly directions on bearings successively 43° 32' for a distance of 0.8 metre to B.P. No. 53808, 72° 50' for a distance of 19.17 metres to B.P. No. 53807, 89° 43' for a distance of 51.8 metres to the point of commencement.
@@ -362,14 +364,14 @@ Commencing at Boundary Pillar No. 25743, the said Pillar being situated at the j
 LAPAHA TOWNSHIP
 LO'ĀMANU CEMETERY
 All that parcel of land, containing an area of 9018 m² more or less situated in the town of Lapaha, and bounded as follows:-
-Commencing at Boundary Pillar No. 50352, thence runs on a bearing of 50° 49' 30" for a distance of 97.54 metres to B.P. No. 50322, thence runs on a bearing of 101° 18' 05" for a distance of 57.78 metres to B.P. No. 50354, thence runs on a bearing of 119° 44' 05" for a distance of 40.37 metres to B.P. No. 50355, thence runs on a bearing of 207° 32' 00" for a distance of 60.85 metres to B.P. No. 50356, thence runs on a bearing of 244° 24' 10" for a distance of 8.57 metres to B.P. No. 46080, thence runs on a bearing of 229° 49' for a distance of 2313 metres to B.P. No. 46079, thence runs on a bearing of 208° 53' 20" for a distance of 18.81 metres to B.P. No. 46078, thence runs on a bearing of 290° 22' 30" for a distance of 31.90 metres to B.P. No. 50350, thence runs on a bearing of 297° 45' for a distance of 28.98 metres to B.P. No. 50351, thence runs on a bearing of 336° 47' 15" for a distance of 4.73 metres to the point of commencement.
+Commencing at Boundary Pillar No. 50352, thence runs on a bearing of 50° 49' 30" for a distance of 97.54 metres to B.P. No. 50322, thence runs on a bearing of 101° 18' 05" for a distance of 57.78 metres to B.P. No. 50354, thence runs on a bearing of 119° 44' 05" for a distance of 40.37 metres to B.P. No. 50355, thence runs on a bearing of 207° 32' 00" for a distance of 60.85 metres to B.P. No. 50356, thence runs on a bearing of 244° 24' 10" for a distance of 8.57 metres to B.P. No. 46080, thence runs on a bearing of 229° 49' for a distance of 2313 metres to B.P. No. 46079, thence runs on a bearing of 208° 53' 20" for a distance of 18.81 metres to
+B.P. No. 46078, thence runs on a bearing of 290° 22' 30" for a distance of 31.90 metres to B.P. No. 50350, thence runs on a bearing of 297° 45' for a distance of 28.98 metres to B.P. No. 50351, thence runs on a bearing of 336° 47' 15" for a distance of 4.73 metres to the point of commencement.
 LOMA CEMETERY
 All that parcel of land known as Loma Cemetery, containing an area of 3974 m² more or less, situated in the town of Lapaha and bounded as follows:
 Commencing at Boundary Pillar No. 50987, thence follows the eastern side of Taufa'ahau Road on a bearing of 32° 31' for a distance of 109.90 metres to B.P. No. 39957, 42° 00' for a distance of 2.231 metres to B.P. No. 44905, thence runs on a south easterly direction on a bearing of 124° 31' 40" for a distance of 30.037 metres to B.P. No. 59416, thence runs in a south westerly direction on a bearing of 209° 43' 50" for a distance of 110.27 metres to B.P. No. 59417, thence runs in a north westerly direction on a bearing 301° 04' for a distance of 35.764 metres to the point of commencement.
 PAEPAE-'O-TELE'A CEMETERY
 All that parcel of land containing an area of 8656 m² more or less situated in the town of Lapaha, and bounded as follows:-
-Commencing at Boundary Pillar No. 48483, the said Pillar being situated at the eastern corner of Sosaieti Fetokoni'aki Pakimoeto'i lease, thence runs along the northern boundary of the said lease on a bearing of 318° 21' 20" for a distance of 44.24 metres to B.P. No. 48484, thence runs on a bearing of 214° 14' 40" for a distance of 37.19 metres to B.P. No. 33453, thence runs on a bearing of 298° 38' 20" for a distance of 46.87 metres to B.P. No. 33452, thence runs on a bearing of 38° 54' 50" for a distance of 103.92 metres to B.P. No. 33454, thence runs on a bearing of 132° 05' 20" for a distance of 81.15 metres to B.P. No. 30974, thence runs on a bearing of 130° for a distance of 21.60 metres to B.P. No. 50377, thence runs on a bearing of 310° 55' 10" for a distance of 7.34 metres to B.P.
-No. 30987, thence runs on a bearing of 130° 55' 10" for a distance of 33.49 metres to B.P. No. 33459, thence runs on a bearing of 217° 01' 40" for a distance of 32.00 metres to B.P. No. 33458, thence runs on a bearing of 315° 39' 50" for a distance of 32.60 metres to B.P. No. 33456, thence runs on a bearing of 221° 41' for a distance of 29.30 metres to B.P. No. 33457, thence runs on a bearing of 302° 42' for a distance of 17.02 metres to the point of commencement.
+Commencing at Boundary Pillar No. 48483, the said Pillar being situated at the eastern corner of Sosaieti Fetokoni'aki Pakimoeto'i lease, thence runs along the northern boundary of the said lease on a bearing of 318° 21' 20" for a distance of 44.24 metres to B.P. No. 48484, thence runs on a bearing of 214° 14' 40" for a distance of 37.19 metres to B.P. No. 33453, thence runs on a bearing of 298° 38' 20" for a distance of 46.87 metres to B.P. No. 33452, thence runs on a bearing of 38° 54' 50" for a distance of 103.92 metres to B.P. No. 33454, thence runs on a bearing of 132° 05' 20" for a distance of 81.15 metres to B.P. No. 30974, thence runs on a bearing of 130° for a distance of 21.60 metres to B.P. No. 50377, thence runs on a bearing of 310° 55' 10" for a distance of 7.34 metres to B.P. No. 30987, thence runs on a bearing of 130° 55' 10" for a distance of 33.49 metres to B.P. No. 33459, thence runs on a bearing of 217° 01' 40" for a distance of 32.00 metres to B.P. No. 33458, thence runs on a bearing of 315° 39' 50" for a distance of 32.60 metres to B.P. No. 33456, thence runs on a bearing of 221° 41' for a distance of 29.30 metres to B.P. No. 33457, thence runs on a bearing of 302° 42' for a distance of 17.02 metres to the point of commencement.
 LAVENGATONGA
 FALESIUKIMOANA CEMETERY
 All that parcel of land known as Falesiukimoana Cemetery, containing an area of 2924 m² more or less, situated in the Village of Lavengatonga being lot 12 on Block 74/98 and bounded as follows:
@@ -395,7 +397,8 @@ Commencing at Boundary Pillar No. 50279, the said Pillar being situated on the w
 MAKAUNGA
 'UTUANGIANGI CEMETERY
 All that parcel of land, containing an area of 1929 m² more or less, situated in the Village of Makaunga, and bounded as follows:
-Commencing at Boundary Pillar No. 50271, thence runs on a bearing of 355° 10' 10" for a distance of 51.96 metres to B.P. No. 50266, thence runs on a bearing of 98° 40' 30" for a distance of 60.2 metres to B.P. No. 50269, thence runs on a bearing of 202° 23' 40" for a distance of 17.06 metres to B.P. No. 50267, thence runs on a bearing of 234° 31' 50" for a distance of 35.55 metres to B.P. No. 50270, thence runs on a bearing of 252° 16' 20" for a distance of 22.0 metres to the point of commencement.
+Commencing at Boundary Pillar No. 50271, thence runs on a bearing of 355° 10' 10" for a distance of 51.96 metres to B.P. No. 50266, thence runs on a bearing of 98° 40' 30" for a distance of 60.2 metres to B.P. No. 50269, thence runs on a bearing of 202° 23' 40" for a distance of 17.06 metres to B.P. No. 50267, thence runs on a bearing of 234° 31' 50" for a distance of 35.55 metres to B.P. No. 50270, thence
+runs on a bearing of 252° 16' 20" for a distance of 22.0 metres to the point of commencement.
 MALAPO
 TALIHOUI CEMETERY
 All that parcel of land known as Talihoui Cemetery, containing an area of 1723 m² more or less, situated in the Village of Malapo and bounded as follows:
@@ -424,8 +427,7 @@ Commencing at Boundary Pillar No. 57448, the said Pillar situated at the Junctio
 MA'UFANGA TOWNSHIP
 FINE'UPEPE CEMETERY
 All that parcel of land known as Fine'upepe Cemetery, containing an area of 517.3 m² more or less, situated in the town of Ma'ufanga and bounded as follows:
-Commencing at Boundary Pillar No. 27147, thence runs in a northerly direction on a bearing of 324° 46' for a distance of 39.17 metres to B.P. No. 27324, thence
-runs in an easterly direction on a bearing of 111° 09' 30" for a distance of 47.68 metres to B.P. No. 27154, thence runs in a south westerly direction on a bearing of 235° 56' 40" for a distance of 26.42 metres to the point of commencement.
+Commencing at Boundary Pillar No. 27147, thence runs in a northerly direction on a bearing of 324° 46' for a distance of 39.17 metres to B.P. No. 27324, thence runs in an easterly direction on a bearing of 111° 09' 30" for a distance of 47.68 metres to B.P. No. 27154, thence runs in a south westerly direction on a bearing of 235° 56' 40" for a distance of 26.42 metres to the point of commencement.
 NAVUTOKA
 TONO CEMETERY
 All that parcel of land known as Tono Cemetery, containing an area of 4037 m² more or less, situated in the Village of Navutoka and bounded as follows:
@@ -445,7 +447,8 @@ All that parcel of land known as Aloalo Tokelau Cemetery, containing an area of 
 Commencing at Boundary Pillar No. 50641, thence runs on a bearing of 309° 06' 10" for a distance of 66.85 metres to B.P. No. 50644, thence runs on a bearing of 43° 57' 35" for a distance of 44.16 metres to B.P. No. 50641, thence runs on a bearing of 140° 44' 50" for a distance of 55.31 metres to B.P. No. 50642, thence runs on a bearing of 203° 53' for a distance of 34.04 metres to the point of commencement.
 SINAI CEMETERY
 All that parcel of land known as Sinai Cemetery, containing an area 3352 m² more or less, situated in the village of Niutoua and bounded as follows:
-Commencing at Boundary Pillar No. 50659 thence runs on a bearing of 93° 01' 30" for a distance of 35.52 metres to B.P. No. 50645, thence runs on a bearing of 126° 30' 20" for a distance of 58.21 metres to B.P. No. 50647, thence runs on a bearing of 196° 51' for a distance of 46.43 metres to B.P. No. 50648, thence runs on a bearing of 308° 12' 40" for a distance of 67.29 metres to B.P. No. 50649, thence runs on a bearing of 337° 57' 10" for a distance of 42.42 metres to the point of commencement.
+Commencing at Boundary Pillar No. 50659 thence runs on a bearing of 93° 01' 30" for a distance of 35.52 metres to B.P. No. 50645, thence runs on a bearing of 126° 30' 20" for a distance of 58.21 metres to B.P. No. 50647, thence runs on a bearing of 196° 51' for a distance of 46.43 metres to B.P. No. 50648, thence runs on a bearing of 308° 12' 40" for a distance of 67.29 metres to B.P. No. 50649, thence runs on a
+bearing of 337° 57' 10" for a distance of 42.42 metres to the point of commencement.
 NUKUHETULU TOWNSHIP
 LEVA CEMETERY
 All that piece of land containing an area of 3988 m² more or less, situated in the village of Nukuhetulu, being lot 52 on Plan Block 78/93 and bounded as follows:
@@ -460,8 +463,7 @@ Commencing at Boundary Pillar No. 50275, thence runs on a bearing of 15° 02' fo
 NUKUNUKU TOWNSHIP
 NEAU CEMETERY
 All that piece of land, situated at Nukunuku Township, containing an area of 1525 m² more or less, and bounded by the following lines:
-Commencing at Boundary Pillar No. 42950, thence runs on a bearing of 249° 55' 10" for a distance 4.23 metres to B.P. No. 42951, thence runs on a bearing of 295° 50' 20" for a distance of 43.04 metres to B.P. No. 42952, thence runs on a bearing of 12° 57' for a distance of 31.67 metres to B.P. No. 42957, thence runs
-on a bearing of 115° 14' 30" for a distance of 50.53 metres to B.P. No. 42959, thence runs on a bearing of 204° 00' for a distance of 28.38 metres to the point of commencement.
+Commencing at Boundary Pillar No. 42950, thence runs on a bearing of 249° 55' 10" for a distance 4.23 metres to B.P. No. 42951, thence runs on a bearing of 295° 50' 20" for a distance of 43.04 metres to B.P. No. 42952, thence runs on a bearing of 12° 57' for a distance of 31.67 metres to B.P. No. 42957, thence runs on a bearing of 115° 14' 30" for a distance of 50.53 metres to B.P. No. 42959, thence runs on a bearing of 204° 00' for a distance of 28.38 metres to the point of commencement.
 NUKUNUKU
 MATOTO CEMETERY
 All that parcel of land known as Matoto Cemetery, containing an area of 2898 m² more or less, situated in the town of Nukunuku and bounded as follows:
@@ -472,8 +474,8 @@ Commencing at Boundary Pillar No. 58463, thence runs in an easterly direction on
 NUKUNUKUMOTU ISLAND
 NUKUNUKUMOTU CEMETERY
 All that parcel, of land known as Nukunukumotu Cemetery, containing an area of 4407 m² more or less, situated in the Island of Nukunukumotu and bounded as follows:
-Commencing at Boundary Pillar No. 59304, thence follows the western boundary of a 7.32 metres Road on a bearing of 171° 48' for a distance of 66.39 metres to B.P. No. 59307, thence follows the southern boundary of this cemetery on a bearing of 261° 48' for a distance of 66.39 metres to B.P. No. 59306, thence follows the western boundary of the said cemetery on a bearing of 351° 48' 20" for a distance of 66.37 metres to B.P. No. 59305, thence follows the northern
-boundary of this cemetery on a bearing of 81° 48' for a distance of 66.39 metres to the point of commencement.
+Commencing at Boundary Pillar No. 59304, thence follows the western boundary of a 7.32 metres Road on a bearing of 171° 48' for a distance of 66.39 metres to B.P.
+No. 59307, thence follows the southern boundary of this cemetery on a bearing of 261° 48' for a distance of 66.39 metres to B.P. No. 59306, thence follows the western boundary of the said cemetery on a bearing of 351° 48' 20" for a distance of 66.37 metres to B.P. No. 59305, thence follows the northern boundary of this cemetery on a bearing of 81° 48' for a distance of 66.39 metres to the point of commencement.
 PEA (KAHOUA) TOWNSHIP
 PALATAISI CEMETERY
 All that parcel of land known as Palataisi Cemetery, containing an area of 1012 m² more or less, situated in Fualu (Kahoua) and bounded as follows:
@@ -484,8 +486,8 @@ All that piece of land containing an area of 2039 m² more or less, situated in 
 Commencing at Boundary Pillar No. 27747, thence runs on bearings successively 270° 25' 30" for a distance of 33.44 metres to B.P. No. 49950, 273° 16' 30" for a distance of 13.74 metres to B.P. No. 49987, thence runs on a bearing successively 5° 01' 30" for a distance of 30.06 metres to B.P. No. 49986, 15° 36' 45" for a distance of 1.85 metres to B.P. No. 49988, 26° 12' for a distance of 29.53 metres to B.P. No. 49987, thence runs on a bearing of 124° 14' 25" for a distance of 32.27 metres to B.P. No. 49990, thence runs on a bearing of 153° 06' 10" for a distance of 12.77 metres to B.P. No. 27746, thence runs on a bearing of 182° 35' 50" for a distance of 27.00 metres to the point of commencement.
 FELETOA CEMETERY
 All that piece of land containing an area of 730.9 m² more or less, situated in the town of Pea and bounded by the following directions:
-Commencing at Boundary Pillar No. 32477, thence runs on a bearing of 274° 03' 50" for a distance of 28.62 metres to B.P. No. 32478, thence runs on a bearing of 6° 15' 30" for a distance of 27.16 metres to B.P. No. 49991, thence runs on a bearing of 93° 54' 30" for a distance of 25.16 metres to a Kapok Tree, thence
-runs on a bearing of 178° 58' 20" for a distance of 27.32 metres to the point of commencement.
+Commencing at Boundary Pillar No. 32477, thence runs on a bearing of 274° 03' 50" for a distance of 28.62 metres to B.P. No. 32478, thence runs on a bearing of 6° 15' 30" for a distance of 27.16 metres to B.P. No. 49991, thence runs on a bearing of
+93° 54' 30" for a distance of 25.16 metres to a Kapok Tree, thence runs on a bearing of 178° 58' 20" for a distance of 27.32 metres to the point of commencement.
 LUSIA CEMETERY
 All that piece of land, containing an area of 2265 m² more or less, situated at Pea Township and bounded as follows:
 Commencing at Boundary Pillar No. 38126, thence runs on a bearing of 220° 14' for a distance of 45.41 metres to B.P. No. 50323, thence runs on a bearing of 277° 33' 20" for a distance of 7.52 metres to B.P. No. 21433, thence runs on a bearing of 276° 52' 40" for a distance of 15.48 metres to B.P. No. 46502, thence runs on a bearing of 3° 05' 20" for a distance of 42.53 metres to B.P. No. 50315, thence runs on a bearing of 12° 41' 42" for a distance of 25.8 metres to a Kapok tree, thence runs on a bearing of 101° 51' 20" for a distance of 22.07 metres to B.P. No. 22920, thence runs on a bearing of 67° 14' 50" for a distance of 6.74 metres to B.P. No. 38046, thence runs on a bearing of 175° 40' 02" for a distance of 32.03 metres to the point of commencement.
@@ -497,7 +499,8 @@ All that parcel of land, containing an area of 491.7 m² more or less, situated 
 Commencing at Boundary Pillar No. 50319, thence runs on a bearing of 144° 04' for a distance of 16.93 metres to B.P. No. 50316, thence runs on a bearing of 189° 13' 18" for a distance of 4.31 metres to B.P. No. 50313., thence runs on a bearing of 234° 14' 40" for a distance of 21.79 metres to B.P. No. 50321, thence runs on a bearing of 324° 04' for a distance of 23.64 metres to B.P. No. 50320, thence runs on a bearing of 54° 14' 40" for a distance of 24.84 metres to the point of commencement.
 HA'ATOKA CEMETERY
 All that piece of land known as Ha'atoka Cemetery, containing an area of 3925 m² more or less, situated in the town of Pea, and bounded as follows:
-Commencing at Boundary Pillar No. 47097 the said Pillar being situated on the eastern side of a three fathoms road that runs on the western side of Ha'atoka cemetery and Free Wesleyan Church School (PETELI), thence runs on a bearing of 24° 10' for a distance of 47.40 metres to B.P. No. 47102, thence runs on a bearing of 38° 21' 50" for a distance of 4.99 metres to B.P. No. 47101, thence runs on a bearing of 102° 16' for a distance of 63.32 metres to B.P. No. 47100, thence runs on a bearing of 187° 10' for a distance of 62.56 metres to B.P. No. 47099, thence runs on a bearing of 293° 01' for a distance of 80.54 metres to the point of commencement.
+Commencing at Boundary Pillar No. 47097 the said Pillar being situated on the eastern side of a three fathoms road that runs on the western side of Ha'atoka cemetery and Free Wesleyan Church School (PETELI), thence runs on a bearing of
+24° 10' for a distance of 47.40 metres to B.P. No. 47102, thence runs on a bearing of 38° 21' 50" for a distance of 4.99 metres to B.P. No. 47101, thence runs on a bearing of 102° 16' for a distance of 63.32 metres to B.P. No. 47100, thence runs on a bearing of 187° 10' for a distance of 62.56 metres to B.P. No. 47099, thence runs on a bearing of 293° 01' for a distance of 80.54 metres to the point of commencement.
 PELEHAKE TOWNSHIP
 MALU-'A-MAPA CEMETERY
 All that parcel, of land known as Malu-'a-Mapa Cemetery, containing an area of 7167 m² more or less, situated in the vicinity of Pelehake and bounded as follows:
@@ -520,7 +523,8 @@ Commencing at B.P. No. 50398, thence follows the southern side of a 7.32 metres 
 TALASIU
 FALIKILOUTOA CEMETERY
 All that parcel of land, containing an area of 4286 m² more or less, situated at Talasiu Village and bounded by the following lines:
-Commencing at Boundary Pillar No. 50462, thence follows the western boundary of Taufa'ahau Road in a southerly direction on a bearing of 211° 57' for a distance of 86.32 metres to B.P. No. 30981, thence runs on a bearing of 292° 47' 10" for a distance of 50.85 metres to B.P. No. 30980, thence runs on a bearing of 31° 13' 20" for a distance of 50.57 metres to B.P. No. 50464, thence runs on a bearing of 43° for a distance of 38.89 metres to B.P. No. 50463, thence runs on a bearing of 115° 37' 40" for a distance of 43.21 metres to the point of commencement.
+Commencing at Boundary Pillar No. 50462, thence follows the western boundary of Taufa'ahau Road in a southerly direction on a bearing of 211° 57' for a distance of 86.32 metres to B.P. No. 30981, thence runs on a bearing of 292° 47' 10" for a distance of 50.85 metres to B.P. No. 30980, thence runs on a bearing of 31° 13' 20"
+for a distance of 50.57 metres to B.P. No. 50464, thence runs on a bearing of 43° for a distance of 38.89 metres to B.P. No. 50463, thence runs on a bearing of 115° 37' 40" for a distance of 43.21 metres to the point of commencement.
 VAKATALATĀ CEMETERY
 All that parcel of land, containing an area of 843.0 m² more or less, situated at Talasiu Village, being lot 67 on Block 78/97 and bounded as follows:
 Commencing at Boundary Pillar No. 22507, thence runs on a bearing of 54' 19' 40" for a distance of 28.48 metres to B.P. No. 22487, thence runs on a bearing of 138° 06' 20" for a distance of 23.59 metres to B.P. No. 22488, thence runs on a bearing of 234° 19' 40" for a distance of 34.26 metres to B.P. No. 22485, thence runs on a bearing of 305° 20' 30" for a distance of 24.8 metres to B.P. No. 22486, thence runs on a bearing of 54° 19' 40" for a distance of 11.31 metres to the point of commencement.
@@ -538,8 +542,7 @@ Commencing at Boundary Pillar No. 50447, the said Pillar being situated on the j
 TE'EKIU TOWNSHIP
 FAKA'ULUNAFA CEMETERY
 All that piece of land, containing an area of 2436 m² more or less in the Village of Te'ekiu and bounded by the following lines:
-Commencing at Boundary Pillar No. 47708, thence runs on a bearing of 106° 21' for a distance of 30.79 metres to B.P. No. 32180, thence runs on a bearing of 199° 48' for a distance of 62.63 metres to B.P. No. 50046, thence runs on a bearing of 277° 47' 30" for a distance of 20.04 metres to B.P. No. 50041, thence runs on a bearing of 27° 20" for a distance of 11.17 metres to B.P. No. 47712, thence runs on a bearing of 292° 44' for a distance of 54.7 metres to B.P. No. 47711, thence runs on a bearing of 27° 18' 50" for a distance of 13.93 metres to
-B.P. No. 47707, thence runs on a bearing of 106° 20' 30" for a distance of 26.52 metres to B.P. No. 47706, thence runs on a bearing of 27° 20' for a distance of 36.58 metres to the point of commencement.
+Commencing at Boundary Pillar No. 47708, thence runs on a bearing of 106° 21' for a distance of 30.79 metres to B.P. No. 32180, thence runs on a bearing of 199° 48' for a distance of 62.63 metres to B.P. No. 50046, thence runs on a bearing of 277° 47' 30" for a distance of 20.04 metres to B.P. No. 50041, thence runs on a bearing of 27° 20" for a distance of 11.17 metres to B.P. No. 47712, thence runs on a bearing of 292° 44' for a distance of 54.7 metres to B.P. No. 47711, thence runs on a bearing of 27° 18' 50" for a distance of 13.93 metres to B.P. No. 47707, thence runs on a bearing of 106° 20' 30" for a distance of 26.52 metres to B.P. No. 47706, thence runs on a bearing of 27° 20' for a distance of 36.58 metres to the point of commencement.
 TOKOMOLOLO
 HA'ATOKA CEMETERY
 All that piece of land known as Ha'atoka Cemetery, containing an area of 1216 m² more or less, situated in the Village of Tokomololo and bounded by the following admeasurement:
@@ -558,24 +561,27 @@ Commencing at Boundary Pillar No. 50555, the said Pillar being situated at the J
 VAINI TOWNSHIP
 LO'ĀMANU CEMETERY
 All that parcel of land known as Lo'amanu Cemetery, containing an area of 3882 m² more or less, situated in the town of Vaini and bounded as follows:
-Commencing at Boundary Pillar No. 51241, the said Pillar being situated at the junction of Hufangalupe and Taufa'ahau Roads, thence follows the southern side of Taufa'ahau Road in a south easterly direction on bearings successively 119°
-35' 30" for a distance of 49.768 metres to B.P. No. 7754, 128° 57' 40" for a distance of 65.17 metres to B.P. No. 8577, thence follows the eastern boundary in a south westerly direction on a bearing of 218° 04' 40" for a distance of 65.18 metres to B.P. No. 59253, thence follows the southern boundary in a north westerly direction on a bearing of 310° 28' for a distance of 60.74 metres to B.P. No. 8603, thence follows the eastern boundary of Hufangalupe Road in a northerly direction on a bearing of 31° 03' 30" for a distance of 48.907 metres to B.P. No. 51232, thence follows the chord line in an easterly direction on a bearing of 75° 19' 30" for a distance of 8.73 metres to the point of commencement.
+Commencing at Boundary Pillar No. 51241, the said Pillar being situated at the junction of Hufangalupe and Taufa'ahau Roads, thence follows the southern side of Taufa'ahau Road in a south easterly direction on bearings successively 119° 35' 30" for a distance of 49.768 metres to B.P. No. 7754, 128° 57' 40" for a distance of 65.17 metres to B.P. No. 8577, thence follows the eastern boundary in a south westerly direction on a bearing of 218° 04' 40" for a distance of 65.18 metres to B.P. No. 59253, thence follows the southern boundary in a north westerly direction on a bearing of 310° 28' for a distance of 60.74 metres to B.P. No. 8603, thence follows the eastern boundary of Hufangalupe Road in a northerly direction on a bearing of 31° 03' 30" for a distance of 48.907 metres to B.P. No. 51232, thence follows the chord line in an easterly direction on a bearing of 75° 19' 30" for a distance of 8.73 metres to the point of commencement.
 VAINI
 ALALATE CEMETERY
 All that piece of land known as Alalate Cemetery, containing an area of 5455 m² more or less, situated in the Village of Vaini and bounded as follows:
-Commencing at Boundary Pillar No. 50239, the said Pillar being situated on the northern side of Taufa'ahau Road, and it is the common boundary of Lot No. 47 and Alalate Cemetery, thence follows the northern boundary of Taufa'ahau Road in a westerly direction on a bearing of 295° 42' for a distance of 69.06 metres to B.P. No. 50293, thence runs in a northerly direction on a bearing successively 28° 05' 20" for a distance of 37.16 metres to B.P. No. 50292, 0° 53' 20" for a distance of 39.12 metres to B.P. No. 50294, thence runs in an easterly direction on a bearing of 72° 50' 40" for a distance of 32.19 metres to B.P. No. 50004, thence runs in a south easterly direction on a bearing of 131° 38' 30" for a distance of 62.91 metres to B.P. No. 50004, thence runs in a south westerly direction on a bearing of 228° 27' 30" for a distance of 34.74 metres to B.P. No. 50005, thence runs in a southerly direction on a bearing of 206° 42' 50" for a distance of 45.23 metres to the point of commencement.
+Commencing at Boundary Pillar No. 50239, the said Pillar being situated on the northern side of Taufa'ahau Road, and it is the common boundary of Lot No. 47 and
+Alalate Cemetery, thence follows the northern boundary of Taufa'ahau Road in a westerly direction on a bearing of 295° 42' for a distance of 69.06 metres to B.P. No. 50293, thence runs in a northerly direction on a bearing successively 28° 05' 20" for a distance of 37.16 metres to B.P. No. 50292, 0° 53' 20" for a distance of 39.12 metres to B.P. No. 50294, thence runs in an easterly direction on a bearing of 72° 50' 40" for a distance of 32.19 metres to B.P. No. 50004, thence runs in a south easterly direction on a bearing of 131° 38' 30" for a distance of 62.91 metres to B.P. No. 50004, thence runs in a south westerly direction on a bearing of 228° 27' 30" for a distance of 34.74 metres to B.P. No. 50005, thence runs in a southerly direction on a bearing of 206° 42' 50" for a distance of 45.23 metres to the point of commencement.
 VAOTU'U TOWNSHIP
 FALEAATA CEMETERY
 All that parcel of land known as Faleaata Cemetery, containing an area of 2917 m² more or less, situated in the Village of Vaotu'u and bounded as follows:
-Commencing at Boundary Pillar No. 26667, the said Pillar being situated at the western corner of the cemetery thence follows the western boundary of the cemetery on a bearing of 27° 00' for a distance of 51.19 metres to B.P. No. 59257, thence runs in easterly direction on a bearing of 117° 00' for a distance of 56.99 metres to B.P. No. 26663, thence runs in a southerly direction on a bearing of 207° 00' for a distance of 51.19 metres to B.P. No. 26653, thence runs in a
-westerly direction on a bearing of 297° 00' for a distance of 56.99 metres to the point of commencement.
+Commencing at Boundary Pillar No. 26667, the said Pillar being situated at the western corner of the cemetery thence follows the western boundary of the cemetery on a bearing of 27° 00' for a distance of 51.19 metres to B.P. No. 59257, thence runs in easterly direction on a bearing of 117° 00' for a distance of 56.99 metres to B.P. No. 26663, thence runs in a southerly direction on a bearing of 207° 00' for a distance of 51.19 metres to B.P. No. 26653, thence runs in a westerly direction on a bearing of 297° 00' for a distance of 56.99 metres to the point of commencement.
 TUFUHŪ CEMETERY
 All that parcel of land known as Tufuhū Cemetery, containing an area of 1754 m² more or less, situated in the Village of Vaotu'u and bounded as follows:
 Commencing at Boundary Pillar No. 26688, thence runs in an easterly direction on a bearing of 129° 24' for distance of 86.45 metres to B.P. No. 26689, thence runs in a southerly direction on a bearing of 219° 24' for a distance of 25.55 metres to B.P. No. 26690, thence runs in a westerly direction on a bearing of 309° 26' 40" for a distance of 50.99 metres to B.P. No. 59256, thence follows the eastern boundary of a 5.492 metres Road on a bearing of 345° 08' for a distance of 43.69 metres to the point of commencement.
 FEINGAFONO CEMETERY
 All that parcel of land known as Feingafono Cemetery, containing an area of 945.2 m² more or less, situated in the Village of Vaotu'u and bounded as follows:
-Commencing at Boundary Pillar No. 58238, thence runs in a westerly direction on a bearing of 265° 11' 20" for a distance of 20.49 metres to B.P. No. 58272, thence runs in a northerly direction on a bearing of 337° 46' 20" for a distance of 23.09 metres to B.P. No. 58279, thence runs in a north easterly direction on a bearing of 49° 12' for a distance of 25.88 metres to B.P. No. 58281, thence runs in a south easterly direction on a bearing of 114° 27' 30" for a distance of 19.13 metres to B.P. No. 58280, thence runs in a southerly direction on a bearing of 195° 19' 20" for a distance of 29.72 metres to the point of commencement.
+Commencing at Boundary Pillar No. 58238, thence runs in a westerly direction on a bearing of 265° 11' 20" for a distance of 20.49 metres to B.P. No. 58272, thence runs in a northerly direction on a bearing of 337° 46' 20" for a distance of 23.09 metres to B.P. No. 58279, thence runs in a north easterly direction on a bearing of
+49° 12' for a distance of 25.88 metres to B.P. No. 58281, thence runs in a south easterly direction on a bearing of 114° 27' 30" for a distance of 19.13 metres to B.P. No. 58280, thence runs in a southerly direction on a bearing of 195° 19' 20" for a distance of 29.72 metres to the point of commencement.
 VEITONGO
 HA'ANGOLO CEMETERY
 All that piece of land known as Ha'angolo Cemetery, containing an area of 3567 m² more or less, situated in the vicinity of Veitongo Village and bounded as follows:
-Commencing at Boundary Pillar No. 50345, the said Pillar being situated 24 metres approx from the Eastern Corner of Veitongo Village, thence follows the western boundary in a northerly direction on a bearing of 10° 03' for a distance of 54.15 metres to B.P. No. 50473, thence runs in an easterly direction on a bearing of 100° 03' for a distance of 65.88 metres to B.P. No. 50343, thence runs in a southerly direction on a bearing of 190° 03' for a distance of 54'.15 metres to B.P. No. 50640, thence runs in a westerly direction on a bearing of 280° 03' for a distance of 65.88 metres to the point of commencement.
+Commencing at Boundary Pillar No. 50345, the said Pillar being situated 24 metres approx from the Eastern Corner of Veitongo Village, thence follows the western boundary in a northerly direction on a bearing of 10° 03' for a distance of 54.15 metres to B.P. No. 50473, thence runs in an easterly direction on a bearing of 100° 03' for a distance of 65.88 metres to B.P. No. 50343, thence runs in a southerly direction on a bearing of 190° 03' for a distance of 54'.15 metres to B.P. No. 50640, thence runs in a westerly direction on a bearing of 280° 03' for a distance of 65.88 metres to the point of commencement
+ENDNOTES
+1 Made by the Minister of Lands, Survey and Natural Resources
+G.144 of 1985, G. 192 of 1987, G. 202 of 1987, G. 205 of 1987, G. 220 of 1987
