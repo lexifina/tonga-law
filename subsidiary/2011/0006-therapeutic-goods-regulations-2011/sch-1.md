@@ -46,7 +46,7 @@ licence may be stored before they are disposed of by this applicant, and that ea
 is available for inspection by an authorised officer. Access to any of these premises pursuant to the
 Act may be obtained by contacting the person whose signature appears below.
 Signature of applicant:
-(Where the applicant is a company - a Director or the Secretary )
+(Where the applicant is a company - a Director or the Secretary)
 Signatory's position in company:
 Date of signature:
 Contact details for the signatory:
@@ -104,7 +104,7 @@ Good Manufacturing Practices.
 (c) Access to any of these premises under the terms of those Acts may be obtained by
 contacting the person whose signature appears below.
 Signature of applicant:
-(Where the applicant is a company - a Director or the Secretary )
+(Where the applicant is a company - a Director or the Secretary)
 Signatory's position in company:
 Date of signature:
 Contact details for the signatory:

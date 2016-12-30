@@ -1,7 +1,7 @@
 # SCHEDULE 2
 (Regulation 9)
 FEES
-Item Activities Fees
+ItemActivitiesFees
 1 Inclusion of a new medicinal drug in the Registered List $10.00
 Import
 2 Application for an import licence $20.00

@@ -4,11 +4,12 @@ Attorney General's Office item 2011-0006. Source: <https://www.ago.gov.to/cms/le
 
 Note in the legislation history table: GS 21 of 2011 - Made under section 35 of the Therapeutic Goods Act 2001
 
-> THERAPEUTIC GOODS REGULATIONS 2011 THERAPEUTIC GOODS REGULATIONS 2011 THERAPEUTIC GOODS ACT 2001 IN EXERCISE of the powers conferred by section 35 of the Therapeutic Goods Act 2001, the Minister of Health with the consent of Cabinet makes the following Regulations - ____________________________________________________________________
+> THERAPEUTIC GOODS REGULATIONS 2011 2016 Revised Edition THERAPEUTIC GOODS ACT 2001 IN EXERCISE of the powers conferred by section 35 of the Therapeutic Goods Act 2001, the Minister of Health with the consent of Cabinet has made the following Regulations - Commencement [16 June, 2011]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2011-06-16 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2011/2011-0006/TherapeuticGoodsRegulations2011_1.pdf> |
+| 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2011/2011-0006/TherapeuticGoodsRegulations2011_2.pdf> |
 
 | File | Provision |
 | --- | --- |
