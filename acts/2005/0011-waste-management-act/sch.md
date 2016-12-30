@@ -2,4 +2,4 @@
 Fafa
 Nukunukumotu
 Pangaimotu
-Tongatapu, excluding the island of 'Eua
+Tongatapu, excluding the island of 'Eu

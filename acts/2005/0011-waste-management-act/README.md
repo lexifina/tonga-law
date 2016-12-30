@@ -6,11 +6,12 @@ Attorney General's Office item 2005-0011, subject 14 - Government Services. Sour
 
 Note in the legislation history table: AN ACT TO PROVIDE FOR THE COLLECTION AND DISPOSAL OF SOLID WASTES AND THE MANAGEMENT OF ALL WASTES IN THE KINGDOM
 
-> WASTE MANAGEMENT ACT 2005 Act 11 of 2005 WASTE MANAGEMENT ACT 2005 Act 11 of 2005 AN ACT TO PROVIDE FOR THE COLLECTION AND DISPOSAL OF SOLID WASTES AND THE MANAGEMENT OF ALL WASTES IN THE KINGDOM I assent, 'ULUKALALA LAVAKA ATA, 10th January, 2006 [25th October, 2005] BE IT ENACTED by the King and the Legislative Assembly of Tonga in the Legislature of the Kingdom as follows:
+> WASTE MANAGEMENT ACT AN ACT TO PROVIDE FOR THE COLLECTION AND DISPOSAL OF SOLID WASTES AND THE MANAGEMENT OF ALL WASTES IN THE KINGDOM Commencement [10th January, 2006]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2005-10-25 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2005/2005-0011/WasteManagementAct2005_1.pdf> |
+| 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2005/2005-0011/WasteManagementAct_2.pdf> |
 
 | File | Provision |
 | --- | --- |
@@ -23,8 +24,9 @@ Note in the legislation history table: AN ACT TO PROVIDE FOR THE COLLECTION AND 
 | [sec-007.md](sec-007.md) | Section 7. Performance of community obligations |
 | [sec-008.md](sec-008.md) | Section 8. Powers of an approved Authority |
 | [sec-009.md](sec-009.md) | Section 9. Powers of the Minister |
-| [sec-010.md](sec-010.md) | Section 10. Management of an Approved Authority |
+| [sec-010.md](sec-010.md) | Section 10. Management of an approved Authority |
 | [sec-011.md](sec-011.md) | Section 11. Staff of an approved Authority |
+| [sec-011a.md](sec-011a.md) | Section 11A. Delegation of functions to the Chief Executive Officer |
 | [sec-012.md](sec-012.md) | Section 12. Protection of assets of an approved Authority |
 | [sec-013.md](sec-013.md) | Section 13. Fees and charges |
 | [sec-014.md](sec-014.md) | Section 14. Exemptions |
@@ -35,7 +37,7 @@ Note in the legislation history table: AN ACT TO PROVIDE FOR THE COLLECTION AND 
 | [sec-019.md](sec-019.md) | Section 19. Contracting waste services |
 | [sec-020.md](sec-020.md) | Section 20. Operating procedures and codes of practice |
 | [sec-021.md](sec-021.md) | Section 21. Recycling of wastes |
-| [sec-022.md](sec-022.md) | Section 22. Environmental and Public Health Standards |
+| [sec-022.md](sec-022.md) | Section 22. Environmental and public health standards |
 | [sec-023.md](sec-023.md) | Section 23. Registration and licensing |
 | [sec-024.md](sec-024.md) | Section 24. Waste related offences |
 | [sec-025.md](sec-025.md) | Section 25. Enforcement provisions |
