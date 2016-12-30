@@ -1,0 +1,7 @@
+# Section 67G. Contributions to a mining rehabilitation fund
+(1) A contribution made by a licensee to a rehabilitation fund as required under the terms of a mining right granted to the licensee shall be allowed as a deduction in the fiscal year in which the contribution was made.
+(2) Subject to subsection (3), expenditure incurred by a licensee in carrying out remedial work to a licensed area as required under a mining right granted to the licensee shall be allowed as a deduction in the fiscal year in which the expenditure is incurred.
+(3) A deduction shall not be allowed under subsection (2) to the extent that the remedial work is paid for, directly or indirectly, from money made available out of the licensee's rehabilitation fund.
+(4) Amounts accumulated in a rehabilitation fund or withdrawn from a rehabilitation fund to pay for remedial work as required under a mining right shall be exempt income.
+(5) Any surplus in a rehabilitation fund of a licensee at the time of completion of all mining operations to which the fund relates shall be included in the taxable business income of the licensee for the fiscal year in which the operations are completed.
+(6) In this section "rehabilitation fund" means a fund or account required to be established under a mining right to provide for the future payment of remedial work to the licensed area covered by the mining right and is managed jointly by the Minister responsible for Lands and the licensee.

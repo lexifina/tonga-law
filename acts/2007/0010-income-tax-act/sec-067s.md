@@ -1,0 +1,7 @@
+# Section 67S. Contributions to a petroleum decommissioning fund
+(1) A contribution made by a contractor to a decommissioning fund as required under the terms of a petroleum right granted to the contractor shall be allowed as a deduction in the fiscal year in which the contribution was made.
+(2) Subject to subsection (3), expenditure incurred by a contractor in carrying out decommissioning work to a contract area as required under a petroleum right granted to the contractor shall be allowed as a deduction in the fiscal year in which the expenditure is incurred.
+(3) A deduction shall not be allowed under subsection (2) to the extent that the decommissioning work is paid for, directly or indirectly, from money made available out of the contractor's decommissioning fund.
+(4) Amounts accumulated in a decommissioning fund or withdrawn from a decommissioning fund to pay for decommissioning work as required under a petroleum right shall be exempt income.
+(5) Any surplus in a decommissioning fund of a contractor at the time of completion of all petroleum operations to which the fund relates shall be included in the taxable business income of the contractor for the fiscal year in which the operations are completed.
+(6) In this section, "decommissioning fund" means a fund or account required to be established under a petroleum right to provide for the future payment of decommissioning work to the contract area covered by the petroleum right and is managed jointly by the Minister responsible for Lands and the contractor.
