@@ -1,0 +1,9 @@
+# SCHEDULE I
+NOTICE OF APPEAL
+1 To
+Secretary of the Public Service Tribunal
+NUKU'ALOFA
+I/We ...
+of ...
+hereby give notice that I/We appeal to the Public Service Tribunal under section ... of the Public Service Act, against the decision made by the Public Service Commission on:
+Date ...Decision number ...
