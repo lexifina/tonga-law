@@ -6,12 +6,21 @@ Attorney General's Office item 2008-0018, subject 11 - Revenue. Source: <https:/
 
 Note in the legislation history table: AN ACT TO AUTHORISE THE ESTABLISHMENT, FUNDING AND OPERATION OF AN EMERGENCY FUND
 
-> (g) (f)(e)(d)(c)(b)(a) (a) to (f); a public health emergency; I assent, AN ACT "event" means any of the following - an infestation, plague or epidemic; "Minister" means the Minister of Finance; a terrorist attack against the Kingdom; or requires a significant and coordinated response; volcanic eruption or other natural happening; OPERATION OF AN EMERGENCY FUND a failure of an essential service or infrastructure; GEORGE TUPOU V, 6th January, 2009. This Act may be cited as the Emergency Fund Act 2008 "Fund" means the Emergency Fund established under this Act; any other event similar to an event referred to in paragraphsan explosion or fire, a chemical, fuel or oil spill, or a gas leak;a cyclone, earthquake, storm, storm surge, tornado, tsunami,or threatens to endanger life, property or the environment and which"emergency" means an event, actual or imminent, which endangers[28 October, 2008] Short title Interpretations No. 18 of 2008
+> EMERGENCY FUND ACT AN ACT TO AUTHORISE THE ESTABLISHMENT, FUNDING AND OPERATION OF AN EMERGENCY FUND Commencement [19th February 2009]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2009-02-19 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2008/2008-0018/EmergencyFundAct2008_1.pdf> |
+| 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2008/2008-0018/EmergencyFundAct_2.pdf> |
 
 | File | Provision |
 | --- | --- |
-| [sec-008.md](sec-008.md) | Section 8. 7.6.5.4.3. |
+| [sec-001.md](sec-001.md) | Section 1. Short title |
+| [sec-002.md](sec-002.md) | Section 2. Interpretation |
+| [sec-003.md](sec-003.md) | Section 3. Minister responsible |
+| [sec-004.md](sec-004.md) | Section 4. Fund to be appropriated |
+| [sec-005.md](sec-005.md) | Section 5. Purpose of Fund |
+| [sec-006.md](sec-006.md) | Section 6. Criteria for relief |
+| [sec-007.md](sec-007.md) | Section 7. Balances may be invested |
+| [sec-008.md](sec-008.md) | Section 8. Accounts |
+| [sec-009.md](sec-009.md) | Section 9. Audit and reporting |
