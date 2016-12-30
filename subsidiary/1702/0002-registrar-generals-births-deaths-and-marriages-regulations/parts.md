@@ -1,0 +1,3 @@
+# Parts and headings
+- PART I - ORGANISATION (before reg-002)
+- PART II - STANDING PROCEDURE FOR REGISTRATION OF BIRTHS AND DEATHS (before reg-004)
