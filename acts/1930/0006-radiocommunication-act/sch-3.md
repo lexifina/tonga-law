@@ -1,7 +1,7 @@
 # THIRD SCHEDULE
 (Section 4(3))
 CLASSES OF LICENCES AND FEES PAYABLE FOR LICENCES
-Item Class of Licence Fee per annum-in Pa'angas. No. $
+Item Class of Licence Fee per annum-in Pa'anga No. $
 1. Fixed station:
 a) below 30 MHz: 40
 b) above 30 MHz:
@@ -20,4 +20,4 @@ b) above 30 MHz:
 9. Private Experimental (Amateur) Radio station:
 (i) full privileges: 20
 (ii) novice category: 10
-10. Special station: Determined by the Prime Minister, on a case by case basis.
+10. Special station: Determined by the Minister, on a case by case basis.
