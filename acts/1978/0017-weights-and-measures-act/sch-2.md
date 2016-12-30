@@ -1,5 +1,4 @@
-# SCHEDULE OF STANDARD WEIGHTS AND MEASURES OF
-THE KINGDOM
+# SCHEDULE OF STANDARD WEIGHTS AND MEASURES OF THE KINGDOM
 PART I:
 Standard Weights and Measures of the Metric System of Measurement.
 Mass: one kilogram
