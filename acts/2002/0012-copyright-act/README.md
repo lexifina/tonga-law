@@ -6,11 +6,12 @@ Attorney General's Office item 2002-0012, subject 17 - Commerce. Source: <https:
 
 Note in the legislation history table: AN ACT TO PROVIDE COMPREHENSIVE PROVISIONS WITH RESPECT TO COPYRIGHT
 
-> COPYRIGHT ACT 2002 Act 12 of 2002 COPYRIGHT ACT 2002 Act 12 of 2002 AN ACT TO PROVIDE COMPREHENSIVE PROVISIONS WITH RESPECT TO COPYRIGHT I assent, TAUFA'AHAU TUPOU IV, 4th March, 2004 [30th of July 2002] BE IT ENACTED by the King and Legislative Assembly of Tonga in the Legislature of the Kingdom as follows:-
+> COPYRIGHT ACT AN ACT TO PROVIDE COMPREHENSIVE PROVISIONS WITH RESPECT TO COPYRIGHT Commencement [1 September 2008]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2002-07-30 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2002/2002-0012/CopyrightAct2002_1.pdf> |
+| 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2002/2002-0012/CopyrightAct_2.pdf> |
 
 | File | Provision |
 | --- | --- |
@@ -26,13 +27,13 @@ Note in the legislation history table: AN ACT TO PROVIDE COMPREHENSIVE PROVISION
 | [sec-010.md](sec-010.md) | Section 10. Quotation |
 | [sec-011.md](sec-011.md) | Section 11. Reproduction for teaching |
 | [sec-012.md](sec-012.md) | Section 12. Reprographic reproduction by libraries and archives |
-| [sec-013.md](sec-013.md) | Section 13. Reproduction, broadcasting and other communication to the public |
+| [sec-013.md](sec-013.md) | Section 13. Reproduction, broadcasting and other communication to the public for |
 | [sec-014.md](sec-014.md) | Section 14. Reproduction and adaptation of computer programs |
 | [sec-015.md](sec-015.md) | Section 15. Importation for personal purposes |
 | [sec-016.md](sec-016.md) | Section 16. Display of works |
-| [sec-017.md](sec-017.md) | Section 17. Ephemeral Recording |
+| [sec-017.md](sec-017.md) | Section 17. Ephemeral recording |
 | [sec-018.md](sec-018.md) | Section 18. Duration of Copyright |
-| [sec-019.md](sec-019.md) | Section 19. Original Ownership of economic rights |
+| [sec-019.md](sec-019.md) | Section 19. Original ownership of economic rights |
 | [sec-020.md](sec-020.md) | Section 20. Presumption of authorship and of representation of the author |
 | [sec-021.md](sec-021.md) | Section 21. Assignment and licence of authors' rights |
 | [sec-022.md](sec-022.md) | Section 22. Acts requiring authorisation of performers |
