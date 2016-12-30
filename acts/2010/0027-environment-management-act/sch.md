@@ -18,8 +18,8 @@ CONVENTIONS
 8. Convention for the Protection of the World Cultural and Natural Heritage
 (Adopted at Paris on 23 November 1972, Acceded to by the Kingdom on 30 April 2004)
 9. Kyoto Protocol to the United Nations Framework Convention on Climate Change
-(Adopted at Kyoto on 11 December 1997, Acceded to by the Kingdom in January 2008) 10. Stockholm Convention on Persistent Organic Pollutants
-(Adopted at Stockholm, on 23 May 2001, Ratified by the Kingdom on 23 October 2009)
+(Adopted at Kyoto on 11 December 1997, Acceded to by the Kingdom in January 2008)
+10. Stockholm Convention on Persistent Organic Pollutants (Adopted at Stockholm, on 23 May 2001, Ratified by the Kingdom on 23 October 2009)
 11. Basel Convention on the Control of Transboundary Movements of Hazardous Wastes and their Disposal
 (Adopted at Basel in March 1989, Acceded to by the Kingdom on 26 March 2010)
 12. Rotterdam Convention on the Prior Informed Consent Procedures for Certain Hazardous Chemicals and Pesticides in International Trade
