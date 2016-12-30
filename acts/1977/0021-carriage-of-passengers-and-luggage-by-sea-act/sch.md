@@ -13,7 +13,8 @@ In this Convention the following expressions have the meaning hereby assigned to
 (a) articles and vehicles carried under a charter party, bill of lading,
 (b) or other contract primarily concerned with the carriage of goods, and live animals;
 6. "cabin luggage" means luggage which the passenger has in his cabin or is otherwise in his possession, custody or control. Except for the application of paragraph 8 of this Article and Article 8, cabin luggage includes luggage which the passenger has in or on his vehicle;
-7. "loss of or damage to luggage" includes pecuniary loss resulting from the luggage not having been re-delivered to the passenger within a reasonable time after the arrival of the ship on which the luggage has been or should have been carried, but does not include delays resulting from labour disputes. 8. "carriage" covers the following periods;
+7. "loss of or damage to luggage" includes pecuniary loss resulting from the luggage not having been re-delivered to the passenger within a reasonable time after the arrival of the ship on which the luggage has been or should have been carried, but does not include delays resulting from labour disputes.
+8. "carriage" covers the following periods;
 (a) with regard to the passenger and his cabin luggage, the period during which the passenger and/or his cabin luggage are on board the ship or in the course of embarkation or disembarkation, and the period during which the passenger and his cabin luggage are transported by water from land to the ship or vice-versa, if the cost of such transport is included in the fare or if the vessel used for this purpose of auxiliary transport has been put at the disposal of the passenger by the carrier. However, with regard to the passenger, carriage does not include the period during which he is in a marine terminal or station or on a quay or in or on any other port installation;
 (b) with regard to cabin luggage, also the period during which the passenger is in a marine terminal or station or on a quay or in or on any other port installation if that luggage has been taken over by the carrier or his servant or agent and has not been re-delivered to the passenger;
 (c) with regard to other luggage which is not cabin luggage, the period from the time of its taking over by the carrier or his servant or agent on shore or on board until the time of its re-delivery by the carrier or his servant or agent.
@@ -26,15 +27,17 @@ ARTICLE 2 Application
 (c) the place of departure or destination, according to the contract of carriage, is in a State Party to this Convention.
 2. Notwithstanding paragraph 1 of this Article, this Convention shall not apply when the carriage is subject, under any other international convention concerning the carriage of passengers or luggage by another mode of transport, to a civil liability regime under the provisions of such convention, in so far as provisions have mandatory application to carriage by sea.
 ARTICLE 3 Liability of the carrier
-1. The carrier shall be liable for the damage suffered as a result of the death of or personal injury to a passenger and the loss of or damage to luggage if the incident which caused the damage so suffered occurred in the course of the carriage and was due to the fault or neglect of the carrier or of his servants or agents acting within the scope of their employment.
-2. The burden of proving that the incident which caused the loss or damage occurred in the course of the carriage, and the extent of the loss or damage shall lie with the claimant.
+1. The carrier shall be liable for the damage suffered as a result of the death of or personal injury to a passenger and the loss of or damage to luggage if the incident which caused the damage so suffered occurred in the course of the carriage and was due to the fault or neglect of the carrier or of his servants or agents acting within the scope of their employment. 2. The burden of proving that the incident which caused the loss or damage occurred in the course of the carriage, and the extent of the loss or damage shall lie with the claimant.
 3. Fault or neglect of the carrier or of his servants or agents acting within the scope of their employment shall be presumed, unless the contrary is proved if the death of or personal injury to the passenger or the loss of or damage to cabin luggage arose from or in connection with the shipwreck, collision, stranding, explosion or fire, or defect in the ship. In respect of loss of or damage to other luggage, such fault or neglect shall be presumed, unless the contrary is proved, irrespective of the nature of the incident which caused the loss or damage. In all other cases the burden of proving fault or neglect shall lie with the claimant.
-ARTICLE 4 Performing carrier
+ARTICLE 4
+Performing carrier
 1. If the performance of the carriage or part thereof has been entrusted to a performing carrier, the carrier shall nevertheless remain liable for the entire carriage according to the provisions of this Convention. In addition, the performing carrier shall be subject and entitled to the provisions of this Convention for the part of the carriage performed by him.
 2. The carrier shall, in relation to the carriage performed by the performing carrier, be liable for the acts and omissions of the performing carrier and of his servants and agents acting within the scope of their employment.
-3. Any special agreement under which the carrier assumes obligations not imposed by this Convention or any waiver of rights conferred by this Convention shall affect the performing carrier only if agreed by him expressly and in writing. 4. Where and to the extent that both the carrier and the performing carrier are liable, their liability shall be joint and several.
+3. Any special agreement under which the carrier assumes obligations not imposed by this Convention or any waiver of rights conferred by this Convention shall affect the performing carrier only if agreed by him expressly and in writing.
+4. Where and to the extent that both the carrier and the performing carrier are liable, their liability shall be joint and several.
 5. Nothing in this Article shall prejudice any right of recourse as between the carrier and the performing carrier.
-ARTICLE 5 Valuables
+ARTICLE 5
+Valuables
 The carrier shall not be liable for the loss of or damage to monies, negotiable securities, gold, silverware, jewellery, ornaments, works of art, or other valuables, except where such valuables have been deposited with the carrier for the agreed purpose of safe-keeping in which case the carrier shall be liable up to the limit provided for in paragraph 3 of Article 8 unless a higher limit is agreed upon in accordance with paragraph 1 of Article 10.
 ARTICLE 6 Contributory fault
 If the carrier proves that the death of or personal injury to a passenger or loss or damage to his luggage was caused or contributed to by the fault or neglect of the passenger, the court seized of the case may exonerate the carrier wholly or partly from his liability in accordance with the provisions of the law of that court.
@@ -42,14 +45,14 @@ ARTICLE 7 Limit of liability for personal injury
 1. The liability of the carrier for the death of or personal injury to a passenger shall in no case exceed 700,000 francs per carriage. Where in accordance with the law of the court seized of the case damages are awarded in the form of periodical income payments, the equivalent capital value of those payments shall not exceed the said limit.
 2. Notwithstanding paragraph 1 of this Article, the national law of any State Party to this Convention may fix, as far as carriers who are nationals of such State are concerned, a higher per capita limit of liability.
 ARTICLE 8 Limit of liability for loss of or damage to luggage
-1. The liability of the carrier for the loss of or damage to cabin luggage shall in no case exceed 12,500 francs per passenger, per carriage. 2. The liability of the carrier for the loss of or damage to vehicles including all luggage carried in or on the vehicle shall in no case exceed 50,000 francs per vehicle, per carriage.
+1. The liability of the carrier for the loss of or damage to cabin luggage shall in no case exceed 12,500 francs per passenger, per carriage.
+2. The liability of the carrier for the loss of or damage to vehicles including all luggage carried in or on the vehicle shall in no case exceed 50,000 francs per vehicle, per carriage.
 3. The liability of the carrier for the loss of or damage to luggage other than that mentioned in paragraphs 1 and 2 of this Article shall in no case exceed 18,000 francs per passenger, per carriage.
 4. The carrier and the passenger may agree that the liability of the carrier shall be subject to a deductible not exceeding 1,750 francs in the case of damages to a vehicle and not exceeding 200 francs per passenger in the case of loss of or damage to other luggage, such sum to be deducted from the loss or damage
 ARTICLE 9 Monetary unit and conversion
 1. The franc mentioned in this Convention shall be deemed to refer to a unit consisting of 65.5 milligrams of gold of millesimal fineness 900.
 2. The amounts referred to in Articles 7 and 8 shall be converted into the national currency of the State of the court seized of the case on the basis of the official value of that currency, by reference to the unit defined in paragraph 1 of this Article, on the date of the judgment or the date agreed upon by the parties. If there is no such official value, the competent authority of the State concerned shall determine what shall be considered as the official value for the purpose of this Convention.
-ARTICLE 10 Supplementary provisions on limits of liability
-1. The carrier and the passenger may agree, expressly and in writing, to the higher limits of liability than those prescribed in Articles 7 and 8.
+ARTICLE 10 Supplementary provisions on limits of liability 1. The carrier and the passenger may agree, expressly and in writing, to the higher limits of liability than those prescribed in Articles 7 and 8.
 2. Interest on damages and legal costs shall not be included in the limits of liability prescribed in Articles 7 and 8.
 ARTICLE 11 Defences and limits for carriers' servants
 If an action is brought against a servant or agent of the carrier or of the performing carrier arising out of damage covered by this Convention, such servant or agent, if he proves that he acted within the scope of his employment, shall be entitled to avail himself of the defences and limits of liability which the carrier or the performing carrier is entitled to invoked under this Convention.
@@ -67,7 +70,7 @@ ARTICLE 15 Notice of loss or damage to luggage
 (a) in the case of apparent damage to luggage:
 (i) for cabin luggage, before or at the time of disembarkation of the passenger;
 (ii) for all other luggage, before or at the time of its re-delivery;
-(b) in the case of damage to luggage which is not apparent, or loss of luggage, within fifteen days from the date of disembarkation or re-delivery or from the time when such re-delivery should have taken place.
+(b) in the case of damage to luggage which is not apparent, or loss of luggage, within fifteen days from the date of disembarkation or redelivery or from the time when such re-delivery should have taken place.
 2. If the passenger fails to comply with this Article, he shall be presumed, unless the contrary is proved, to have received the luggage undamaged.
 3. The notice in writing need not be given if the conditions of the luggage has at the time of its receipt been the subject of joints survey or inspection.
 ARTICLE 16 Time-bar for actions
@@ -105,17 +108,20 @@ ARTICLE 23 Signature, ratification and accession
 (b) signature subject to ratification, acceptance or approval followed by ratification, acceptance or approval; or
 (c) accession.
 3. Ratification, acceptance, approval or accession shall be effected by the deposit of a formal instrument to that effect with the Secretary-General of the Organization.
-ARTICLE 24 Entry into force
+ARTICLE 24
+Entry into force
 1. This Convention shall enter into force on the ninetieth day following the date on which ten States have either signed it without reservation as to ratification, acceptance or approval or have deposited the requisite instruments of ratification, acceptance, approval or accession.
 2. For any State which subsequently signs this Convention without reservation as to ratification, acceptance or approval, or deposits its instrument of ratification, acceptance, approval or accession, the Convention shall come into force on the ninetieth day after the date of such signature or deposit.
 ARTICLE 25 Denunciation
 1. This Convention may be denounced by a Party at any time after the date on which the Convention entered into force for that Party.
-2. Denunciation shall be effected by the deposit of an instrument with the Secretary-General of the Organization who shall inform all other Parties of the receipt of the instrument of denunciation and of the date of its deposit. 3. A denunciation shall take affect one year after the deposit of an instrument of denunciation, or after such longer period as may be specified in the instrument.
-ARTICLE 26 Revision and amendment
+2. Denunciation shall be effected by the deposit of an instrument with the Secretary-General of the Organization who shall inform all other Parties of the receipt of the instrument of denunciation and of the date of its deposit.
+3. A denunciation shall take affect one year after the deposit of an instrument of denunciation, or after such longer period as may be specified in the instrument.
+ARTICLE 26
+Revision and amendment
 1. A Conference for the purpose of revising or amending this Convention may be convened by the Organization.
-2. The Organization shall convene a Conference of the Parties to this Convention for revising or amending it at the request of not less than one-third of the Parties.
-3. Any State becoming a Party to this Convention after the entry into force of an amendment adopted by a conference convened in accordance with this Article shall be bound by the Convention as amended.
-ARTICLE 27 Depositary
+2. The Organization shall convene a Conference of the Parties to this Convention for revising or amending it at the request of not less than onethird of the Parties. 3. Any State becoming a Party to this Convention after the entry into force of an amendment adopted by a conference convened in accordance with this Article shall be bound by the Convention as amended.
+ARTICLE 27
+Depositary
 1. This Convention shall be deposited with the Secretary-General of the Organisation.
 2. The Secretary-General of the Organisation shall:
 (a) inform all States which have signed or acceded to this Convention of:
@@ -124,4 +130,6 @@ ARTICLE 27 Depositary
 (iii) any denunciation of this Convention and the date on which it takes effect;
 (b) transmit certified true copies of this Convention to all signatory States and to all States which have acceded to this Convention.
 3. Upon entry into force of this Convention, a certified true copy thereof shall be transmitted by the Secretary-General of the Organization to the Secretariat of the United Nations for registration and publication in accordance with Article 102 of the Charter of the United Nations.
-ARTICLE 28 Languages This Convention is established in a single original in the English and French languages, both texts being equally authentic. Official translations in the Russian and Spanish languages shall be prepared by the Secretary-General of the Organisation and deposited with the signed original.
+ARTICLE 28
+Languages
+This Convention is established in a single original in the English and French languages, both texts being equally authentic. Official translations in the Russian and Spanish languages shall be prepared by the Secretary-General of the Organisation and deposited with the signed original.
