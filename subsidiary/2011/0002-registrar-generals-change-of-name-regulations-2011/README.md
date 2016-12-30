@@ -4,15 +4,16 @@ Attorney General's Office item 2011-0002. Source: <https://www.ago.gov.to/cms/le
 
 Note in the legislation history table: GS 18 of 2011 - Made under section 5 of the Births, Deaths and Marriages Registration Act
 
-> REGISTRAR GENERAL'S (CHANGE OF NAME) REGULATIONS 2011 REGISTRAR GENERAL'S (CHANGE OF NAME) REGULATIONS 2011 BIRTHS, DEATHS AND MARRIAGES REGISTRATION ACT (CAP 42) IN EXERCISE of the powers conferred by section 5 of the Births, Deaths and Marriages Registration Act , the Registrar General, makes the following Regulations - _________________________________________________________________________
+> REGISTRAR GENERAL'S (CHANGE OF NAME) REGULATIONS 2011 BIRTHS, DEATHS AND MARRIAGES REGISTRATION ACT (CAP 42) Commencement [25 May 2011]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2011-05-25 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2011/2011-0002/RegistrarGeneralsChangeofNameRegulations2011_1.pdf> |
+| 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2011/2011-0002/RegistrarGeneralsChangeofNameRegulations2011_2.pdf> |
 
 | File | Provision |
 | --- | --- |
-| [reg-001.md](reg-001.md) | Regulation 1. Short Title and Commencement |
+| [reg-001.md](reg-001.md) | Regulation 1. Short Title |
 | [reg-002.md](reg-002.md) | Regulation 2. Application |
 | [reg-003.md](reg-003.md) | Regulation 3. Mode of Application |
 | [reg-004.md](reg-004.md) | Regulation 4. Registration of Alias |
