@@ -1,0 +1,2 @@
+# Section 19B. Report and maps to be laid before Legislative Assembly
+A copy of every report of the Commission, together with properly authenticated maps of the electoral constituencies fixed by the report, shall be presented by the Commission to the Legislative Assembly within 3 sitting days after the date of publication if the Legislative Assembly is then in session, and, if not, then within 3 sitting days after the date of the commencement of the next ensuing session.
