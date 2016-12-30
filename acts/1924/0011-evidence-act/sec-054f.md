@@ -1,0 +1,2 @@
+# Section 54F. Standards
+For the purpose of determination under any rule or law whether an electronic record is admissible, evidence may be presented in respect of any standard, procedure, usage or practice on how electronic records are to be recorded or preserved, having regard to the type of business that used, recorded or preserved the electronic record and the nature and purpose of the electronic record.

@@ -1,0 +1,2 @@
+# Section 54C. Authentication
+The person seeking to introduce an electronic record in any legal proceeding has the burden of proving its authenticity by evidence capable of supporting a finding that the electronic record is what the person claims it to be.
