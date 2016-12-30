@@ -6,4 +6,3 @@
 5. For certification of a copy of or extract from any US$100.00 document
 6. For an application for the restoration of a Tongan US$400.00 Internet Corporation to the register
 7. For an application to reserve a name for 12 months US$100.00
-Made at Nuku'alofa this 17 day of November, 2000.
