@@ -13,11 +13,10 @@ Havelu. FIELAKEPA.
 Kolovai and 'Atata. ATA.
 Fahefa and Pangai in 'Eua. VE'EHALA.
 Hihifo in Vava'u. 'ULUKALALA.
-TU'IHA'ATEIHO. Tungua, Matuku, Ha'ateiho in Tongatapu but not including Manamo'ui, Ha'ateiho, in Ha'apai, Ha'ateiho in Vava'u, Vaikeli in Tongatapu and the town allotment of Fine'ehe in Pangai Ha'apai. (Substituted by Act 16 of 1953.)
+TU'IHA'ATEIHO. Tungua, Matuku, Ha'ateiho in Tongatapu but not including Manamo'ui, Ha'ateiho, in Ha'apai, Ha'ateiho in Vava'u, Vaikeli in Tongatapu and the town allotment of Fine'ehe in Pangai Ha'apai.
 Ha'ano, Pukotala and Muitoa. TU'IHA'ANGANA.
-'Uiha, Taka'amoato'a and Teleki. MALUPO.
-'Alele and western side of Angaha and 'Ahau, Palau and FOTOFILI. Ha'ahoko.
-Vaipoa and Hihifo but not to include Falehau and Matavai and MA'ATU. Tafahi; and in Niuatoputapu,-Vaotahi, Hunganga, Tavili and the waste land between Hunganga and Tavili. (Amended by G. S. 147/79.)
+'Uiha, Taka'amoato'a and Teleki. MALUPO. 'Alele and western side of Angaha and 'Ahau, Palau and FOTOFILI. Ha'ahoko.
+Vaipoa and Hihifo but not to include Falehau and Matavai and MA'ATU. Tafahi; and in Niuatoputapu,-Vaotahi, Hunganga, Tavili and the waste land between Hunganga and Tavili.
 Nakolo, Malapo and Fetoa in Tongatapu, Tefisi in Vava'u. LUANI.
 Talasiu, Ofu, Okoa and Vasivasi. TU 'ILAKEPA.
 Makave, Holopeka in Ha'apai, and Fonoifua. TU'I'AFITU
@@ -28,7 +27,7 @@ Nukunuku, Matafonua, Vaotu'u, Matahau. TU'IVAKANO.
 Ha'avakatolo and 'Utui. 'AHOME'E.
 Hunga, Fangalepa and Loto'uiha. FULIVAI.
 Falevai. FAKATULOLO.
-Mahinafekite in Niua; and Angihoa in Nivatoputapu. (Amended by TANGIPA. G.S. 147/79.)
+Mahinafekite in Niua; and Angihoa in Nivatoputapu.TANGIPA.
 Faletanu and eastern side of Angaha and Ma'ufanga in Niua. FUSITU'A.
 'Utungake and Ha'afakahenga and Futu in Niuafo'ou. TUITA.
 Puke. FOHE.
@@ -38,7 +37,7 @@ Ha'alaufuli. AFU.
 Leimatu'a. FOTU.
 Ha'afeva. TU'UHETOKA.
 Taunga. 'AKAU'OLA.
-Lakepa in 'Ahau, Lakepa in Neiafu, Lakepa in Ha'atau, Lakepa LASIKE. in Kala'au, Lakepa in Ha'amea, Lakepa in 'Eua, Lakepa in Navutoka, Fonongahina, and Tafangafanga in Hahake.
+Lakepa in 'Ahau, Lakepa in Neiafu, Lakepa in Ha'atau, LASIKE. Lakepa in Kala'au, Lakepa in Ha'amea, Lakepa in 'Eua, Lakepa in Navutoka, Fonongahina, and Tafangafanga in Hahake.
 Tongatapu - VEIKUNE.
 1. Longoteme and Matamoana.
 2. 'Oneata (island).
