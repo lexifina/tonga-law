@@ -1,10 +1,11 @@
+Chapter 54.08.1
+2016 Revised Edition
 RAFFLES REGULATIONS
-Made by the Minister of Police on 14 November, 1930
-G. 121/30
-1. Before a licence to hold any raffle shall be granted the applicant shall furnish to the Minister of Police the information following, that is to say-
+RAFFLES REGULATIONS1
+Commencement [14th November 1930]
+1. Before a licence to hold any raffle shall be granted the applicant shall furnish to the Minister of Police the information following, that is to say -
 (a) a description and value of the article or articles to be raffled, and the place where such article or articles are situate;
-(b) the amount to be charged for each ticket or chance;
-(c) the number of tickets to be offered for sale;
+(b) the amount to be charged for each ticket or chance; (c) the number of tickets to be offered for sale;
 (d) the date, time and place of holding the raffle.
 2. No tickets shall be sold in any raffle after the time set down for the draw or throw.
 3. Tickets shall not be sold or given to the father, mother, husband, wife, son or daughter of a licensee.
@@ -19,4 +20,8 @@ G. 121/30
 12. No raffle shall be held before 10 a.m. or after 10 p.m. on any day.
 13. In case of any dispute or protest against any raffle on account of any fraud or breach of these regulations, the complaint shall be made at the time of the raffle and the licensee shall refuse to hand over the prize or prizes until the dispute has been settled. If not settled the party protesting shall commence action within 14 days on the Civil side of the Court and if he fails to do so the licensee shall deliver the prize or prizes to the winner or winners and all disputes shall be deemed to have lapsed.
 14. Tickets shall be sold from blocks having a counterpart numbered similarly to the number on the butt and such counterpart shall be kept by the licensee and produced at the time of the raffle. The name of the purchaser shall be written on the butt and on the counterpart.
-15. The licensee shall not reserve to himself any tickets in the raffle.
+15. The licensee shall not reserve to himself any tickets in the raffle
+to
+ENDNOTES
+1 G. 121/1930
+Made by the Minister of Police on 14 November 1930, and deemed by section 7(2) of the Raffles and Lotteries Act to have been made under that Act
