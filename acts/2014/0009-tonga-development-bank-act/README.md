@@ -6,11 +6,12 @@ Attorney General's Office item 2014-0009, subject 16 - Finance and Banking. Sour
 
 Note in the legislation history table: AN ACT TO ESTABLISH THE TONGA DEVELOPMENT BANK AND TO REGULATE ITS FUNCTIONS, POWERS AND OBJECTS AND MATTERS RELATIVE THERETO
 
-> TONGA DEVELOPMENT BANK ACT 2014 Act 9 of 2014 TONGA DEVELOPMENT BANK ACT 2014 Act 9 of 2014 AN ACT TO ESTABLISH THE TONGA DEVELOPMENT BANK AND TO REGULATE ITS FUNCTIONS, POWERS AND OBJECTS AND MATTERS RELATIVE THERETO I assent, TUPOU VI, 20 August 2014. BE IT ENACTED by the King and Legislative Assembly of Tonga in the Legislature of the Kingdom as follows:
+> TONGA DEVELOPMENT BANK ACT AN ACT TO ESTABLISH THE TONGA DEVELOPMENT BANK AND TO REGULATE ITS FUNCTIONS, POWERS AND OBJECTS AND MATTERS RELATIVE THERETO [Commencement 25 August 2014]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2014-08-25 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2014/2014-0009/TongaDevelopmentBankAct2014_1.pdf> |
+| 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2014/2014-0009/TongaDevelopmentBankAct_2.pdf> |
 
 | File | Provision |
 | --- | --- |
