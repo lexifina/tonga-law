@@ -1,5 +1,0 @@
-# SECOND SCHEDULE
-(Section 5(3))
-PUBLIC ENTERPRISES SUBJECT TO CERTAIN PROVISIONS OF
-THIS ACT:
-Tonga Communications Corporation Ltd.
