@@ -1,4 +1,4 @@
-# SCHEDULE I
+# SCHEDULE 1
 (Regulation 3)
 QUALIFICATION OF PHARMACISTS
 Degree in Pharmacy from a recognised institution in the following countries:
@@ -10,7 +10,8 @@ Degree in Pharmacy from a recognised institution in the following countries:
 (6) United States of America;
 (7) Fiji;
 (8) Papua New Guinea; or
-(9) any other country subject to satisfactory assessment for clinical competence and any other factor considered appropriate by the Board.
+(9) any other country subject to satisfactory assessment for clinical competence
+and any other factor considered appropriate by the Board.
 QUALIFICATION OF ASSISTANT PHARMACISTS
 Successful completion of the following courses:
 (1) Tonga Health Training Certificate in Pharmacy;
