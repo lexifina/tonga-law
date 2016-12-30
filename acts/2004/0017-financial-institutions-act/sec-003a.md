@@ -1,0 +1,2 @@
+# Section 3A. Pyramid schemes
+Any person, who directly or indirectly, initiates, offers, advertises, conducts, finances, manages, supervises or directs a scheme where profits earned by participants in the scheme largely depend on increases in the number of participants in the scheme or in the size of their contributions to the scheme, commits an offence and such person shall be liable upon conviction to a fine not exceeding $1,000,000 or to imprisonment for a term not exceeding 30 years or both.

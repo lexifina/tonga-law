@@ -1,0 +1,6 @@
+# Section 88A. Close of business for holidays or emergency situations
+(1) All licensed financial institutions shall open their doors for business with the public on all days and during all office hours, excluding public holidays.
+(2) In exceptional circumstances, a licensed financial institution may apply to the Reserve Bank with at least 10 working days notice to close its doors for a specified purpose, which may only be done with the written approval of the Reserve Bank
+(3) In the event that an emergency situation requires the suspension of licensed financial institutions operations, the Reserve Bank may order one or more licensed financial institutions to close their doors temporarily, cease their operations, and resume them only by order of the Reserve Bank.
+(4) Provisions under the previous subsection shall not preclude the right of an affected licensed financial institution to close its business if it is forced by an emergency situation, subject to notification to, and confirmation by, the Reserve Bank, within the next 24 hours from the closing or as soon as practicable in light of the circumstances.
+(5) For the purpose of this section, an emergency situation is one due to natural disasters, public services interruption, internal or external conflicts, war, events of force majeure, or other extreme circumstances as determined by the Reserve Bank.

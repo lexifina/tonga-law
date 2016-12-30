@@ -1,0 +1,4 @@
+# Section 26A. Special liability of directors and managers
+(1) In addition to any liability imposed by the provisions of this Act or any other Act, any director or manager of a licensed financial institution may be held liable by a court of law for any loss or damage sustained by the licensed financial institution, as a result of gross negligence or wilful misconduct in the performance of his functions or duties as director or manager of that institution, as the case may be.
+Provided that a director or manager acting under the direction of the Bank shall not be personally liable for an act or default of the Bank done or omitted to be done in good faith.
+(2) Actions to recover damages shall be commenced by the affected licensed financial institution, within three years after the discovery of the negligence or misconduct indicated in the previous subsection.
