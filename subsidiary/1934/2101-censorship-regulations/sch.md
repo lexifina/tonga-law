@@ -1,0 +1,19 @@
+# SCHEDULE
+FORM A (FILMS)
+Regulation 3
+We ..., ... and ..., being members of the Board of Censors appointed for the purposes of the Cinema Act, do hereby certify that on the ... day of ... in the year ... a film entitled ... submitted by ... was exhibited before us and we find the said film suitable for public exhibition.
+...
+... Members of Board of Censors
+...
+FORM B (POSTERS, ETC.)
+Regulation 3
+We ..., ... and ..., being members of the Board of Censors appointed for the purposes of the Cinema Act, do hereby certify that on the ... day of ... in the year ... we have examined posters and other advertisements, copies of which are annexed hereto relating to a film entitled ... submitted by ... and we find the said posters and other advertisements suitable for public exhibition.
+...
+... Members of Board of Censors
+...
+FORM C (VIDEO FILMS, ETC)
+Regulation 3
+We ..., ... and ..., being members of the Board of Censors appointed for the purposes of the Cinema Act, do hereby certify that on the ... day of ... in the year ... we have examined posters and other advertisements, copies of which are annexed hereto relating to a film entitled ... submitted by ... and we find the said video tape/film suitable for public exhibition.
+...
+... Members of Board of Censors
+...
