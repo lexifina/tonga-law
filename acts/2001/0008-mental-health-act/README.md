@@ -6,15 +6,16 @@ Attorney General's Office item 2001-0008, subject 12 - Health and Medical. Sourc
 
 Note in the legislation history table: AN ACT TO PROVIDE FOR SERVICES RELATING TO MENTAL HEALTH AND FOR ANCILLARY PURPOSES
 
-> MENTAL HEALTH ACT 2001 No. 8 of 2001 MENTAL HEALTH ACT 2001 No. 8 of 2001 AN ACT TO PROVIDE FOR SERVICES RELATING TO MENTAL HEALTH AND FOR ANCILLARY PURPOSES I assent, TAUFA'AHAU TUPOU IV, 21st September, 2002 [11th July, 2001] BE IT ENACTED by the King and Legislative Assembly of Tonga in the Legislature of the Kingdom as follows:
+> MENTAL HEALTH ACT AN ACT TO PROVIDE FOR SERVICES RELATING TO MENTAL HEALTH AND FOR ANCILLARY PURPOSES Commencement [1st September, 2003]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2001-07-11 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2001/2001-0008/MentalHealthAct2001_1.pdf> |
+| 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2001/2001-0008/MentalHealthAct_2.pdf> |
 
 | File | Provision |
 | --- | --- |
-| [sec-001.md](sec-001.md) | Section 1. Short title and commencement. |
+| [sec-001.md](sec-001.md) | Section 1. Short title |
 | [sec-002.md](sec-002.md) | Section 2. Crown to be bound |
 | [sec-003.md](sec-003.md) | Section 3. Interpretation |
 | [sec-004.md](sec-004.md) | Section 4. Voluntary admission |
@@ -22,13 +23,13 @@ Note in the legislation history table: AN ACT TO PROVIDE FOR SERVICES RELATING T
 | [sec-006.md](sec-006.md) | Section 6. Initial examination |
 | [sec-007.md](sec-007.md) | Section 7. Incapacity to consent |
 | [sec-008.md](sec-008.md) | Section 8. Refusal of admission |
-| [sec-009.md](sec-009.md) | Section 9. Review of Refusal of Admission |
-| [sec-010.md](sec-010.md) | Section 10. Persons aged 14-18 Years |
-| [sec-011.md](sec-011.md) | Section 11. Persons aged under 14 Years |
+| [sec-009.md](sec-009.md) | Section 9. Review of refusal of admission |
+| [sec-010.md](sec-010.md) | Section 10. Persons aged 14-18 years |
+| [sec-011.md](sec-011.md) | Section 11. Persons aged under 14 years |
 | [sec-012.md](sec-012.md) | Section 12. Departure |
-| [sec-013.md](sec-013.md) | Section 13. Discharge of Voluntary Patients |
-| [sec-014.md](sec-014.md) | Section 14. Review of Discharge |
-| [sec-015.md](sec-015.md) | Section 15. Tribunal Review |
+| [sec-013.md](sec-013.md) | Section 13. Discharge of voluntary patients |
+| [sec-014.md](sec-014.md) | Section 14. Review of discharge |
+| [sec-015.md](sec-015.md) | Section 15. Tribunal review |
 | [sec-016.md](sec-016.md) | Section 16. Tribunal order |
 | [sec-017.md](sec-017.md) | Section 17. Determination of mental illness |
 | [sec-018.md](sec-018.md) | Section 18. Criteria for involuntary admission on grounds of mental illness |
@@ -53,7 +54,7 @@ Note in the legislation history table: AN ACT TO PROVIDE FOR SERVICES RELATING T
 | [sec-037.md](sec-037.md) | Section 37. Explanation of treatment |
 | [sec-038.md](sec-038.md) | Section 38. Mechanical means of bodily restraint |
 | [sec-039.md](sec-039.md) | Section 39. Seclusion of patients |
-| [sec-040.md](sec-040.md) | Section 40. Authority perform electroconvulsive therapy |
+| [sec-040.md](sec-040.md) | Section 40. Authority to perform electroconvulsive therapy |
 | [sec-041.md](sec-041.md) | Section 41. Tribunal approval of electroconvulsive therapy |
 | [sec-042.md](sec-042.md) | Section 42. Electroconvulsive therapy in emergencies |
 | [sec-043.md](sec-043.md) | Section 43. Authority to perform clinical trials or experimental treatment |
@@ -92,8 +93,8 @@ Note in the legislation history table: AN ACT TO PROVIDE FOR SERVICES RELATING T
 | [sec-076.md](sec-076.md) | Section 76. Discharge |
 | [sec-077.md](sec-077.md) | Section 77. Notification of term of imprisonment |
 | [sec-078.md](sec-078.md) | Section 78. Admission time |
-| [sec-079.md](sec-079.md) | Section 79. Application of division |
-| [sec-080.md](sec-080.md) | Section 80. Privy Council decision |
+| [sec-079.md](sec-079.md) | Section 79. Application of Division |
+| [sec-080.md](sec-080.md) | Section 80. Supreme Court decision |
 | [sec-081.md](sec-081.md) | Section 81. Review by Tribunal |
 | [sec-082.md](sec-082.md) | Section 82. Application for review |
 | [sec-083.md](sec-083.md) | Section 83. Dismissal of frivolous or vexatious complaints |
@@ -102,7 +103,7 @@ Note in the legislation history table: AN ACT TO PROVIDE FOR SERVICES RELATING T
 | [sec-086.md](sec-086.md) | Section 86. Notification of order |
 | [sec-087.md](sec-087.md) | Section 87. Breach of conditions |
 | [sec-088.md](sec-088.md) | Section 88. Right of appeal |
-| [sec-089.md](sec-089.md) | Section 89. Information about patient's right |
+| [sec-089.md](sec-089.md) | Section 89. Information about patients' rights |
 | [sec-090.md](sec-090.md) | Section 90. Information may be required |
 | [sec-091.md](sec-091.md) | Section 91. Discharge planning |
 | [sec-092.md](sec-092.md) | Section 92. Privacy and confidentiality |
@@ -132,7 +133,7 @@ Note in the legislation history table: AN ACT TO PROVIDE FOR SERVICES RELATING T
 | [sec-116.md](sec-116.md) | Section 116. Unreasonable requests |
 | [sec-117.md](sec-117.md) | Section 117. Declaration of Mental health facilities |
 | [sec-118.md](sec-118.md) | Section 118. Appointment and role of authorised psychiatrist |
-| [sec-119.md](sec-119.md) | Section 119. Approved Absence |
+| [sec-119.md](sec-119.md) | Section 119. Approved absence |
 | [sec-120.md](sec-120.md) | Section 120. Unapproved absence |
 | [sec-121.md](sec-121.md) | Section 121. Mental Health Advisory Committee |
 | [sec-122.md](sec-122.md) | Section 122. Membership of Mental Health Advisory Committee |
@@ -156,6 +157,4 @@ Note in the legislation history table: AN ACT TO PROVIDE FOR SERVICES RELATING T
 | [sec-140.md](sec-140.md) | Section 140. Making an application for review |
 | [sec-141.md](sec-141.md) | Section 141. Appeals |
 | [sec-142.md](sec-142.md) | Section 142. Power of Supreme Court |
-| [sec-143.md](sec-143.md) | Section 143. Repeal and savings |
-| [sec-144.md](sec-144.md) | Section 144. Review of existing patients |
-| [sec-145.md](sec-145.md) | Section 145. Regulations |
+| [sec-143.md](sec-143.md) | Section 143. Regulations |
