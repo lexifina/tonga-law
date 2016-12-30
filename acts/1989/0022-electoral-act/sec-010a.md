@@ -1,0 +1,4 @@
+# Section 10A. Adjournment of Poll
+(1) Where the polling at any polling station cannot start or has been suspended whether by reason of natural disaster, bad weather conditions or any other case, the Supervisor may adjourn the taking of the poll at that polling station to the following day, and if necessary from day to day until the poll can be taken, and shall, if he adjourns the taking of the poll forthwith give public notice of the adjournment in such manner as he thinks fit.
+(2) Notwithstanding subsection (1), the poll shall not be kept open for more than 10 hours at any polling station.
+(3) Where the close of the poll at any polling station is adjourned under this section for any number of days, the day on or before which the Writ is made returnable shall be postponed by the same number of days.
