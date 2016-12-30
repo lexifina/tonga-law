@@ -1,0 +1,2 @@
+# By-law 1. Terms and conditions of installation and supply
+These Terms and Conditions of Installation and Supply shall, subject to the Electrical Contractor By-laws and except to the extent that they may be varied by special agreement, govern the installation of electrical wiring and the supply of electricity to all premises, whether the consumer in respect thereof is the original applicant or the transferee, assignee, lessee, tenant or successor of the original applicant.

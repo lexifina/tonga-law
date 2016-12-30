@@ -1,0 +1,2 @@
+# By-law 11. Board may decline to carry out installation
+The Board may decline to carry out an installation or the alteration of, or addition to an existing installation, upon application made to it, if in the opinion of the Board, there is doubt as to the ability of the applicant to pay, in the manner agreed upon, the cost of such installation, alteration, or addition, or for supplies for electricity.

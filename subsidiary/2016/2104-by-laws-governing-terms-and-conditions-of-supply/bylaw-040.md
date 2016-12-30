@@ -1,0 +1,2 @@
+# By-law 40. Protection of Board's meters and apparatus
+The consumer will accept responsibility for the proper protection and safety of the Board's meters and other apparatus which may be fixed upon his premises, and shall pay the cost of renewals and repairs which may become necessary to such apparatus, no matter whether the damage shall arise through carelessness, fire, water, or any other cause except fair wear and tear.

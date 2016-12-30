@@ -1,0 +1,2 @@
+# By-law 16. Application for supply of electricity
+Application for the supply of electricity must be made on the official printed form obtainable from the Board's office. The application must be signed by the person responsible for the payment of the charges for electricity consumed, in the presence of an officer of the Board who shall sign the application as witness to the signature of the applicant.

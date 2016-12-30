@@ -1,0 +1,2 @@
+# By-law 29. Supply of electricity for special purposes
+If a supply of electricity is required for any special purpose, special arrangements must be made by the Consumer with the Manager. If, after the installation has been connected to the mains, the contract for supply to him is held to be defective on any ground whatsoever, the consumer shall be held to have agreed to, and shall be bound by these Terms and Conditions of Installation and Supply.

@@ -1,0 +1,2 @@
+# By-law 2. Application for installation
+Application for the installation of electrical wiring, and for additions or alterations to, and for removal of existing electrical wiring, must be made on the official printed form obtainable from the Board's office. The application must be signed by the person responsible for the payment of the cost of the installation, addition, alteration, or removal in the presence of an officer of the Board who shall sign the application as witness to the signature of the applicant.

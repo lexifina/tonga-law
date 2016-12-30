@@ -1,0 +1,2 @@
+# By-law 30. Board not liable for loss due to failure of supply
+The Board shall not be liable for any loss, damage, or inconvenience which may be sustained by any consumer through alteration, variation, interruption, or failure of the electricity at any time due to any cause whatsoever whether from the exigencies or requirements of the service, or by accident, negligence or otherwise; but the Board will, after any such happening, use every endeavour to restore normal supply as soon as possible.

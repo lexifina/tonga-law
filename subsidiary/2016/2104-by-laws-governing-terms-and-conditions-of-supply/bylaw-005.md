@@ -1,0 +1,5 @@
+# By-law 5. System of payment for installation etc.
+Payment of a deposit equal to 25 per cent of the estimated cost of the installation, addition, alteration, or removal must be made by the applicant before work commences.
+6On completion of the installation, addition, alteration, or removal, a further sum to make a total deposit equal to 50 per cent of the total actual cost must be paid by the applicant.
+7The balance of the total cost of the installation, addition, alteration, or removal, plus interest on the balance at the rate of 5 per cent, is payable in equal monthly instalments of at least 5 per cent; or, alternatively, the balance of the total cost of the installation, addition, alteration, or removal, less a discount of 5 per cent of the balance, may be paid within 30 days of the completion of the work.
+8The Board shall not connect to the supply any new installations or additions until a sum equal to 50 per cent of the actual cost of the installation or addition has been paid to the Board by the applicant.
