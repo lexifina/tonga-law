@@ -4,21 +4,22 @@ Attorney General's Office item 1999-1700. Source: <https://www.ago.gov.to/cms/le
 
 Note in the legislation history table: GS 1A of 1999 - Made under section 399 of the Companies Act 1995
 
-> COMPANIES (LIQUIDATION) REGULATIONS 1999 GS 1A of 1999 COMPANIES (LIQUIDATION) REGULATIONS 1999 GS 1A of 1999 COMPANY ACT 1995 [1st April 1999] IN EXERCISE of the powers conferred by section 399 of the Companies Act 1995, His Majesty in Council makes the following regulations. PRELIMINARY
+> COMPANIES (LIQUIDATION) REGULATIONS MADE UNDER SECTION 399 OF THE COMPANIES ACT PRELIMINARY
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 1999-04-01 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/1999/1999-1700/CompaniesLiquidationRegulations1999_1.pdf> |
+| 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/1999/1999-1700/CompaniesLiquidationRegulations1999_2.pdf> |
 
 | File | Provision |
 | --- | --- |
-| [reg-001.md](reg-001.md) | Regulation 1. Title and commencement |
+| [reg-001.md](reg-001.md) | Regulation 1. Title |
 | [reg-002.md](reg-002.md) | Regulation 2. Interpretation |
 | [reg-003.md](reg-003.md) | Regulation 3. Application of regulations |
 | [reg-004.md](reg-004.md) | Regulation 4. Forms |
 | [reg-005.md](reg-005.md) | Regulation 5. Prescribed amount for statutory demand |
 | [reg-006.md](reg-006.md) | Regulation 6. Claim by unsecured creditor |
-| [reg-007.md](reg-007.md) | Regulation 7. Secured creditor valuing security and claiming as unsecured |
+| [reg-007.md](reg-007.md) | Regulation 7. Secured creditor valuing security and claiming as unsecured creditor |
 | [reg-008.md](reg-008.md) | Regulation 8. Amendment of liquidator's decision in relation to claim |
 | [reg-009.md](reg-009.md) | Regulation 9. Trade discounts |
 | [reg-010.md](reg-010.md) | Regulation 10. Periodical payments |
@@ -43,15 +44,14 @@ Note in the legislation history table: GS 1A of 1999 - Made under section 399 of
 | [reg-029.md](reg-029.md) | Regulation 29. Restrictions relating to remuneration |
 | [reg-030.md](reg-030.md) | Regulation 30. Liquidator's charges |
 | [reg-031.md](reg-031.md) | Regulation 31. Restriction on purchase of company's assets by liquidator or |
-| [reg-032.md](reg-032.md) | Regulation 32. Restriction on purchase of goods or Services from persons |
-| [reg-033.md](reg-033.md) | Regulation 33. Liquidation Committee not to obtain benefit |
+| [reg-032.md](reg-032.md) | Regulation 32. Restriction on purchase of goods or services from persons connected |
+| [reg-033.md](reg-033.md) | Regulation 33. Liquidation committee not to obtain benefit |
 | [reg-034.md](reg-034.md) | Regulation 34. Transmission of documents and property to liquidator's successor |
-| [reg-035.md](reg-035.md) | Regulation 35. Fees, expenses, and remuneration of cacating liquidator |
+| [reg-035.md](reg-035.md) | Regulation 35. Fees, expenses, and remuneration of vacating liquidator |
 | [reg-036.md](reg-036.md) | Regulation 36. Defect in appointment not to invalidate acts of liquidator |
 | [reg-037.md](reg-037.md) | Regulation 37. Deposit of company funds |
 | [reg-038.md](reg-038.md) | Regulation 38. Investment of funds |
 | [reg-039.md](reg-039.md) | Regulation 39. Liquidator carrying on business |
 | [reg-040.md](reg-040.md) | Regulation 40. Service |
-| [reg-041.md](reg-041.md) | Regulation 41. Offences and Penalties |
-| [sch-1.md](sch-1.md) | SCHEDULE |
-| [sch-2.md](sch-2.md) | SCHEDULE |
+| [reg-041.md](reg-041.md) | Regulation 41. Offences and penalties |
+| [sch.md](sch.md) | SCHEDULE |
