@@ -6,15 +6,16 @@ Attorney General's Office item 2002-0018, subject 17 - Commerce. Source: <https:
 
 Note in the legislation history table: AN ACT TO MAKE PROVISION FOR THE PROTECTION OF LAYOUT-DESIGNS (TOPOGRAPHIES) OF INTEGRATED CIRCUITS
 
-> PROTECTION OF LAYOUT-DESIGNS (TOPOGRAPHIES) OF INTEGRATED CIRCUITS ACT 2002 No. 18 of 2002 PROTECTION OF LAYOUT-DESIGNS (TOPOGRAPHIES) OF INTEGRATED CIRCUITS ACT 2002 No. 18 of 2002 AN ACT TO MAKE PROVISION FOR THE PROTECTION OF LAYOUT-DESIGNS (TOPOGRAPHIES) OF INTEGRATED CIRCUITS I assent, TAUFA'AHAU TUPOU IV, 23rd December, 2002 [3rd September, 2002] BE IT ENACTED by the King and Legislative Assembly of Tonga in the Legislature of the Kingdom as follows:
+> PROTECTION OF LAYOUT-DESIGNS (TOPOGRAPHIES) OF INTEGRATED CIRCUITS ACT AN ACT TO MAKE PROVISION FOR THE PROTECTION OF LAYOUT-DESIGNS (TOPOGRAPHIES) OF INTEGRATED CIRCUITS Commencement [1 September 2008]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2002-09-03 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2002/2002-0018/ProtectionofLayout-DesignsTopographiesofIntegratedCircuitsAct2002_1.pdf> |
+| 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2002/2002-0018/ProtectionofLayout-DesignsTopographiesofIntegratedCircuitsAct_2.pdf> |
 
 | File | Provision |
 | --- | --- |
-| [sec-001.md](sec-001.md) | Section 1. Short title and commencement |
+| [sec-001.md](sec-001.md) | Section 1. Short title |
 | [sec-002.md](sec-002.md) | Section 2. Act binds the Crown |
 | [sec-003.md](sec-003.md) | Section 3. Interpretation |
 | [sec-004.md](sec-004.md) | Section 4. Protection |
