@@ -6,11 +6,12 @@ Attorney General's Office item 2015-0005, subject 16 - Finance and Banking. Sour
 
 Note in the legislation history table: AN ACT TO IMPOSE A FOREIGN EXCHANGE LEVY
 
-> FOREIGN EXCHANGE LEVY ACT 2015 Act 5 of 2015 FOREIGN EXCHANGE LEVY ACT 2015 Act 5 of 2015 AN ACT TO IMPOSE A FOREIGN EXCHANGE LEVY I assent, TUPOU VI, 15th October 2015. BE IT ENACTED by the King and Legislative Assembly of Tonga in the Legislature of the Kingdom as follows:
+> FOREIGN EXCHANGE LEVY ACT 2015 AN ACT TO IMPOSE A FOREIGN EXCHANGE LEVY Commencement [21 October 2015]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2015-10-15 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2015/2015-0005/ForeignExchangeLevyACT2015_1.pdf> |
+| 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2015/2015-0005/ForeignExchangeLevyAct2015_2.pdf> |
 
 | File | Provision |
 | --- | --- |
@@ -23,3 +24,4 @@ Note in the legislation history table: AN ACT TO IMPOSE A FOREIGN EXCHANGE LEVY
 | [sec-007.md](sec-007.md) | Section 7. Offences |
 | [sec-008.md](sec-008.md) | Section 8. Regulations |
 | [sec-009.md](sec-009.md) | Section 9. Administration |
+| [sec-010.md](sec-010.md) | Section 10. Repeal |
