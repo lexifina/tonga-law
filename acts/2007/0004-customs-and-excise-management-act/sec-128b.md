@@ -1,0 +1,2 @@
+# Section 128B. Conditions of exemption
+An importer who is granted an exemption from customs duty or excise tax under the Customs laws shall be liable for the customs duty or excise tax payable at the date of importation if the conditions for which the goods were exempted are not observed, or if the goods are at any time within 5 years of the date of importation used for any other purpose or sold or transferred to any other person.

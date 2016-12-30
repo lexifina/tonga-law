@@ -6,15 +6,16 @@ Attorney General's Office item 2007-0004, subject 11 - Revenue. Source: <https:/
 
 Note in the legislation history table: AN ACT RELATING TO THE MANAGEMENT OF CUSTOMS AND EXCISE
 
-> CUSTOMS AND EXCISE MANAGEMENT ACT 2007 CUSTOMS AND EXCISE MANAGEMENT ACT 2007 Act No. 4 of 2007 AN ACT RELATING TO THE MANAGEMENT OF CUSTOMS AND EXCISE I assent, George Tupou V 14 August 2007 Commencement [not yet in force] BE IT ENACTED by the King and the Legislative Assembly of Tonga in the Legislature of the Kingdom as follows:
+> CUSTOMS AND EXCISE MANAGEMENT ACT AN ACT RELATING TO THE MANAGEMENT OF CUSTOMS AND EXCISE Commencement [1 February 2008]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2008-02-01 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2007/2007-0004/CustomsandExciseManagementAct2007_1.pdf> |
+| 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2007/2007-0004/CustomsandExciseManagementAct_2.pdf> |
 
 | File | Provision |
 | --- | --- |
-| [sec-001.md](sec-001.md) | Section 1. Short title and commencement |
+| [sec-001.md](sec-001.md) | Section 1. Short title |
 | [sec-002.md](sec-002.md) | Section 2. Interpretation |
 | [sec-003.md](sec-003.md) | Section 3. General administration |
 | [sec-004.md](sec-004.md) | Section 4. Delegation |
@@ -44,6 +45,7 @@ Note in the legislation history table: AN ACT RELATING TO THE MANAGEMENT OF CUST
 | [sec-028.md](sec-028.md) | Section 28. Detention of aircraft and ships |
 | [sec-029.md](sec-029.md) | Section 29. Clearance in ballast |
 | [sec-030.md](sec-030.md) | Section 30. Goods entry |
+| [sec-030a.md](sec-030a.md) | Section 30A. Recovery from importer |
 | [sec-031.md](sec-031.md) | Section 31. Entry lodgement |
 | [sec-032.md](sec-032.md) | Section 32. Entry Clearance fee |
 | [sec-033.md](sec-033.md) | Section 33. Re-importation |
@@ -63,7 +65,7 @@ Note in the legislation history table: AN ACT RELATING TO THE MANAGEMENT OF CUST
 | [sec-047.md](sec-047.md) | Section 47. Master responsible |
 | [sec-048.md](sec-048.md) | Section 48. Approval to leave |
 | [sec-049.md](sec-049.md) | Section 49. Search of inter-island aircraft and coastal ships |
-| [sec-050.md](sec-050.md) | Section 50. Chief Commissioner' s powers |
+| [sec-050.md](sec-050.md) | Section 50. Minister's powers |
 | [sec-051.md](sec-051.md) | Section 51. Release of goods |
 | [sec-052.md](sec-052.md) | Section 52. Forfeiture of security |
 | [sec-053.md](sec-053.md) | Section 53. Appointment of Crown's warehouse |
@@ -93,7 +95,7 @@ Note in the legislation history table: AN ACT RELATING TO THE MANAGEMENT OF CUST
 | [sec-077.md](sec-077.md) | Section 77. Obstruction |
 | [sec-078.md](sec-078.md) | Section 78. Notice to produce |
 | [sec-079.md](sec-079.md) | Section 79. Copies of documents |
-| [sec-080.md](sec-080.md) | Section 80. Post Clearance Audit |
+| [sec-080.md](sec-080.md) | Section 80. Post clearance audit |
 | [sec-081.md](sec-081.md) | Section 81. Translation of records |
 | [sec-082.md](sec-082.md) | Section 82. False or misleading statement or declaration |
 | [sec-083.md](sec-083.md) | Section 83. Failure to submit |
@@ -106,7 +108,8 @@ Note in the legislation history table: AN ACT RELATING TO THE MANAGEMENT OF CUST
 | [sec-090.md](sec-090.md) | Section 90. Rescue or destruction of goods |
 | [sec-091.md](sec-091.md) | Section 91. Obstruction of customs officers |
 | [sec-092.md](sec-092.md) | Section 92. Smuggle |
-| [sec-093.md](sec-093.md) | Section 93. False or misleading statement |
+| [sec-093a.md](sec-093a.md) | Section 93A. False or misleading statement |
+| [sec-093b.md](sec-093b.md) | Section 93B. False declaration as to origin |
 | [sec-094.md](sec-094.md) | Section 94. Counterfeit |
 | [sec-095.md](sec-095.md) | Section 95. Prohibited or restricted imports or exports |
 | [sec-096.md](sec-096.md) | Section 96. Customs brokers |
@@ -142,6 +145,8 @@ Note in the legislation history table: AN ACT RELATING TO THE MANAGEMENT OF CUST
 | [sec-126.md](sec-126.md) | Section 126. Appeal |
 | [sec-127.md](sec-127.md) | Section 127. Powers of Police and the Tonga Defence Service |
 | [sec-128.md](sec-128.md) | Section 128. Payable to the Crown |
+| [sec-128a.md](sec-128a.md) | Section 128A. Payment by instalments |
+| [sec-128b.md](sec-128b.md) | Section 128B. Conditions of exemption |
 | [sec-129.md](sec-129.md) | Section 129. Regulations |
 | [sec-130.md](sec-130.md) | Section 130. Agents |
 | [sec-131.md](sec-131.md) | Section 131. Savings |
