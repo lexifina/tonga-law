@@ -28,15 +28,15 @@ INFORMATION TO BE CONTAINED IN ANNUAL RETURN
 (A) since the last annual return;
 (B) in the case of the first annual return of a company registered under this Act, since the date of registration; or
 (C) in the case of the first annual return of a company reregistered under this Act in accordance with the Tenth Schedule, since the date of that return;
-(i) A certificate in the prescribed form signed by at least one director or company secretary of the company that as at the date of the annual return the company had adequate liquidity;
-(j) A statement whether, at any time -
+(i) A statement whether, at any time -
 (i) since the last annual return;
 (ii) in the case of the first annual return of a company registered under this Act, since the date of registration; or
 (iii) in the case of the first annual return of a company reregistered under this Act in accordance with the Tenth Schedule, since the date of that return -
 clause 8 of the Ninth Schedule applied to the company;
-(k) In the case of a company which has passed a resolution under section 205(2) that no auditor be appointed, the text and date of the resolution;
-(l) The date of the last annual meeting of the company held under this Act or, if the company avoided the need for an annual meeting by doing everything required to be done at that meeting by passing a resolution under section 122, the date on which the resolution was passed;
-(m) in the case of a company reregistered under this Act in accordance with the Tenth Schedule that has not been required to hold an annual meeting under this Act, the date of the first annual general meeting held under the Companies Act of 1912 (Cap. 27).
+(j) In the case of a company which has passed a resolution under section 205(2) that no auditor be appointed, the text and date of the resolution;
+(k) The date of the last annual meeting of the company held under this Act or, if the company avoided the need for an annual meeting by doing everything required to be done at that meeting by passing a resolution under section 122, the date on which the resolution was passed;
+(l) in the case of a company reregistered under this Act in accordance with the Tenth Schedule that has not been required to hold an annual meeting under this Act, the date of the first annual general meeting held under the Companies Act of 1912;
+(m) the Tax Identifier Number of the company.
 NOTES:
 The information required by paragraph (f)(i) shall show separately the number of shares issued for cash and the number of shares issued as fully or partly paid up for a consideration other than cash.
 The information required under paragraph (h) need relate only to persons who have become shareholders or who have ceased to be shareholders since the date of an annual return filed under this Act for one of the two preceding years if that annual return contained the information required by that paragraph.

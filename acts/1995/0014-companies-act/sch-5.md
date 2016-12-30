@@ -34,24 +34,22 @@ PREFERENTIAL CLAIMS
 (e) all sums which by any other enactment are required to be paid in accordance with the priority established by this clause.
 3. After paying the claims referred to in clause 2, the liquidator shall next pay all sums paid -
 (a) by a buyer to a seller on account of the purchase price of goods; and
-(b) for which the buyer is a creditor in the liquidation of the company. 4. After paying the claims referred to in clause 3, the liquidator shall next pay the amount of any costs referred to in section 243(c).
-5. After paying the sums referred to in clause 4, the liquidator must next pay the amount of -
-(a) tax payable by the company in the manner required by section 5 of the Sales Tax Act (Cap. 69);
-(b) tax deductions made by the company under Part V of the Income Tax Act (Cap. 68);
-(c) withholding tax deducted by a company under Part VI of The Income Tax Act (Cap. 68);
-(d) duty payable by the company under section 7 of the Customs and Excise Act (Cap.67), -
+(b) for which the buyer is a creditor in the liquidation of the company.
+4. After paying the claims referred to in clause 3, the liquidator shall next pay the amount of any costs referred to in section 243(c). 5. After paying the sums referred to in clause 4, the liquidator must next pay the amount of -
+(a) tax payable by the company in the manner required by section 5 of the Sales Tax Act;
+(b) tax deductions made by the company under Part V of the Income Tax Act;
+(c) withholding tax deducted by a company under Part VI of The Income Tax Act;
+(d) duty payable by the company under section 7 of the Customs and Excise Act, -
 to the extent that the amount is for the time being unpaid to the Commissioner of Inland Revenue or to the Collector of Customs, as the case may require.
 6. The total sum to which priority is to be given under clause 2(a), (b) or (c) shall not, in the case of any one employee, exceed $600 or such greater amount as is prescribed that the commencement of the liquidation.
 7. Where a payment has been made -
 (a) to an employee of a company on account of wages or salary; or
 (b) to any such employee or, where the employee has died, to any other person in the employee's right, on account of holiday pay, -
 out of money advanced by some person for that purpose, the person by whom the money was advanced has, in a liquidation, the same right of priority in respect of the money so advanced as the employee, or other person receiving the payment in right of the employee, would have if the payment had not been made.
-8. The claims listed in each of clauses 2, 3, 4 and 5 -
-(a) rank equally among themselves and shall be paid in full, unless the assets are insufficient to meet them, in which case they abate in equal proportions; and
-(b) so far as the assets of the company available for payment of general creditors are insufficient to meet them, have priority over the claims of persons in respect of assets which are subject to a floating charge and shall be paid accordingly out of those assets.
-For the purposes of this clause, the term "floating charge" includes a charge that conferred a floating security at the time of its creation but has since become a fixed or specific charge. 9. To the extent that the claims to which clause 8 applies are paid out of assets referred to in paragraph (b) of that clause, the amount so paid is an unsecured debt due by the company to the secured party.
-10. If a landlord or other person has distrained on goods or effects of the company within the month preceding the commencement of the liquidation, the claims to which priority is given by this Schedule are a first charge on the goods or effects so distrained on, or the proceeds from their sale, but where any money is paid to a claimant under any such charge, the landlord or other person has the same rights of priority as that claimant.
-11. For the purposes of this Schedule -
+8. The claims listed in each of clauses 2, 3, 4 and 5 rank equally among themselves and shall be paid in full, unless the assets are insufficient to meet them, in which case they abate in equal proportions.
+9. Repealed
+9. If a landlord or other person has distrained on goods or effects of the company within the month preceding the commencement of the liquidation, the claims to which priority is given by this Schedule are a first charge on the goods or effects so distrained on, or the proceeds from their sale, but where any money is paid to a claimant under any such charge, the landlord or other person has the same rights of priority as that claimant.
+10. For the purposes of this Schedule -
 (a) remuneration in respect of a period of holiday or of absence from work through sickness or other good cause is to be treated as wages in respect of services rendered to the company during that period.
 (b) the expression "holiday pay", in relation to a person, means all sums which by or under any enactment or any award, agreement or contract of service are payable to that person by the company as holiday pay.
 SEVENTH SCHEDULE
