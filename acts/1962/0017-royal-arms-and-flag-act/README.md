@@ -6,17 +6,18 @@ Attorney General's Office item 1962-0017, subject 10 - Nationality and Immigrati
 
 Note in the legislation history table: AN ACT TO PREVENT THE UNAUTHORIZED USE OF THE TONGA COAT OF ARMS AND THE ROYAL ENSIGN
 
-> ROYAL ARMS AND FLAG ACT Act No. 17 of 1962 AN ACT TO PREVENT THE UNAUTHORIZED USE OF THE TONGA COAT OF ARMS AND THE ROYAL ENSIGN Commencement [30th October, 1962]
+> ROYAL ARMS AND FLAG ACT AN ACT TO PREVENT THE UNAUTHORIZED USE OF THE TONGA COAT OF ARMS AND THE ROYAL ENSIGN. Commencement [30th October, 1962]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 1988-12-31 | revised-edition-1988 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/1962/1962-0017/TongaRoyalArmsandFlagAct_1.pdf> |
+| 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/1962/1962-0017/RoyalArmsandFlagAct_2.pdf> |
 
 | File | Provision |
 | --- | --- |
-| [sec-001.md](sec-001.md) | Section 1. Short Title. |
-| [sec-002.md](sec-002.md) | Section 2. Restriction on using Coat of Arms or Flag. |
-| [sec-003.md](sec-003.md) | Section 3. Use for business purposes prohibited. |
-| [sec-004.md](sec-004.md) | Section 4. Royal Ensign. |
-| [sec-005.md](sec-005.md) | Section 5. Offence. |
-| [sec-006.md](sec-006.md) | Section 6. No prosecution without leave. |
+| [sec-001.md](sec-001.md) | Section 1. Short title |
+| [sec-002.md](sec-002.md) | Section 2. Restriction on using Coat of Arms or Flag |
+| [sec-003.md](sec-003.md) | Section 3. Use for business purposes prohibited |
+| [sec-004.md](sec-004.md) | Section 4. Royal Ensign |
+| [sec-005.md](sec-005.md) | Section 5. Offence |
+| [sec-006.md](sec-006.md) | Section 6. No prosecution without leave |
