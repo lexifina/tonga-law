@@ -6,15 +6,16 @@ Attorney General's Office item 2010-0028, subject 21 - Environment. Source: <htt
 
 Note in the legislation history table: AN ACT TO PROVIDE FOR THE REGULATION AND PROPER MANAGEMENT OF HAZARDOUS WASTES AND CHEMICALS IN ACCORDANCE WITH ACCEPTED INTERNATIONAL PRACTICES AND THE INTERNATIONAL CONVENTIONS APPLYING TO THE USE, TRANSBOUNDARY MOVEMENT AND DISPOSAL OF HAZARDOUS SUBSTANCES AND FOR RELATED PURPOSES1
 
-> HAZARDOUS WASTES AND CHEMICALS ACT 2010 Act No. 28 of 2010 HAZARDOUS WASTES AND CHEMICALS ACT 2010 Act No. 28 of 2010 AN ACT TO PROVIDE FOR THE REGULATION AND PROPER MANAGEMENT OF HAZARDOUS WASTES AND CHEMICALS IN ACCORDANCE WITH ACCEPTED INTERNATIONAL PRACTICES AND THE INTERNATIONAL CONVENTIONS APPLYING TO THE USE, TRANSBOUNDARY MOVEMENT AND DISPOSAL OF HAZARDOUS SUBSTANCES AND FOR RELATED PURPOSES I assent, GEORGE TUPOU V, 27 August 2010. BE IT ENACTED by the King and the Legislative Assembly of Tonga in the Legislature of the Kingdom as follows:
+> HAZARDOUS WASTES AND CHEMICALS ACT AN ACT TO PROVIDE FOR THE REGULATION AND PROPER MANAGEMENT OF HAZARDOUS WASTES AND CHEMICALS IN ACCORDANCE WITH ACCEPTED INTERNATIONAL PRACTICES AND THE INTERNATIONAL CONVENTIONS APPLYING TO THE USE, TRANSBOUNDARY MOVEMENT AND DISPOSAL OF HAZARDOUS SUBSTANCES AND FOR RELATED PURPOSES Commencement []
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2010-08-30 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2010/2010-0028/HazardousWastesandChemicalsAct2010_1.pdf> |
+| 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2010/2010-0028/HazardousWastesandChemicalsAct_2.pdf> |
 
 | File | Provision |
 | --- | --- |
-| [sec-001.md](sec-001.md) | Section 1. Short Title |
+| [sec-001.md](sec-001.md) | Section 1. Short title, commencement |
 | [sec-002.md](sec-002.md) | Section 2. Interpretation |
 | [sec-003.md](sec-003.md) | Section 3. Acts binds the Crown |
 | [sec-004.md](sec-004.md) | Section 4. Application of other relevant laws |
@@ -50,12 +51,11 @@ Note in the legislation history table: AN ACT TO PROVIDE FOR THE REGULATION AND 
 | [sec-034.md](sec-034.md) | Section 34. Decisions of the Competent Authority |
 | [sec-035.md](sec-035.md) | Section 35. Movement documentation |
 | [sec-036.md](sec-036.md) | Section 36. Obligations of ships and aircrafts |
-| [sec-037.md](sec-037.md) | Section 37. Authorised Officers |
+| [sec-037.md](sec-037.md) | Section 37. Authorised officers |
 | [sec-038.md](sec-038.md) | Section 38. Powers of enforcement |
-| [sec-039.md](sec-039.md) | Section 39. General Offences |
+| [sec-039.md](sec-039.md) | Section 39. General offences |
 | [sec-040.md](sec-040.md) | Section 40. Authority to prosecute offenders |
 | [sec-041.md](sec-041.md) | Section 41. Immunity for authorised officers |
 | [sec-042.md](sec-042.md) | Section 42. Contravention of Parts II, III, IV, VI and VII |
 | [sec-043.md](sec-043.md) | Section 43. Regulations |
-| [sch-1.md](sch-1.md) | SCHEDULE I |
-| [sch-2.md](sch-2.md) | SCHEDULE II |
+| [sch.md](sch.md) | SCHEDULE I |
