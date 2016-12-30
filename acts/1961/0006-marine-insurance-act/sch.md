@@ -1,6 +1,6 @@
 # SCHEDULE
 FORM OF POLICY
-Lloyd's S.C. policy.
+Lloyd's S.C. policy
 BE IT KNOWN THAT ……………………. as well in ... own name as for and in the name and names of all and every other person or persons to whom the same doth, may, or shall appertain, in part or in all doth make assurance and cause ...
 ... and them, and every of them, to be
 insured lost or not lost, at and from ...
@@ -8,16 +8,14 @@ Upon any kind of goods and merchandises, and also upon the body, tackle, apparel
 ... whereof is master under God, for this
 present voyage,. ... or whosoever else shall go for master in the said ship, or by whatsoever other name or names the said ship, or the master thereof, is or shall be named or called; beginning the adventure upon the said goods and merchandises from the loading thereof aboard the said ship,. ...
 upon the said ship, etc ……………………………………………………………… and so shall continue and endure, during her abode there, upon the said ship, etc. And further, until the said ship, with all her ordnance, tackle, apparel, etc., and goods and merchandises whatsoever shall be arrived at ...
-upon the said ship, etc., until she hath moored at anchor twenty-four hours in good safety; and upon the goods and merchandises, until the same be there discharged and safely landed. And it shall be lawful for the said ship
-etc. in
-this voyage to proceed and sail to and touch and stay at any ports or places whatsoever ... without prejudice to this insurance. The said ship etc. goods and merchandises etc. for so much as concerns the assured by agreement between the assured and assurers in this policy are and shall be valued at ...
+upon the said ship, etc., until she hath moored at anchor 24 hours in good safety; and upon the goods and merchandises, until the same be there discharged and safely landed. And it shall be lawful for the said ship etc. in this voyage to proceed and sail to and touch and stay at any ports or places whatsoever ... without prejudice to this insurance. The said ship etc. goods and merchandises etc. for so much as concerns the assured by agreement between the assured and assurers in this policy are and shall be valued at ...
 Touching the adventures and perils which we the assurers are contented to bear and do take upon us in this voyage: they are of the seas, men of war, fire, enemies, pirates, rovers, thieves, jettisons, letters of mart and countermart, surprisals, taking at sea, arrests, restraints, and detainments of all kings, princes, and people, of what nation condition or quality soever barratry of the master and mariners and of all other perils losses and misfortunes that have or shall come to the hurt detriment, or damage of the said goods and merchandises, and ship, etc., or any part thereof.
-(Sue and labour clause).
+(Sue and labour clause)
 And in case of any loss or misfortune it shall be lawful to the assured, their factors, servants and assigns, to sue, labour, and travel for, in and about the defence, safeguards, and recovery of the said goods and merchandises, and ship, etc., or any part thereof, without prejudice to this insurance; to the charges whereof we, the assurers, will contribute each one according to the rate and quantity of his sum herein assured.
-(Waiver clause).
+(Waiver clause)
 And it is especially declared and agreed that no acts of the insurer or insured in recovering, saving, or preserving the property insured shall be considered as a waiver, or acceptance of abandonment. And it is agreed by us, the insurers, that this writing or policy of assurance shall be of as much force and effect as the surest writing or policy of assurance heretofore made in Lombard Street, or in the Royal Exchange, or elsewhere in London. And so we, the assurers, are contented, and do hereby promise and bind ourselves, each one for his own part, our heirs, executors, and goods to the assured, their executors, administrators, and assigns, for the true performance of the premises, confessing ourselves paid the consideration due unto us for this assurance by the assured, at and after the rate of ...
 IN WITNESS whereof we, the assurers, have subscribed our names and sums assured in London.
-(Memorandum).
-N.B.---Corn, fish, salt, fruit, flour, and seed are warranted free from average, unless general, or the ship be stranded--sugar, tobacco, hemp, flax, hides and skins are warranted free from average, under five pounds per cent, and all other goods, also the ship and freight, are warranted free from average, under three pounds per cent, unless general, or the ship be stranded.
+(Memorandum)
+N.B.---Corn, fish, salt, fruit, flour, and seed are warranted free from average, unless general, or the ship be stranded--sugar, tobacco, hemp, flax, hides and skins are warranted free from average, under 5 pounds per cent, and all other goods, also the ship and freight, are warranted free from average, under 3 pounds per cent, unless general, or the ship be stranded.
 RULES FOR CONSTRUCTION OF POLICY
-The following are the rules referred to by this Act for the construction of a policy in the above or other like form, where the context does not otherwise required
+The following are the rules referred to by this Act for the construction of a policy in the above or other like form, where the context does not otherwise required -
