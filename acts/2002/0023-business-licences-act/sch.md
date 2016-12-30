@@ -7,3 +7,4 @@ PROHIBITED ACTIVITIES
 4. Prostitution
 5. Processing or export of endangered species
 6. Production of weapons of warfare.
+7. An activity that, in the opinion of the Minister, may constitute a threat to national security and public order.
