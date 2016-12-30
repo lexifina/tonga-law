@@ -6,15 +6,16 @@ Attorney General's Office item 2013-0017, subject 04 - Crime. Source: <https://w
 
 Note in the legislation history table: AN ACT TO GIVE EFFECT TO THE KINGDOM'S INTERNATIONAL OBLIGATIONS CONCERNING CERTAIN UNITED NATIONS COUNTER TERRORISM CONVENTIONS AND INSTRUMENTS AND THE TRANSNATIONAL ORGANISED CRIME CONVENTION AND PROTOCOLS AND FOR RELATED PURPOSES
 
-> COUNTER TERRORISM AND TRANSNATIONAL ORGANISED CRIME ACT 2013 Act 23 of 2013 COUNTER TERRORISM AND TRANSNATIONAL ORGANISED CRIME ACT 2013 Act 23 of 2013 AN ACT TO GIVE EFFECT TO THE KINGDOM'S INTERNATIONAL OBLIGATIONS CONCERNING CERTAIN UNITED NATIONS COUNTER TERRORISM CONVENTIONS AND INSTRUMENTS AND THE TRANSNATIONAL ORGANISED CRIME CONVENTION AND PROTOCOLS AND FOR RELATED PURPOSES I assent, TUPOU VI, 5 November 2013. BE IT ENACTED by the King and Legislative Assembly of Tonga in the Legislature of the Kingdom as follows:
+> COUNTER TERRORISM AND TRANSNATIONAL ORGANISED CRIME ACT AN ACT TO GIVE EFFECT TO THE KINGDOM'S INTERNATIONAL OBLIGATIONS CONCERNING CERTAIN UNITED NATIONS COUNTER TERRORISM CONVENTIONS AND INSTRUMENTS AND THE TRANSNATIONAL ORGANISED CRIME CONVENTION AND PROTOCOLS AND FOR RELATED PURPOSES Commencement [11TH November 2013]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2013-11-11 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2013/2013-0017/CounterTerrorismandTransnationalOrganisedCrimeAct2013_1.pdf> |
+| 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2013/2013-0017/CounterTerrorismandTransnationalOrganisedCrimeAct_2.pdf> |
 
 | File | Provision |
 | --- | --- |
-| [sec-001.md](sec-001.md) | Section 1. Short title and principle objects |
+| [sec-001.md](sec-001.md) | Section 1. Short title and principal objects |
 | [sec-002.md](sec-002.md) | Section 2. Definitions |
 | [sec-003.md](sec-003.md) | Section 3. Definition of terrorist act |
 | [sec-004.md](sec-004.md) | Section 4. United Nations listed entities to be specified entities |
