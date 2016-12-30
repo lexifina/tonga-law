@@ -1,6 +1,4 @@
 # SECOND SCHEDULE
-PROTECTED FISH AND TURTLE
-Local Name English Name Scientific Name Period for which protected
-1. 'Ava 'i Ano Turtle (except 1st January to Leatherback) 31st December
-2. Fono (except the Leatherback Turtle Dermochelys 1st November to species known as coriacea 31st January Leatherback)
-3.Leatherback Turtle 1st January to 31st December
+PROTECTED AREA
+The following area is hereby declared to be a protected area -
+All and Whole the lagoon in Tongatapu known as Fanga'uta and Fanga Kakau, being the area lying to the South of a straight line drawn from Niutao to the Northmost point of Nukunuku Motu and including the Straits known as Holeva and all mangrove and foreshore.
