@@ -1,7 +1,7 @@
 # SCHEDULE 2
 (Section 3(1))
 HEAD OF FAMILY AND CLOSENESS OF RELATIONSHIP
-The following tables show the order in which persons shall be considered the head of the family or closest relative for the purposes of section 3(1):
+The following tables show the order in which persons shall be considered the head of the family or closest relative for the purposes of section 3(1) -
 Table I - Head of Family
 Father
 Mother

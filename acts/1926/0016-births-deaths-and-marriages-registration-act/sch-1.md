@@ -1,25 +1,28 @@
 # SCHEDULE 1
 FORM OF AFFIDAVIT
 (Section 9)
-We, ... of ... and ... of ... swear that there is no impediment to our marriage.
+We, ... ... of ...
+and ... of ... ...
+swear that there is no impediment to our marriage.
 Signature ...
 Signature ...
-This Affidavit was made in my presence at ... on the ... day of the month of ... 19 ...
+This Affidavit was made in my presence at ... on the ... day of the month of ... ... 20 ...
 Registrar.
 ________
 FORM OF LICENCE
 (Section 10)
 District of ...
-No. ...19...
-To the Revered ...
-This is to certify that, according to the Law of the Kingdom, ... of ... and ... of ... ane free to marry.
+No. ...20...
+To the Reverend ...
+This is to certify that, according to the Law of the Kingdom, ... of ...
+and ... of ... ... are free to marry.
 Registrar.
 _______
 CERTIFICATE OF SOLEMNIZATION
 (Section 14)
-(Amended by Act 9 of 1979.)
 District of ...
-I, ..., a Minister of the ... Church, hereby certify that I have married this ... day ... of ... and ... of ...
+I, ..., a Minister of the ... Church, hereby certify that I have
+married this ... day, ... of ... and ... of ...
 Remarks Male Female
 Age
 Widow or Spinster
@@ -30,16 +33,13 @@ Place of Residence
 Father's name
 Father's business or Calling
 Mother's maiden name
-Solemnized on the ... day of ... 19...
+Solemnized on the ... day of ... 20...
 Signature of Minister
 Signature of Husband
 Signature of Wife
-Signatures of the two Witnesses } _______
+Signatures of the two Witnesses }
+_______
 FEES
 (Section 20)
-(Amended by Act 10 of 1984.)
-$
-Affidavit ... 2.50
-Licence ... 3.00
-Search ... 3.00
-Certified copy of entry in register ... 2.00
+$ Affidavit……………………………………………... 10.00 Licence……………………………………………... 25.00 Search………………………………………………... 10.00 Certified Copy of Birth, Death or Marriage Certificate... 10.00 Emergency request for copy of Certificate…………... 15.00
+Lost or Stolen Certificates First Request for Replacement Certificate... 12.00 Second Request for Replacement Certificate ... 15.00 Third or more requests for Replacement Certificate ... 20.00

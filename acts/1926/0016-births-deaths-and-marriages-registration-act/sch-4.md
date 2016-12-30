@@ -1,13 +1,14 @@
 # SCHEDULE 4
 (Section 4)
-The following is a list of the islands to which the provisions of Section 4 of this Act apply. The islands are grouped by districts.
+LIST OF ISLANDS TO WHICH SECTION 4 APPLIES
+The following is a list of the islands to which the provisions of section 4 of this Act apply. The islands are grouped by districts.
 LULUNGA DISTRICT
 (1) FOTUHA'A
 (2) KOTU
 (3) HA'AFEVA
 (4) MATUKU
 (5) TUNGUA
-(6) 'O 'UA
+(6) 'O'UA
 (7) TOFUA
 HA'ANO DISTRICT
 (1) MO'UNGA'ONE
