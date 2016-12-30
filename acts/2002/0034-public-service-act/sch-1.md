@@ -1,27 +1,24 @@
 # SCHEDULE I
-1. Prime Minister's Office
-2. Ministry of Finance
-3. Ministry of Education
-4. Ministry of Lands, Survey and Natural Resources
-5. Ministry of Marine and Ports
-6. Ministry of Agriculture, Food and Forestry
-7. Ministry of Fisheries
-8. Ministry of Works
-9. Ministry of Labour, Commerce and Industries
-10. Ministry of Health
-11. Ministry of Foreign Affairs
-12. Ministry of Civil Aviation
-13. Ministry of Justice
-14. Office of the Commissioner for Public Relations
-15. Palace Office
-16. Audit Department
-17. Central Planning Department
-18. Statistics Department
-19. Department of Environment
-20. Tonga Visitors Bureau
-21. Printing Department
-22. Crown Law Department
-23. Revenue Services Department
-24. Communications Department
-25. Public Service Commission
-26. Office of the Governor of Ha'apai 27. Office of the Governor of Vava'u
+(Section 2)
+PART 1: GOVERNMENT MINISTRIES IN THE PUBLIC SERVICE
+1. Prime Minister's Office;
+2. Ministry of Foreign Affairs
+3. Ministry of Infrastructure and Tourism;
+4. Ministry of Lands and Natural Resources;
+5. Ministry of Education and Training
+6. Ministry of Health;
+7. Ministry of Finance and National Planning:
+8. Ministry of Commerce, Trade, Innovation and Labour;
+9. Ministry of Internal Affairs;
+10. Ministry of Public Enterprises;
+11. Ministry of Justice;
+12. Ministry of Revenue and Customs;
+13. Bureau of Statistics;
+14. Ministry of Agriculture, Food, Forests and Fisheries; and
+15. Ministry of Meteorology, Energy, Information, Disaster Management, Environment, Communications and Climate Change.
+PART 2: GOVERNMENT AGENCIES
+1 Office of the Lord Chamberlain;
+2 Palace Office;
+3 Audit Office;
+4 Public Service Commission;
+5 Attorney General's Office.
