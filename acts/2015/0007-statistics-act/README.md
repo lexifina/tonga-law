@@ -6,19 +6,20 @@ Attorney General's Office item 2015-0007, subject 08 - General Administration. S
 
 Note in the legislation history table: AN ACT TO ENLARGE AND DEVELOP AN INTEGRATED AND COMPREHENSIVE STATISTICAL INFORMATION SYSTEM AND TO REGULATE ALL MATTERS PERTAINING THERETO
 
-> STATISTICS ACT 2015 Act 7 of 2015 STATISTICS ACT 2015 Act 7 of 2015 AN ACT TO ENLARGE AND DEVELOP AN INTEGRATED AND COMPREHENSIVE STATISTICAL INFORMATION SYSTEM AND TO REGULATE ALL MATTERS PERTAINING THERETO I assent, TUPOU VI, 15th October 2015. BE IT ENACTED by the King and Legislative Assembly of Tonga in the Legislature of the Kingdom as follows:
+> STATISTICS ACT AN ACT TO ENLARGE AND DEVELOP AN INTEGRATED AND COMPREHENSIVE STATISTICAL INFORMATION SYSTEM AND TO REGULATE ALL MATTERS PERTAINING THERETO Commencement [15 October 2015]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2015-10-15 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2015/2015-0007/StatisticsACT2015_1.pdf> |
+| 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2015/2015-0007/StatisticsAct_2.pdf> |
 
 | File | Provision |
 | --- | --- |
-| [sec-001.md](sec-001.md) | Section 1. Short Title |
+| [sec-001.md](sec-001.md) | Section 1. Short title |
 | [sec-002.md](sec-002.md) | Section 2. Interpretation |
 | [sec-003.md](sec-003.md) | Section 3. Statistics Department |
 | [sec-004.md](sec-004.md) | Section 4. Appointment of the Government Statistician |
-| [sec-005.md](sec-005.md) | Section 5. The duties of the Government Statistician |
+| [sec-005.md](sec-005.md) | Section 5. Government Statistician |
 | [sec-006.md](sec-006.md) | Section 6. Responsibilities of the Government Statistician |
 | [sec-007.md](sec-007.md) | Section 7. Minister responsible for statistics |
 | [sec-008.md](sec-008.md) | Section 8. National Statistics Advisory Council |
