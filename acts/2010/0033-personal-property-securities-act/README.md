@@ -6,11 +6,12 @@ Attorney General's Office item 2010-0033, subject 17 - Commerce. Source: <https:
 
 Note in the legislation history table: AN ACT TO FACILITATE BUSINESS AND CONSUMER CREDIT BY PROVIDING RULES ON ATTACHMENT, PRIORITY, PUBLICITY AND ENFORCEMENT OF SECURITY INTERESTS IN PERSONAL PROPERTY, AND RELATED MATTERS
 
-> PERSONAL PROPERTY SECURITIES ACT 2010 Act No. 33 of 2010 PERSONAL PROPERTY SECURITIES ACT 2010 Act No. 33 of 2010 AN ACT TO FACILITATE BUSINESS AND CONSUMER CREDIT BY PROVIDING RULES ON ATTACHMENT, PRIORITY, PUBLICITY AND ENFORCEMENT OF SECURITY INTERESTS IN PERSONAL PROPERTY, AND RELATED MATTERS I assent, GEORGE TUPOU V, 20 September 2010. BE IT ENACTED by the King and the Legislative Assembly of Tonga in the Legislature of the Kingdom as follows: ______________________________________________________________________
+> PERSONAL PROPERTY SECURITIES ACT AN ACT TO FACILITATE BUSINESS AND CONSUMER CREDIT BY PROVIDING RULES ON ATTACHMENT, PRIORITY, PUBLICITY AND ENFORCEMENT OF SECURITY INTERESTS IN PERSONAL PROPERTY, AND RELATED MATTERS Commencement [1 November 2010]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2010-11-01 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2010/2010-0033/PersonalPropertySecuritiesAct2010_1.pdf> |
+| 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2010/2010-0033/PersonalPropertySecuritiesAct_2.pdf> |
 
 | File | Provision |
 | --- | --- |
