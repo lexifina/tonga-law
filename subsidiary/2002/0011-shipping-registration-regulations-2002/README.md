@@ -4,11 +4,12 @@ Attorney General's Office item 2002-0011. Source: <https://www.ago.gov.to/cms/le
 
 Note in the legislation history table: GS 11B of 2002 - Made under section 206 of the Shipping Act (CAP. 136)
 
-> SHIPPING (REGISTRATION) REGULATIONS 2002 GS 11B of 2002 SHIPPING (REGISTRATION) REGULATIONS 2002 GS 11B of 2002 SHIPPING ACT (CAP. 136) IN EXERCISE of the powers conferred by section 206 of the Shipping Act (CAP. 136) the Minister of Marine and Ports, with the consent of Cabinet, makes the following Regulations.
+> SHIPPING (REGISTRATION) REGULATIONS Made under section 206 of the Shipping Act Commencement [30 August 2002]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2002-08-30 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2002/2002-0011/ShippingRegistrationRegulations2002_1.pdf> |
+| 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2002/2002-0011/ShippingRegistrationRegulations2002_2.pdf> |
 
 | File | Provision |
 | --- | --- |
@@ -31,12 +32,11 @@ Note in the legislation history table: GS 11B of 2002 - Made under section 206 o
 | [reg-017.md](reg-017.md) | Regulation 17. Transmission of property in a vessel or interest in a mortgage by |
 | [reg-018.md](reg-018.md) | Regulation 18. Change of name of registered vessels |
 | [reg-019.md](reg-019.md) | Regulation 19. Registration of Mortgages |
-| [reg-020.md](reg-020.md) | Regulation 20. Recording of Maritime Liens |
 | [reg-021.md](reg-021.md) | Regulation 21. Ranking and effect of Liens |
 | [reg-022.md](reg-022.md) | Regulation 22. Priority of Maritime Liens |
 | [reg-023.md](reg-023.md) | Regulation 23. Statutory Liens |
-| [reg-024.md](reg-024.md) | Regulation 24. Discharge of maritime Liens |
-| [reg-025.md](reg-025.md) | Regulation 25. Extinction of Maritime Liens by lapse of time |
+| [reg-024.md](reg-024.md) | Regulation 24. Repealed by GS 25/2003 |
+| [reg-025.md](reg-025.md) | Regulation 25. Repealed by GS 25/2003 |
 | [reg-026.md](reg-026.md) | Regulation 26. Notice of Forced Sale |
 | [reg-027.md](reg-027.md) | Regulation 27. Effects of Forced Sale |
 | [reg-028.md](reg-028.md) | Regulation 28. Forms to be used |
