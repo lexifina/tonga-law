@@ -1,20 +1,20 @@
 # SCHEDULE A
-Wharfage Dues
+WHARFAGE DUES
 $
-Anchors, Cables, Chain, per 100 Kilograms or part hereof .60
-Bags or Sacks (Including Coconut Meals, Desiccated Coconut and Kava, Excluding cement) containing up to .05 and including 5 kilograms
+Anchors, Cables, Chain, per 100 kilograms or part hereof .60
+Bags or Sacks (Including Coconut Meals, Desiccated Coconut and Kava, Excluding cement) containing up to and .05 including 5 kilograms
 Over 5 kilograms but not more than 25 kilograms .15
 Over 25 kilograms but not more than 30 kilograms .25
 Over 30 kilograms .35
-Ballast, Ships, Other than Iron per Tonne or Part Thereof .40
-Bananas, Per Package or Bunch .05
-Barrels, of not more than 50 Litres capacity, each .30
-Over 50 Litres capacity each .60
+Ballast, Ships, Other than Iron per tonne or part thereof .40
+Bananas, per package or bunch .05
+Barrels, of not more than 50 litres capacity, each .30
+Over 50 litres capacity each .60
 Bicycles and Tricycles, each .50
 Boats, Launches, Yachts, per metre or over all 2.00 measurement
 Boilers (Engine) per 100 kilograms or part thereof .60
-Bricks, Tiles, Slates, per 100 or part thereof .30 Candlenuts, per Tonne or part thereof .50
-Carboys or Jars, if containing a Corrosive liquid, even when 1.00 protected by a wicker basket or otherwise, each
+Bricks, Tiles, Slates, per 100 or part thereof .30
+Candlenuts, per tonne or part thereof .50 Carboys or Jars, if containing a Corrosive liquid, even when 1.00 protected by a wicker basket or otherwise, each
 If non corrosive, each .35
 Carts, each 3.00
 Cement in paper bags each .20
@@ -24,7 +24,9 @@ Copra, per tonne or part thereof .25
 Doors, each .30
 Drums, same as Barrels except for copra driers, each .05
 Engines and Machinery per 100 kilograms or part thereof .60
-Fungus, per tonne or part thereof .50 Goods imported as the property of or for the use of the Free reigning Monarch Free Goods imported for the use of Government
+Fungus, per tonne or part thereof .50
+Goods imported as the property of or for the use of the Free reigning Monarch
+Goods imported for the use of Government Free
 Goods imported as charitable gifts, admitted as such by the Collector of Customs, by any organisation approved by the Free Controller of Customs and certified by the head of such organisation that such goods are for free distribution
 Hides each .10
 Iron, in bar, red, pig, rail per 100 kilograms or part thereof .40
@@ -45,7 +47,8 @@ Over 5 kilograms but not more than 25 kilograms .15
 Over 25 kilograms but not more than 30 kilograms .15
 Over 30 kilograms .25
 Timber, per cubic metre or part thereof 1.50
-Water melons, each .02 Water tanks, when imported empty, each when used as container for goods same crate as for packages not 3.00 otherwise specified
+Water melons, each .02
+Water tanks, when imported empty, each when used as 3.00 container for goods same crate as for packages not otherwise specified
 Wheel Barrows, each .80
 Packages not otherwise specified not exceeding one cubic .30 metre for each point two (0.2.) cubic metres or part thereof
 Exceeding one cubic metre for each cubic metre or part 1.50 thereof
