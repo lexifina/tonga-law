@@ -4,11 +4,12 @@ Attorney General's Office item 2011-0001. Source: <https://www.ago.gov.to/cms/le
 
 Note in the legislation history table: GS 17 of 2011 - Made under section 64 of the Personal Property Securities Act 2010
 
-> PERSONAL PROPERTY SECURITIES REGULATIONS 2011 PERSONAL PROPERTY SECURITIES REGULATIONS 2011 PERSONAL PROPERTY SECURITIES ACT 2010 IN EXCERCISE of the powers conferred by section 64 of the Personal Property Securities Act 2010 the Minister of Labour, Commerce and Industries with the consent of Cabinet hereby makes the following Regulations -
+> PERSONAL PROPERTY SECURITIES REGULATIONS 2016 Revised Edition IN EXERCISE of the powers conferred by section 64 of the Personal Property Securities Act 2010 the Minister of Labour, Commerce and Industries with the consent of Cabinet hereby makes the following Regulations - Commencement [27 April, 2011]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2011-04-27 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2011/2011-0001/PersonalPropertySecuritiesRegulations2011_1.pdf> |
+| 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2011/2011-0001/PersonalPropertySecuritiesRegulations2011_2.pdf> |
 
 | File | Provision |
 | --- | --- |
