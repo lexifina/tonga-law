@@ -1,0 +1,3 @@
+# Section 29B. Destruction or misuse of coins or derived metals
+(1) Any person who, without the authorisation of the Bank, melts, breaks up, perforates, mutilates or uses otherwise than as legal tender, any coin which is legal tender in the Kingdom, commits an offence and upon conviction shall be liable for a fine of 100 times the amount involved in the infraction.
+(2) Any person who knowingly uses, possesses or deals with any metal or section which he knows or has reasonable cause to believe, is derived from any coin which has been dealt with in contravention of subsection (1), commits an offence and upon conviction and shall be liable for a fine of 100 times the amount involved in the infraction.

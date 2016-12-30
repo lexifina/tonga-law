@@ -1,0 +1,3 @@
+# Section 3A. Independence
+(1) In the pursuit of its objectives and the performance of its functions, the Bank shall be independent and accountable as provided for in this Act.
+(2) The Bank, and the members of its decision-making bodies and employees, in the exercise of their functions, shall not take instructions from any person or entity, including government and its entities. The independence of the Bank shall be respected at all times and no person or entity shall seek to influence the members of the Bank's decision making bodies and employees in the exercise of their functions or to interfere in the activities of the Bank.
