@@ -6,27 +6,28 @@ Attorney General's Office item 1924-0006, subject 08 - General Administration. S
 
 Note in the legislation history table: AN ACT RELATING TO FONOS
 
-> FONOS ACT Acts Nos. 6 of 1924, 12 of 1944, 16 of 1988 and 46 of 1988. AN ACT RELATING TO FONOS Commencement [30th July, 1924]
+> FONOS ACT AN ACT RELATING TO FONOS Commencement [30th July, 1924]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 1988-12-31 | revised-edition-1988 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/1924/1924-0006/FonosAct_1.pdf> |
+| 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/1924/1924-0006/FonosAct_2.pdf> |
 
 | File | Provision |
 | --- | --- |
 | [sec-001.md](sec-001.md) | Section 1. Short title. |
 | [sec-002.md](sec-002.md) | Section 2. Interpretation. |
-| [sec-003.md](sec-003.md) | Section 3. Great Fono. |
-| [sec-004.md](sec-004.md) | Section 4. Noble's fono. |
-| [sec-005.md](sec-005.md) | Section 5. Ordinary fono. |
-| [sec-006.md](sec-006.md) | Section 6. Requisites of a valid notice. |
-| [sec-007.md](sec-007.md) | Section 7. Penalty for non-attendance. |
-| [sec-008.md](sec-008.md) | Section 8. Exemptions from attendance. |
-| [sec-009.md](sec-009.md) | Section 9. Attendance may be excused. |
-| [sec-010.md](sec-010.md) | Section 10. Temporary absence from residence. |
-| [sec-011.md](sec-011.md) | Section 11. Temporary residents to attend. |
-| [sec-012.md](sec-012.md) | Section 12. Absence of people not to invalidate the fono. |
-| [sec-013.md](sec-013.md) | Section 13. Power to appoint deputy. |
-| [sec-014.md](sec-014.md) | Section 14. Power to exempt from attendance. |
-| [sec-015.md](sec-015.md) | Section 15. Rules. |
-| [sec-016.md](sec-016.md) | Section 16. Prosecutions. |
+| [sec-003.md](sec-003.md) | Section 3. Great fono |
+| [sec-004.md](sec-004.md) | Section 4. Noble's fono |
+| [sec-005.md](sec-005.md) | Section 5. Ordinary fono |
+| [sec-006.md](sec-006.md) | Section 6. Requisites of a valid notice |
+| [sec-007.md](sec-007.md) | Section 7. Penalty for non-attendance |
+| [sec-008.md](sec-008.md) | Section 8. Exemptions from attendance |
+| [sec-009.md](sec-009.md) | Section 9. Attendance may be excused |
+| [sec-010.md](sec-010.md) | Section 10. Temporary absence from residence |
+| [sec-011.md](sec-011.md) | Section 11. Temporary residents to attend |
+| [sec-012.md](sec-012.md) | Section 12. Absence of people not to invalidate the fono |
+| [sec-013.md](sec-013.md) | Section 13. Power to appoint deputy |
+| [sec-014.md](sec-014.md) | Section 14. Power to exempt from attendance |
+| [sec-015.md](sec-015.md) | Section 15. Rules |
+| [sec-016.md](sec-016.md) | Section 16. Prosecutions |
