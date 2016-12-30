@@ -6,12 +6,21 @@ Attorney General's Office item 2008-0006, subject 22 - Marine. Source: <https://
 
 Note in the legislation history table: AN ACT RELATING TO THE CARRIAGE OF GOODS BY SEA AND TO GIVE EFFECT TO THE INTERNATIONAL CONVENTION FOR THE UNIFICATION OF CERTAIN RULES RELATING TO ACTS OF LADING
 
-> i Part I - Preliminary Arrangement of Sections Part 2 - Application of the Hague-Visby RulesCARRIAGE OF GOODS BY SEA ACT 2008 21 December 1979; out in the Schedule; OF LADING I assent, done at Brussels on 25 August 1924;AN ACT Part 1 - Preliminary 1st June, 2009. GEORGE TUPOU V, Convention, as amended by the Visby Protocol done in Brussels on"SDR Protocol" means the Protocol amending the Brusselsto 5 inclusive of the Visby Protocol and the SDR Protocol as setEnglish text to the Amendments to that Convention by Articles 1the English translation of the Brussels Convention, incorporating the"Hague-Visby Rules" means the Hague-Visby Rules incorporatingUnification of Certain Rules of Law relating to the bills of lading"Brussels Convention" means the International Convention for the[8th September, 2008] No. 6 of 2008 ( (2) 1)5.4.3.(3)(2) (b) (a) (iii) (ii) (i) to sea waybill.Schedule; of that paragraph. is a contract - a bill of lading. Minister to specify amountsforce of law in the Kingdom. or similar document of title; orThe Carriage of Goods by Sea Act - SDR Protocol as set out in the Schedule. 6 of The Hague-Visby Rules to have the force of law Application of the Hague-Visby Rules to
+> CARRIAGE OF GOODS BY SEA ACT AN ACT RELATING TO THE CARRIAGE OF GOODS BY SEA AND TO GIVE EFFECT TO THE INTERNATIONAL CONVENTION FOR THE UNIFICATION OF CERTAIN RULES RELATING TO ACTS OF LADING. Commencement [22 June 2009]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2009-06-02 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2008/2008-0006/CarriageofGoodsbySeaAct2008_1.pdf> |
+| 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2008/2008-0006/CarriageofGoodsbySeaAct2008_2.pdf> |
 
 | File | Provision |
 | --- | --- |
-| [sch.md](sch.md) | SCHEDULE |
+| [sec-001.md](sec-001.md) | Section 1. Short title |
+| [sec-002.md](sec-002.md) | Section 2. Interpretation |
+| [sec-003.md](sec-003.md) | Section 3. The Hague-Visby Rules to have the force of law |
+| [sec-004.md](sec-004.md) | Section 4. Application of the Hague-Visby Rules to contracts |
+| [sec-005.md](sec-005.md) | Section 5. Minister to specify amounts |
+| [sec-006.md](sec-006.md) | Section 6. Absolute warranty of sea worthiness not to be implied |
+| [sec-007.md](sec-007.md) | Section 7. Construction and Jurisdiction |
+| [sec-008.md](sec-008.md) | Section 8. Saving |
+| [sec-009.md](sec-009.md) | Section 9. Binding on the Crown |
