@@ -6,11 +6,12 @@ Attorney General's Office item 2007-0011, subject 14 - Government Services. Sour
 
 Note in the legislation history table: AN ACT TO REFORM THE REGULATION OF THE ELECTRICITY SECTOR THROUGHOUT THE KINGDOM AND MATTERS RELATED THERETO
 
-> ELECTRICITY ACT 2007 ELECTRICITY ACT 2007 Act No. 11 of 2007 AN ACT TO REFORM THE REGULATION OF THE ELECTRICITY SECTOR THROUGHOUT THE KINGDOM AND MATTERS RELATED THERETO I assent, George Tupou V 13 September 2007 Commencement [not yet in force]
+> ELECTRICITY ACT AN ACT TO REFORM THE REGULATION OF THE ELECTRICITY SECTOR THROUGHOUT THE KINGDOM AND MATTERS RELATED THERETO Commencement []
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2008-07-24 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2007/2007-0011/ElectricityAct2007_1.pdf> |
+| 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2007/2007-0011/ElectricityAct_2.pdf> |
 
 | File | Provision |
 | --- | --- |
@@ -40,8 +41,9 @@ Note in the legislation history table: AN ACT TO REFORM THE REGULATION OF THE EL
 | [sec-024.md](sec-024.md) | Section 24. Security of supply |
 | [sec-025.md](sec-025.md) | Section 25. Interpretation |
 | [sec-026.md](sec-026.md) | Section 26. Title in electricity business assets |
-| [sec-027.md](sec-027.md) | Section 27. Kingdom's power to enter into arrangements and assume liabilities |
-| [sec-028.md](sec-028.md) | Section 28. Stamp duty, consumption Tax |
+| [sec-027.md](sec-027.md) | Section 27. Kingdom's power to enter into arrangements and assume liabilities and |
+| [sec-028.md](sec-028.md) | Section 28. Stamp duty, consumption tax |
+| [sec-029.md](sec-029.md) | Section 29. Customs duties |
 | [sch-1.md](sch-1.md) | FIRST SCHEDULE |
 | [sec-001-2.md](sec-001-2.md) | Section 1. Interpretation |
 | [sec-002-2.md](sec-002-2.md) | Section 2. First period |

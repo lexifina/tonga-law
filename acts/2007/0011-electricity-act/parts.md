@@ -10,3 +10,4 @@
 - PART V - OFFENCES (before sec-023)
 - PART VI - SECURITY OF SUPPLY (before sec-024)
 - PART VII - TRANSITIONAL MATTERS (before sec-025)
+- PART VIII - CUSTOMS DUTIES (before sec-029)
