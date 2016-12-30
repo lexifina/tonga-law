@@ -6,11 +6,12 @@ Attorney General's Office item 2010-0035, subject 07 - Police and Public Order. 
 
 Note in the legislation history table: AN ACT TO PROVIDE FOR THE ESTABLISHMENT, ORGANISATION, DISCIPLINE AND POWERS OF TONGA POLICE AND FOR RELATED MATTERS1
 
-> TONGA POLICE ACT 2010 Act No. 35 of 2010 TONGA POLICE ACT 2010 Act No. 35 of 2010 AN ACT TO PROVIDE FOR THE ESTABLISHMENT, ORGANISATION, DISCIPLINE AND POWERS OF TONGA POLICE AND FOR RELATED MATTERS I assent, GEORGE TUPOU V, 1 October 2010. BE IT ENACTED by the King and the Legislative Assembly of Tonga in the Legislature of the Kingdom as follows: _______________________________________________________________________
+> TONGA POLICE ACT AN ACT TO PROVIDE FOR THE ESTABLISHMENT, ORGANISATION, DISCIPLINE AND POWERS OF TONGA POLICE AND FOR RELATED MATTERS Commencement [2 February 2011]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2011-02-02 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2010/2010-0035/TongaPoliceAct2010_1.pdf> |
+| 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2010/2010-0035/TongaPoliceAct_2.pdf> |
 
 | File | Provision |
 | --- | --- |
@@ -19,7 +20,7 @@ Note in the legislation history table: AN ACT TO PROVIDE FOR THE ESTABLISHMENT, 
 | [sec-003.md](sec-003.md) | Section 3. Definitions |
 | [sec-004.md](sec-004.md) | Section 4. Application |
 | [sec-005.md](sec-005.md) | Section 5. Act binds the Crown |
-| [sec-006.md](sec-006.md) | Section 6. Application of Public Service Act 2002 |
+| [sec-006.md](sec-006.md) | Section 6. Application of Public Service Act |
 | [sec-007.md](sec-007.md) | Section 7. Establishment and constitution of Tonga Police |
 | [sec-008.md](sec-008.md) | Section 8. Functions of Tonga Police |
 | [sec-009.md](sec-009.md) | Section 9. Guiding principles for performance of functions |
@@ -100,7 +101,7 @@ Note in the legislation history table: AN ACT TO PROVIDE FOR THE ESTABLISHMENT, 
 | [sec-084.md](sec-084.md) | Section 84. Police Board to review decisions |
 | [sec-085.md](sec-085.md) | Section 85. Police Board to notify decisions |
 | [sec-086.md](sec-086.md) | Section 86. Commissioner to give effect to decisions of Police Board |
-| [sec-087.md](sec-087.md) | Section 87. Application of Retirement Fund Act 1998 |
+| [sec-087.md](sec-087.md) | Section 87. Application of Retirement Fund Act |
 | [sec-088.md](sec-088.md) | Section 88. Compensation for injury or death |
 | [sec-089.md](sec-089.md) | Section 89. No strikes by members |
 | [sec-090.md](sec-090.md) | Section 90. Members not to engage in political activity |
@@ -208,5 +209,5 @@ Note in the legislation history table: AN ACT TO PROVIDE FOR THE ESTABLISHMENT, 
 | [sec-192.md](sec-192.md) | Section 192. Police facilities |
 | [sec-193.md](sec-193.md) | Section 193. References to Tonga Police Force |
 | [sec-194.md](sec-194.md) | Section 194. References to Police Act (Cap 35) |
-| [sch-1.md](sch-1.md) | SCHEDULE I |
-| [sch-2.md](sch-2.md) | SCHEDULE II |
+| [sch-1.md](sch-1.md) | SCHEDULE 1 |
+| [sch-2.md](sch-2.md) | SCHEDULE 2 |
