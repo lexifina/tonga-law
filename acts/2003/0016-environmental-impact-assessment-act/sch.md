@@ -1,6 +1,6 @@
 # SCHEDULE
 MAJOR PROJECTS
-Any of the following activities shall be deemed to be major projects:
+Any of the following activities shall be deemed to be major projects -
 (a) abattoirs;
 (b) brewery works;
 (c) buildings, works, or land associated with the landing, take-off, parking or servicing of aircraft or helicopters;
@@ -14,7 +14,8 @@ Any of the following activities shall be deemed to be major projects:
 (k) mining, being an activity that disturbs the surface of the land in excess of one hectare;
 (l) sand or gravel extraction from any beach within 50 metres of the high tide mark;
 (m) liquid, chemical, oil or petroleum refineries, storage or waste processing works;
-(n) farms for the propagation of marine, estuarine or freshwater organisms; (o) pre-mix bitumen works;
+(n) farms for the propagation of marine, estuarine or freshwater organisms;
+(o) pre-mix bitumen works;
 (p) rubber or plastics works;
 (q) the removal of trees (including mangroves) or natural vegetation of any area in excess of half a hectare;
 (r) construction of roads, wharfs, barrages, embankments or levees which affect the flow of tidal waters;
