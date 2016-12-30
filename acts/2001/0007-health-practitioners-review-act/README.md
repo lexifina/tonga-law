@@ -6,17 +6,18 @@ Attorney General's Office item 2001-0007, subject 12 - Health and Medical. Sourc
 
 Note in the legislation history table: AN ACT TO ESTABLISH THE HEALTH PRACTITIONERS REVIEW COUNCIL, TO PROVIDE FOR THE REVIEW OF DECISIONS OF BOARDS ESTABLISHED TO REGISTER HEALTH PRACTITIONERS AND PROVIDE FOR THE REVIEW OF DECISIONS OF THE BOARDS REGARDING COMPLAINTS AND DISCIPLINARY PROCEEDINGS, AND FOR ANCILLARY PURPOSES
 
-> HEALTH PRACTITIONERS REVIEW ACT 2001 No. 7 of 2001 HEALTH PRACTITIONERS REVIEW ACT 2001 No. 7 of 2001 AN ACT TO ESTABLISH HEALTH PRACTITIONERS REVIEW COUNCIL, TO PROVIDE FOR THE REVIEW OF DECISIONS OF BOARDS ESTABLISHED TO REGISTER HEALTH PRACTITIONERS AND PROVIDE FOR THE REVIEW OF DECISIONS OF THE BOARDS REGARDING COMPLAINTS AND DISCIPLINARY PROCEEDINGS, AND FOR ANCILLARY PURPOSES I assent, TAUFA'AHAU TUPOU IV, 31st August, 2001 [11th July 2001] BE IT ENACTED by the King and Legislative Assembly of Tonga in the Legislature of the Kingdom as follows:
+> HEALTH PRACTITIONERS REVIEW ACT AN ACT TO ESTABLISH THE HEALTH PRACTITIONERS REVIEW COUNCIL, TO PROVIDE FOR THE REVIEW OF DECISIONS OF BOARDS ESTABLISHED TO REGISTER HEALTH PRACTITIONERS AND PROVIDE FOR THE REVIEW OF DECISIONS OF THE BOARDS REGARDING COMPLAINTS AND DISCIPLINARY PROCEEDINGS, AND FOR ANCILLARY PURPOSES Commencement []
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2001-07-11 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2001/2001-0007/HealthPractitionersReviewAct2001_1.pdf> |
+| 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2001/2001-0007/HealthPractitionersReviewAct_2.pdf> |
 
 | File | Provision |
 | --- | --- |
 | [sec-001.md](sec-001.md) | Section 1. Short title and commencement |
 | [sec-002.md](sec-002.md) | Section 2. Interpretation |
-| [sec-003.md](sec-003.md) | Section 3. Health practitioners review council |
+| [sec-003.md](sec-003.md) | Section 3. Health Practitioners Review Council |
 | [sec-004.md](sec-004.md) | Section 4. Functions of the Council |
 | [sec-005.md](sec-005.md) | Section 5. Composition of the Council |
 | [sec-006.md](sec-006.md) | Section 6. Tenure |
