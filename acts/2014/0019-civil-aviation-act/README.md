@@ -6,11 +6,12 @@ Attorney General's Office item 2014-0019, subject 23 - Aviation. Source: <https:
 
 Note in the legislation history table: AN ACT TO MAKE FURTHER AND FRESH PROVISION FOR CIVIL AVIATION
 
-> CIVIL AVIATION ACT 2014 Act 24 of 2014 CIVIL AVIATION ACT 2014 Act 24 of 2014 AN ACT TO MAKE FURTHER AND FRESH PROVISION FOR CIVIL AVIATION I assent, TUPOU VI, 16December 2014. BE IT ENACTED by the King and Legislative Assembly of Tonga in the Legislature of the Kingdom as follows:
+> CIVIL AVIATION ACT 2014 AN ACT TO MAKE FURTHER AND FRESH PROVISION FOR CIVIL AVIATION Commencement [15 January 2015]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2015-01-08 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2014/2014-0019/CivilAviationAct2014_1.pdf> |
+| 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2014/2014-0019/CivilAviationAct_2.pdf> |
 
 | File | Provision |
 | --- | --- |
