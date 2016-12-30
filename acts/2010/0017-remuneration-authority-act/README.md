@@ -6,11 +6,12 @@ Attorney General's Office item 2010-0017, subject 02 - Government. Source: <http
 
 Note in the legislation history table: AN ACT TO ESTABLISH A REMUNERATION AUTHORITY
 
-> REMUNERATION AUTHORITY ACT 2010 Act No. 17 of 2010 REMUNERATION AUTHORITY ACT 2010 Act No. 17 of 2010 AN ACT TO ESTABLISH A REMUNERATION AUTHORITY I assent, GEORGE TUPOU V, 23 July 2010. BE IT ENACTED by the King and the Legislative Assembly of Tonga in the Legislature of the Kingdom as follows: _________________________________________________________________________
+> REMUNERATION AUTHORITY ACT AN ACT TO ESTABLISH A REMUNERATION AUTHORITY Commencement [23 July, 2010]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2010-08-18 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2010/2010-0017/RemunerationAuthorityAct2010_1.pdf> |
+| 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2010/2010-0017/RemunerationAuthorityAct_2.pdf> |
 
 | File | Provision |
 | --- | --- |
