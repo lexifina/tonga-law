@@ -1,14 +1,13 @@
 # FIRST SCHEDULE
-CONVENTION ON THE CONFLICTS OF LAWS RELATING TO THE FORM
-OF TESTAMENTARY DISPOSITIONS DONE AT THE HAGUE, ON 5
-OCTOBER 1961
+CONVENTION ON THE CONFLICTS OF LAWS RELATING TO THE FORM OF
+TESTAMENTARY DISPOSITIONS DONE AT THE HAGUE, ON 5 OCTOBER 1961
 Article 1
-A testamentary disposition shall be valid as regards form if its form complies with the internal law:
-(a) of the place where the testator made it, or
-(b) of a nationality possessed by the testator, either at the time when he made the disposition, or the time of his death, or
-(c) of a nationality possessed by the testator had his domicile either at the time when he made the disposition, or at the time of his death, or
-(d) of the place in which the testator had his habitual residence either at the time when he made the disposition, or at the time of his death, or
-(e) so far as immovables are concerned, of the place where they are situated
+A testamentary disposition shall be valid as regards form if its form complies with the internal law -
+(a) of the place where the testator made it;
+(b) of a nationality possessed by the testator, either at the time when he made the disposition, or the time of his death;
+(c) of a nationality possessed by the testator had his domicile either at the time when he made the disposition, or at the time of his death;
+(d) of the place in which the testator had his habitual residence either at the time when he made the disposition, or at the time of his death; or
+(e) so far as immovables are concerned, of the place where they are situated.
 For the purposes of the present Convention, if a national law consists of a non-unified system, the law to be applied shall be determined by the rules in force in that system and, failing any such rules, by the most real connection which the testator had with any one of the various laws within that system.
 The determination of whether or not the testator had his domicile in a particular place shall be governed by the law of that place.
 Article 2
@@ -30,3 +29,4 @@ Article 9
 Each contracting State may reserve the right, in derogation of paragraph (c) of Article 1, to determine in accordance with the lex fori the place where the testator had his domicile.
 Article 10
 Each contracting State may reserve the right not to recognize testamentary dispositions made orally, save in exceptional circumstances, by one of its nationals possessing no other nationality.
+_______________________
