@@ -1,5 +1,4 @@
 # FIRST SCHEDULE
 (Section 4(2))
-(Substituted by Act 20 of 1987)
 LICENCE FEES
-Wholesale Licence $200.00 Bottle Licence $200.00 Publican Licence $400.00 Packet Licence $300.00 Club Licence $300.00 Occasional Licence $ 20.00 Restaurant Licence $175.00 Transfer of Any Licence $ 20.00 Duplicate of Lost Licence $ 10.00
+Wholesale Licence $5,000.00 Retail Bottle Store Licence $2,000.00 Club Licence $3,000.00 Special Events Licence $250.00 Bar Licence $2,000.00 Restaurant Licence $1,250.00 Night Club Licence $3,000.00 Transfer of any Licence $150.00 Duplicate of Lost Licence $100.00 Late Renewal Fee $500.00
