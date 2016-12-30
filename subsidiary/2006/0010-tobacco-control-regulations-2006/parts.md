@@ -1,0 +1,3 @@
+# Parts and headings
+- PART I- TOBACCO CONTROL PRODUCT (before reg-003)
+- PART II- LABELLING OF TOBACCO PRODUCT CONTAINERS (before reg-007)
