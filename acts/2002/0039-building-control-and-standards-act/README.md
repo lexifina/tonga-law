@@ -6,11 +6,12 @@ Attorney General's Office item 2002-0039, subject 08 - General Administration. S
 
 Note in the legislation history table: AN ACT TO CONTROL AND STANDARDISE BUILDING PRACTICE
 
-> BUILDING CONTROL AND STANDARDS ACT 2002 Act 39 of 2002 BUILDING CONTROL AND STANDARDS ACT 2002 Act 39 of 2002 AN ACT TO CONTROL AND STANDARDISE BUILDING PRACTICE I assent, TAUFA'AHAU TUPOU IV, 4th March, 2004 [25th November, 2002] BE IT ENACTED by the. King and Legislative Assembly of Tonga in the Legislature of the Kingdom as follows:
+> BUILDING CONTROL AND STANDARDS ACT AN ACT TO CONTROL AND STANDARDISE BUILDING PRACTICE Commencement [4th March, 2004]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2002-11-25 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2002/2002-0039/BuildingControlandStandardsAct2002_1.pdf> |
+| 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2002/2002-0039/BuildingControlandStandardsAct_2.pdf> |
 
 | File | Provision |
 | --- | --- |
