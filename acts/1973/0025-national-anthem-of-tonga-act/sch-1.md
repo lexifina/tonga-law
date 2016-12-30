@@ -1,5 +1,5 @@
 # SCHEDULE 1
-(Words) 
+(WORDS) 
 'E 'Otua Mafimafi,
 Ko ho mau 'Eiki Koe,
 Ko Koe ko e falala'anga,
