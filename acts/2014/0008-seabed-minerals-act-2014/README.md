@@ -6,11 +6,12 @@ Attorney General's Office item 2014-0008, subject 20 - Land and Minerals. Source
 
 Note in the legislation history table: AN ACT TO PROVIDE FOR THE MANAGEMENT OF THE KINGDOM'S SEABED MINERALS, AND THE REGULATION OF EXPLORATION AND MINING ACTIVITIES WITHIN THE KINGDOM'S JURISDICTION OR UNDER THE KINGDOM'S CONTROL OUTSIDE OF NATIONAL JURISDICTION, IN LINE WITH THE KINGDOM'S RESPONSIBILITIES UNDER INTERNATIONAL LAW
 
-> SEABED MINERALS ACT 2014 Act 10 of 2014 SEABED MINERALS ACT 2014 Act 10 of 2014 AN ACT TO PROVIDE FOR THE MANAGEMENT OF THE KINGDOM'S SEABED MINERALS, AND THE REGULATION OF EXPLORATION AND MINING ACTIVITIES WITHIN THE KINGDOM'S JURISDICTION OR UNDER THE KINGDOM'S CONTROL OUTSIDE OF NATIONAL JURISDICTION, IN LINE WITH THE KINGDOM'S RESPONSIBILITIES UNDER INTERNATIONAL LAW I assent, TUPOU VI, 20 August 2014. BE IT ENACTED by the King and Legislative Assembly of Tonga in the Legislature of the Kingdom as follows-
+> SEABED MINERALS ACT2014 AN ACT TO PROVIDE FOR THE MANAGEMENT OF THE KINGDOM'S SEABED MINERALS, AND THE REGULATION OF EXPLORATION AND MINING ACTIVITIES WITHIN THE KINGDOM'S JURISDICTION OR UNDER THE KINGDOM'S CONTROL OUTSIDE OF NATIONAL JURISDICTION, IN LINE WITH THE KINGDOM'S RESPONSIBILITIES UNDER INTERNATIONAL LAW Commencement [25 August, 2014]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2014-08-25 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2014/2014-0008/SeabedMineralsAct2014_1.pdf> |
+| 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2014/2014-0008/SeabedMineralsAct2014_2.pdf> |
 
 | File | Provision |
 | --- | --- |
@@ -80,7 +81,7 @@ Note in the legislation history table: AN ACT TO PROVIDE FOR THE MANAGEMENT OF T
 | [sec-064.md](sec-064.md) | Section 64. Exclusivity of Licence and Security of Tenure |
 | [sec-065.md](sec-065.md) | Section 65. Right of Retention arising from Exploration Licence |
 | [sec-066.md](sec-066.md) | Section 66. Exploration Licence may require staged relinquishment of Area |
-| [sec-067.md](sec-067.md) | Section 67. Seabed Minerals recovered underExploration Licence |
+| [sec-067.md](sec-067.md) | Section 67. Seabed Minerals recovered under Exploration Licence |
 | [sec-068.md](sec-068.md) | Section 68. Mining Licence gives Licensee rights to the Seabed Minerals recovered |
 | [sec-069.md](sec-069.md) | Section 69. Diligent Mining |
 | [sec-070.md](sec-070.md) | Section 70. Duties and Liability of Licensee |
