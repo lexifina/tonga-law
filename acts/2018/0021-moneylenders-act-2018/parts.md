@@ -1,0 +1,6 @@
+# Parts and headings
+- PART I - PRELIMINARY (before sec-001)
+- PART II - LICENSING OF MONEYLENDERS (before sec-003)
+- PART III - INSPECTIONS (before sec-018)
+- PART IV - CONDUCT OF MONEYLENDING BUSINESS (before sec-019)
+- PART V - MISCELLANEOUS (before sec-026)
