@@ -12,6 +12,7 @@ Note in the legislation history table: AN ACT TO CONTROL ILLICIT DRUGS, CONTROLL
 | --- | --- | --- | --- |
 | 1 | 2003-08-18 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2003/2003-0007/IllicitDrugsControlAct2003_1.pdf> |
 | 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2003/2003-0007/IllicitDrugsControlAct_2.pdf> |
+| 3 | 2020-10-31 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2003/2003-0007/IllicitDrugsControlAct_3.pdf> |
 
 | File | Provision |
 | --- | --- |

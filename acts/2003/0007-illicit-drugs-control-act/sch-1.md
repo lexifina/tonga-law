@@ -25,7 +25,7 @@ Gamma-butyrolactone (GBL)
 Anabolic and androgenic substances
 Growth hormones
 4-bromo 2, 5 dimethoxyamphetamine (Bromo DMA)
-CLASS Bb
+CLASS B
 Cannabis and Cannabis resin
 Cannabis fruit
 Cannabis plant (whether fresh, dried, or otherwise) - that is, any part of any plant of the genus cannabis
