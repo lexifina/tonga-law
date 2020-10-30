@@ -9,6 +9,7 @@ Note in the legislation history table: 2016 Revised Edition This Cabinet Manual 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2017-01-02 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2017/2017-2103/CabinetManualofHisMajestysCabinet_1.pdf> |
+| 2 | 2020-10-31 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2017/2017-2103/CabinetManualofHisMajestysCabinet_2.pdf> |
 
 | File | Provision |
 | --- | --- |
