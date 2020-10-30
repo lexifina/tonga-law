@@ -6,11 +6,12 @@ Attorney General's Office item 2008-0016, subject 03 - Administration of Justice
 
 Note in the legislation history table: AN ACT TO MAKE PROVISIONS WITH RESPECT TO THE JURISDICTION IN ADMIRALTY OF THE SUPREME COURT OF THE KINGDOM OF TONGA BE IT AN ACTED
 
-> ADMIRALTY ACT A BILL FOR AN ACT TO MAKE PROVISIONS WITH RESPECT TO THE JURISDICTION IN ADMIRALTY OF THE SUPREME COURT OF THE KINGDOM OF TONGA BE IT ANACTED Commencement []
+> ADMIRALTY ACT A BILL FOR AN ACT TO MAKE PROVISIONS WITH RESPECT TO THE JURISDICTION IN ADMIRALTY OF THE SUPREME COURT OF THE KINGDOM OF TONGA BE IT ANACTED Commencement [30 June 2009]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2008/2008-0016/AdmiraltyAct_2.pdf> |
+| 3 | 2020-10-31 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2008/2008-0016/AdmiraltyAct_3.pdf> |
 
 | File | Provision |
 | --- | --- |
