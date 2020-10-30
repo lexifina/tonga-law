@@ -1,5 +1,4 @@
 # Parts and headings
-- PART I - PRELIMINARY (before cl-001)
 - PART II - ORGANISATION AND CLASSIFICATION (before cl-008)
 - PART III - STAFFING (before cl-013)
 - PART IV - EMPLOYMENT CONDITIONS (before cl-027)

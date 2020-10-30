@@ -4,12 +4,13 @@ Attorney General's Office item 2010-0024. Source: <https://www.ago.gov.to/cms/le
 
 Note in the legislation history table: GS 34 of 2010 - Made under section 23 of the Public Service Act 2002
 
-> PUBLIC SERVICE POLICY MANNUAL Made under section 23 of the Public Service Act
+> PUBLIC SERVICE POLICY MANUAL Made under section 23 of the Public Service Act
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2010-12-10 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2010/2010-0024/PublicServicePolicy2010_1.pdf> |
 | 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2010/2010-0024/PublicServicePolicy2010_2.pdf> |
+| 3 | 2020-10-31 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2010/2010-0024/PublicServicePolicy2010_3.pdf> |
 
 | File | Provision |
 | --- | --- |
