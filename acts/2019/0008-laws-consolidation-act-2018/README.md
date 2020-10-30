@@ -4,11 +4,12 @@ Tongan title: Lao ki he Fakama'opo'opo 'o e Ngaahi Lao 2018
 
 Attorney General's Office item 2019-0008, subject 02 - Government. Source: <https://www.ago.gov.to/cms/legislation/current-revised-edition/by-title.html>
 
-> LAWS CONSOLIDATION ACT 2018 Act 22 of 2018 LAWS CONSOLIDATION ACT 2018 Act 22 of 2018 AN ACT TO PROVIDE FOR THE PUBLICATION OF A CONSOLIDATED AND REVISED EDITION OF THE LAWS OF TONGA I assent, TUPOU VI, 21February 2019. BE IT ENACTED by the King and Legislative Assembly of Tonga in the Legislature of the Kingdom as follows:
+> LAW CONSOLIDATION ACT AN ACT TO PROVIDE FOR THE PUBLICATION OF A CONSOLIDATED AND REVISED EDITION OF THE LAWS OF TONGA Commencement [4 March 2019]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2019-03-04 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2019/2019-0008/LawsConsolidationAct2018_1.pdf> |
+| 2 | 2020-10-31 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2019/2019-0008/LawsConsolidationAct2018_2.pdf> |
 
 | File | Provision |
 | --- | --- |
