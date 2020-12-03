@@ -6,15 +6,16 @@ Attorney General's Office item 2018-0021, subject 17 - Commerce. Source: <https:
 
 Note in the legislation history table: Assent 21 Jun 2018 Passed by the Legislative Assembly this 8th day of March 2018
 
-> MONEYLENDERS ACT 2018 Act 2 of 2018 MONEYLENDERS ACT 2018 Act 2 of 2018 AN ACT FOR THE REGULATION AND CONTROL OF THE BUSINESS OF MONEYLENDING, THE PROTECTION OF BORROWERS OF THE MONIES LENT IN THE COURSE OF SUCH BUSINESS, AND MATTERS CONNECTED THEREWITH I assent, TUPOU VI, 21 June 2018. BE IT ENACTED by the King and Legislative Assembly of Tonga in the Legislature of the Kingdom as follows:
+> MONEYLENDERS ACT AN ACT FOR THE REGULATION AND CONTROL OF THE BUSINESS OF MONEYLENDING, THE PROTECTION OF BORROWERS OF THE MONIES LENT IN THE COURSE OF SUCH BUSINESS, AND MATTERS CONNECTED THEREWITH Commencement [30 September 2020]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2018-07-10 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2018/2018-0021/MoneylendersAct2018_1.pdf> |
+| 2 | 2020-12-04 | revised-edition-2020 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2018/2018-0021/MoneylendersAct2018_2.pdf> |
 
 | File | Provision |
 | --- | --- |
-| [sec-001.md](sec-001.md) | Section 1. Short Title and Commencement |
+| [sec-001.md](sec-001.md) | Section 1. Short Title and commencement |
 | [sec-002.md](sec-002.md) | Section 2. Interpretation |
 | [sec-003.md](sec-003.md) | Section 3. Moneylenders to be licensed |
 | [sec-004.md](sec-004.md) | Section 4. Application for licence |
