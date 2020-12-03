@@ -10,6 +10,7 @@ Note in the legislation history table: GS 3B of 1990 - Made under section 11 of 
 | --- | --- | --- | --- |
 | 1 | 1990-03-28 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/1990/1990-0301/SupremeCourtAllowancestoWitnessesRegulations1990_1.pdf> |
 | 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/1990/1990-0301/SupremeCourtAllowancestoWitnessesRegulations1990_2.pdf> |
+| 3 | 2020-12-04 | revised-edition-2020 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/1990/1990-0301/SupremeCourtAllowancestoWitnessesRegulations1990_3.pdf> |
 
 | File | Provision |
 | --- | --- |
