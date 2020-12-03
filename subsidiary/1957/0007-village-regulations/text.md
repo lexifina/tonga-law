@@ -52,11 +52,11 @@ PLANTING ORDER TO BE ADOPTED BY THE NIUAFO'OU PEOPLE AT 'EUA
 COMMENCING FROM 1959
 A. Useful trees, one planting -
 1. 5 Breadfruit trees; 2. 2 Mango trees;
-3. 2 Chestnut trees; 4. 2 Orange trees;
+3. 2 Chestnut trees;
+4. 2 Orange trees;
 5. 5 Reeds;
 To be inspected on the 15th of September 1959; can be planted either on town or tax allotment.
-B. Cash crops -
-1. 5 Kava plants each month commencing from January, 1959;
+B. Cash crops - 1. 5 Kava plants each month commencing from January, 1959;
 2. 10 plants each of the following pandanus family: Paongo, Tofua, Tutu'ila.
 C. Food crops-
 1. 50 yam hills;
@@ -73,7 +73,7 @@ To be planted at a distance of 6 feet by 6 feet by 5 feet and to be inspected on
 to
 ENDNOTES
 1 GS 29/1958, 93/1959, 94/1959, 94/1957, 95/1959
-Amending Gazettes
+Amending Gazettes after 1988
 Gazette Supplement No. Commencement
 G.S 8B/2000 24 August 2000
 G.S 8/2009 6th July 2009
