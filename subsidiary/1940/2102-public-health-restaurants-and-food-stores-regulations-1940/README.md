@@ -9,6 +9,7 @@ Note in the legislation history table: 2020 Revised Edition
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/1940/1940-2102/PublicHealthRestaurantsandFoodStoresRegulations1940_1.pdf> |
+| 2 | 2020-12-04 | revised-edition-2020 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/1940/1940-2102/PublicHealthRestaurantsandFoodStoresRegulations1940_2.pdf> |
 
 | File | Provision |
 | --- | --- |
