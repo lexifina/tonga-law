@@ -6,12 +6,13 @@ Attorney General's Office item 2012-0025, subject 17 - Commerce. Source: <https:
 
 Note in the legislation history table: AN ACT TO PROVIDE FOR THE ESTABLISHMENT AND ADMINISTRATION OF THE TONGA TOURISM AUTHORITY AND TO PROVIDE FOR MATTERS RELATING TO THE DEVELOPMENT OF TOURISM IN THE KINGDOM
 
-> TONGA TOURISM AUTHORITY ACT AN ACT TO PROVIDE FOR THE ESTABLISHMENT AND ADMINISTRATION OF THE TONGA TOURISM AUTHORITY AND TO PROVIDE FOR MATTERS RELATING TO THE DEVELOPMENT OF TOURISM IN THE KINGDOM Commencement [21 January 2013]
+> TONGA TOURISM AUTHORITY ACT Arrangement of Sections Section 1Short title... 5 2Interpretation ... 5 3Objectives ... 8 4Guiding principles ... 8 5Application of other laws ... 9 6Establishment of the Tonga Tourism Authority ... 10 7Assets ... 10 8Board of Directors ... 10 9Appointment of Directors ... 11 10Board meetings and quorum ... 12 11General Manager ... 12 12Support staff ... 13 13Committees ... 13 14Delegation of powers ... 13 15Powers of the Minister ... 14 16Functions of the Authority ... 15 17Powers of the Authority ... 16 TONGA TOURISM AUTHORITY ACT AN ACT TO PROVIDE FOR THE ESTABLISHMENT AND ADMINISTRATION OF THE TONGA TOURISM AUTHORITY AND TO PROVIDE FOR MATTERS RELATING TO THE DEVELOPMENT OF TOURISM IN THE KINGDOM Commencement [21 January 2013]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2013-01-21 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2012/2012-0025/TongaTourismAuthorityAct2012_1.pdf> |
 | 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2012/2012-0025/TongaTourismAuthorityAct_2.pdf> |
+| 3 | 2020-12-04 | revised-edition-2020 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2012/2012-0025/TongaTourismAuthorityAct_3.pdf> |
 
 | File | Provision |
 | --- | --- |
