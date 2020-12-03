@@ -4,11 +4,12 @@ Attorney General's Office item 2019-0034. Source: <https://www.ago.gov.to/cms/le
 
 Note in the legislation history table: Gazetted 15 May 2019 Gazette Supplement Extraordinary No.9 [2019]
 
-> TONGA POLICE SERVICE MEDALS REGULATIONS 2019 TONGA POLICE SERVICE MEDALS REGULATIONS 2019 TONGA POLICE ACT 2010 IN EXERCISE of the powers conferred by section 180 of the Tonga Police Act 2010, the Minister responsible for Police with the consent of the Cabinet, makes the following Regulations-
+> TONGA POLICE SERVICE MEDALS REGULATIONS Made under section 180 of the Tonga Police Act Commencement [15th May 2019]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2019-05-15 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2019/2019-0034/TongaPoliceServiceMedalsRegulations2019_1.pdf> |
+| 2 | 2020-12-04 | revised-edition-2020 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2019/2019-0034/TongaPoliceServiceMedalsRegulations2019_2.pdf> |
 
 | File | Provision |
 | --- | --- |
