@@ -9,6 +9,7 @@ Note in the legislation history table: Made by the Queen in Council on 27th Marc
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/4602/4602-0004/LandRemovalofSandRegulations_2.pdf> |
+| 3 | 2020-12-04 | revised-edition-2020 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/4602/4602-0004/LandRemovalofSandRegulations_3.pdf> |
 
 | File | Provision |
 | --- | --- |
