@@ -1,0 +1,3 @@
+# Rule 11. Pro rata reduction of fixed amount in the first year
+(1) Where a network operator obtains a licence after the first day of a financial year, the fixed amount payable by the network operator under section 36 of the Act shall be reduced pro rata by the number of days the network operator did not hold a licence for that financial year.
+(2) Where a service provider is registered after the first day of a financial year, the fixed amount payable by the service provider under section 43 of the Act shall be reduced pro rata by the number of days the service provider was not registered for that financial year.
