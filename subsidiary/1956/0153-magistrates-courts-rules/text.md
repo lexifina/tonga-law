@@ -1,9 +1,10 @@
-Chapter 07.36.2
-2016 Revised Edition
+Chapter 3.12.02
+2020 Revised Edition
 MAGISTRATE'S COURT RULES
 MAGISTRATE'S COURT RULES
 Made under section 6 of the Magistrate's Courts Act by the Judge of the
 Supreme Court on 30th August, 19561
+Commencement [30th August, 1956]
 1. These Rules may be cited as the Magistrate's Courts Rules.
 2. Sittings of the Court at Nuku'alofa (Tongatapu) Lifuka (Ha'apai) Neiafu (Vava'u) Angaha (Niuafo'ou) and Hihifo (Niuatoputapu) may be held at the hour of 10.00 a.m. on every week day not being a public holiday or a Saturday.
 3. In each of the above mentioned districts civil summonses shall be made returnable on Monday of any week and criminal summonses on any other available day of the week.
