@@ -12,6 +12,7 @@ Note in the legislation history table: AN ACT TO INCORPORATE AND CONFER POWERS U
 | --- | --- | --- | --- |
 | 1 | 1989-10-24 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/1989/1989-0024/TongaSportsCouncilAct1989_1.pdf> |
 | 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/1989/1989-0024/TongaSportsCouncilAct_2.pdf> |
+| 3 | 2020-12-04 | revised-edition-2020 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/1989/1989-0024/TongaSportsCouncilAct_3.pdf> |
 
 | File | Provision |
 | --- | --- |
