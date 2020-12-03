@@ -12,6 +12,7 @@ Note in the legislation history table: AN ACT TO ESTABLISH THE TONGA DEVELOPMENT
 | --- | --- | --- | --- |
 | 1 | 2014-08-25 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2014/2014-0009/TongaDevelopmentBankAct2014_1.pdf> |
 | 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2014/2014-0009/TongaDevelopmentBankAct_2.pdf> |
+| 3 | 2020-12-04 | revised-edition-2020 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2014/2014-0009/TongaDevelopmentBankAct_3.pdf> |
 
 | File | Provision |
 | --- | --- |
