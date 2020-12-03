@@ -2,11 +2,12 @@
 
 Attorney General's Office item 1998-2101. Source: <https://www.ago.gov.to/cms/legislation/current-revised-edition/by-title.html>
 
-> INDUSTRIAL PROPERTY REGULATIONS 2016 Revised Edition INDUSTRIAL PROPERTY ACT 1994 IN EXERCISE of the powers conferred by section 44 of the Industrial property Act 1994 the Minister of Labour, Commerce and Industries with the consent of Cabinet has made the following regulations -
+> INDUSTRIAL PROPERTY REGULATIONS Made under section 44 of the Industrial property Act Commencement [8 October 1998]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/1998/1998-2101/IndustrialPropertyRegulations_2.pdf> |
+| 1 | 2020-12-04 | revised-edition-2020 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/1998/1998-2101/IndustrialPropertyRegulations_1.pdf> |
 
 | File | Provision |
 | --- | --- |
