@@ -6,11 +6,12 @@ Attorney General's Office item 2017-0008, subject 01 - Basic Laws. Source: <http
 
 Note in the legislation history table: Act 1 of 2017
 
-> METEOROLOGY ACT 2017 Act 1 of 2017 METEOROLOGY ACT 2017 Act 1 of 2017 AN ACT TO ESTABLISH THE TONGA METEOROLOGICAL SERVICE AND TO PROVIDE FOR OTHER MATTERS CONNECTED AND INCIDENTAL THERETO I assent, TUPOU VI, 30 March 2017. BE IT ENACTED by the King and Legislative Assembly of Tonga in the Legislature of the Kingdom as follows:
+> METEOROLOGY ACT AN ACT TO ESTABLISH THE TONGA METEOROLOGICAL SERVICE AND TO PROVIDE FOR OTHER MATTERS CONNECTED AND INCIDENTAL THERETO Commencement [4 April 2017]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2017-04-04 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2017/2017-0008/MeteorologyAct2017_1.pdf> |
+| 2 | 2020-12-04 | revised-edition-2020 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2017/2017-0008/MeteorologyAct2017_2.pdf> |
 
 | File | Provision |
 | --- | --- |
