@@ -4,11 +4,12 @@ Attorney General's Office item 2010-2110. Source: <https://www.ago.gov.to/cms/le
 
 Note in the legislation history table: Gazetted on 26 January 2010 2016 Revised Edition
 
-> FISHERIES (LIMU TANGA'U) REGULATIONS FISHERIES MANAGEMENT ACT 2002 The Minister, in exercise of the powers conferred by section 101 of the Fisheries Management Act 2002, has made the following Regulations - Commencement [26 January 2010]
+> FISHERIES (LIMU TANGA'U) REGULATIONS Made under section 101 of the Fisheries Management Act Commencement [26 January 2010]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2010/2010-2110/FisheriesLimuTangauRegulations_1.pdf> |
+| 2 | 2020-12-04 | revised-edition-2020 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2010/2010-2110/FisheriesLimuTangauRegulations_2.pdf> |
 
 | File | Provision |
 | --- | --- |
