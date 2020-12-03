@@ -9,6 +9,7 @@ Note in the legislation history table: Made under section 44 of the Public Finan
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/0432/0432-0007/PublicProcurementRegulations_2.pdf> |
+| 3 | 2020-12-04 | revised-edition-2020 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/0432/0432-0007/PublicProcurementRegulations_3.pdf> |
 
 | File | Provision |
 | --- | --- |
