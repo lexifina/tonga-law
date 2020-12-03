@@ -4,11 +4,12 @@ Attorney General's Office item 2011-2102. Source: <https://www.ago.gov.to/cms/le
 
 Note in the legislation history table: 2016 Revised Edition
 
-> CENSUS REGULATIONS 2011 Made under section 8 of the Statistics Act Commencement [20 October 2011]
+> CENSUS REGULATIONS Made under section 8 of the Statistics Act Commencement [20 October 2011]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2011/2011-2102/CensusRegulations_1.pdf> |
+| 2 | 2020-12-04 | revised-edition-2020 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2011/2011-2102/CensusRegulations_2.pdf> |
 
 | File | Provision |
 | --- | --- |
