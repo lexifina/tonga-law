@@ -6,12 +6,13 @@ Attorney General's Office item 2012-0007, subject 20 - Land and Minerals. Source
 
 Note in the legislation history table: AN ACT TO PROVIDE A FRAMEWORK FOR PLANNING THE USE, DEVELOPMENT, MANAGEMENT AND PROTECTION OF LAND IN THE KINGDOM IN THE PUBLIC INTEREST AND FOR RELATED PURPOSES
 
-> NATIONAL SPATIAL PLANNING AND MANAGEMENT ACT 2012 Act No. 7 of 2012 NATIONAL SPATIAL PLANNING AND MANAGEMENT ACT 2012 Act No. 7 of 2012 AN ACT TO PROVIDE A FRAMEWORK FOR PLANNING THE USE, DEVELOPMENT, MANAGEMENT AND PROTECTION OF LAND IN THE KINGDOM IN THE PUBLIC INTEREST AND FOR RELATED PURPOSES I assent, GEORGE TUPOU VI, 17 September 2012. BE IT ENACTED by the King and the Legislative Assembly of Tonga in the Legislature of the Kingdom as follows:
+> NATIONAL SPATIAL PLANNING AND MANAGEMENT ACT 2020 Revised Edition AN ACT TO PROVIDE A FRAMEWORK FOR PLANNING THE USE, DEVELOPMENT, MANAGEMENT AND PROTECTION OF LAND IN THE KINGDOM IN THE PUBLIC INTEREST AND FOR RELATED PURPOSES BE IT ENACTED by the King and Legislative Assembly of Tonga in the Legislature of the Kingdom as follows: Commencement [various dates]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2012/2012-0007/NationalSpatialPlanningandManagementAct2012_2.pdf> |
 | 1 | 2017-06-30 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2012/2012-0007/NationalSpatialPlanningandManagementAct2012_1.pdf> |
+| 3 | 2020-12-04 | revised-edition-2020 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2012/2012-0007/NationalSpatialPlanningandManagementAct2012_3.pdf> |
 
 | File | Provision |
 | --- | --- |
