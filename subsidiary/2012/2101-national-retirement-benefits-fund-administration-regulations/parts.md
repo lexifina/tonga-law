@@ -1,0 +1,5 @@
+# Parts and headings
+- PART 1 - CONTRIBUTIONS (before reg-003)
+- PART 2 - REGISTRATION OF EMPLOYERS AND EMPLOYEES (before reg-012)
+- PART 3 -LEAVING SERVICE BENEFITS (before reg-022)
+- PART 4 - MISCELLANEOUS (before reg-034)
