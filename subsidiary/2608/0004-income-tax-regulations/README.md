@@ -4,11 +4,12 @@ Attorney General's Office item 2608-0004. Source: <https://www.ago.gov.to/cms/le
 
 Note in the legislation history table: In exercise of the powers conferred by section 93 of the Income Tax Act 2007, the Chief Commissioner of Revenue, with the consent of Cabinet, made the following Regulations
 
-> INCOME TAX REGULATIONS INCOME TAX ACT 2007 In exercise of the powers conferred by section 93 of the Income Tax Act 2007, the Chief Commissioner of Revenue, with the consent of Cabinet, made the following Regulations- Commencement [1 February 2008]
+> INCOME TAX REGULATIONS In exercise of the powers conferred by section 93 of the Income Tax Act, the Chief Commissioner of Revenue, with the consent of Cabinet, made the following Regulations- Commencement [1st February 2008]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2608/2608-0004/IncomeTaxRegulations_2.pdf> |
+| 3 | 2020-12-04 | revised-edition-2020 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2608/2608-0004/IncomeTaxRegulations_3.pdf> |
 
 | File | Provision |
 | --- | --- |
