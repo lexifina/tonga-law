@@ -4,12 +4,13 @@ Tongan title: Lao ki he Ma‘u‘anga Ivi Fakafo‘ou
 
 Attorney General's Office item 2008-0010, subject 14 - Government Services. Source: <https://www.ago.gov.to/cms/legislation/current-revised-edition/by-title.html>
 
-> RENEWABLE ENERGY ACT Commencement [9 October, 2008]
+> RENEWABLE ENERGY ACT Commencement [9th October, 2008]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2009-06-02 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2008/2008-0010/RenewableEnergyAct2008_1.pdf> |
 | 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2008/2008-0010/RenewableEnergyAct_2.pdf> |
+| 3 | 2020-12-04 | revised-edition-2020 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2008/2008-0010/RenewableEnergyAct_3.pdf> |
 
 | File | Provision |
 | --- | --- |
