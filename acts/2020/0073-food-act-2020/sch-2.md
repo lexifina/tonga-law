@@ -87,4 +87,4 @@ You shall not, under any circumstance, be permitted to offer the above-named pro
 The above-named consignment must be re-exported to: …………………………………………………………………………………… …………………………………………………………………………by …………………………………… (specify date).
 If you do not comply with this Order, the Authority will re-export the above-named goods on your behalf, and you will be liable for the total costs related to the re-export.
 Dated this ………. day of ……………………..……….., 20……
-………………………………………………………….. National Food Authority
+………………………………………………………….. National Food Authority 1 Act 3 of 2020 2 GE.156/2020 dated 16 November 2020

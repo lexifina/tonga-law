@@ -6,11 +6,12 @@ Attorney General's Office item 2020-0073, subject 19 - Agriculture. Source: <htt
 
 Note in the legislation history table: Gazetted 16 Nov 2020 Act 3 of 2020
 
-> FOOD ACT 2020 Act 3 of 2020 FOOD ACT 2020 Act 3 of 2020 AN ACT TO REGULATE THE MANUFACTURE, SALE, IMPORT AND EXPORT OF FOOD FOR COMMERCIAL PURPOSES, TO GUARANTEE FOOD SAFETY AND FITNESS FOR HUMAN CONSUMPTION, TO PROMOTE FAIR TRADE PRACTICES IN FOOD AND TO PROVIDE FOR RELATED MATTERS I assent, TUPOU VI, 29October 2020. BE IT ENACTED by the King and Legislative Assembly of Tonga in the Legislature of the Kingdom as follows:
+> FOOD ACT AN ACT TO REGULATE THE MANUFACTURE, SALE, IMPORT AND EXPORT OF FOOD FOR COMMERCIAL PURPOSES, TO GUARANTEE FOOD SAFETY AND FITNESS FOR HUMAN CONSUMPTION, TO PROMOTE FAIR TRADE PRACTICES IN FOOD AND TO PROVIDE FOR RELATED MATTERS Commencement [16 November 2020]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2020-11-16 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2020/2020-0073/FoodAct2020_1.pdf> |
+| 2 | 2020-12-04 | revised-edition-2020 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2020/2020-0073/FoodAct2020_2.pdf> |
 
 | File | Provision |
 | --- | --- |
