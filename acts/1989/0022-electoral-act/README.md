@@ -12,6 +12,7 @@ Note in the legislation history table: AN ACT TO REGULATE ELECTIONS OF REPRESENT
 | --- | --- | --- | --- |
 | 1 | 1989-10-24 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/1989/1989-0022/ElectoralAct1989_1.pdf> |
 | 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/1989/1989-0022/ElectoralAct_2.pdf> |
+| 3 | 2020-12-04 | revised-edition-2020 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/1989/1989-0022/ElectoralAct_3.pdf> |
 
 | File | Provision |
 | --- | --- |
