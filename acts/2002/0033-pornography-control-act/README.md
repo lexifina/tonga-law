@@ -6,15 +6,16 @@ Attorney General's Office item 2002-0033, subject 04 - Crime. Source: <https://w
 
 Note in the legislation history table: AN ACT TO CONTROL THE IMPORT, SALE AND PRODUCTION OF PORNOGRAPHIC MATERIAL
 
-> PORNOGRAPHY CONTROL ACT 2002 Act 33 of 2002 PORNOGRAPHY CONTROL ACT 2002 Act 33 of 2002 AN ACT TO CONTROL THE IMPORT, SALE AND PRODUCTION OF PORNOGRAPHIC MATERIAL I assent, TAUFA'AHAU TUPOU IV, 4th March, 2004 [14th November, 2002] BE IT ENACTED by the King and Legislative Assembly of Tonga in the Legislature of the Kingdom as follows:
+> PORNOGRAPHY CONTROL ACT AN ACT TO CONTROL THE IMPORT, SALE AND PRODUCTION OF PORNOGRAPHIC MATERIAL Commencement [30th June 2004]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2002-11-14 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2002/2002-0033/PornographyControlAct2002_1.pdf> |
+| 3 | 2020-12-04 | revised-edition-2020 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2002/2002-0033/PornographyControlAct_3.pdf> |
 
 | File | Provision |
 | --- | --- |
-| [sec-001.md](sec-001.md) | Section 1. Short title and commencement |
+| [sec-001.md](sec-001.md) | Section 1. Short Title |
 | [sec-002.md](sec-002.md) | Section 2. Interpretation |
 | [sec-003.md](sec-003.md) | Section 3. Minister to administer Act |
 | [sec-004.md](sec-004.md) | Section 4. Production of pornographic material prohibited |
