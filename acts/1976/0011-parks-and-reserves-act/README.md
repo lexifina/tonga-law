@@ -12,6 +12,7 @@ Note in the legislation history table: AN ACT TO PROVIDE FOR THE ESTABLISHMENT O
 | --- | --- | --- | --- |
 | 1 | 1988-12-31 | revised-edition-1988 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/1976/1976-0011/ParksandReservesAct_1.pdf> |
 | 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/1976/1976-0011/ParksandReservesAct_2.pdf> |
+| 3 | 2020-12-04 | revised-edition-2020 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/1976/1976-0011/ParksandReservesAct_3.pdf> |
 
 | File | Provision |
 | --- | --- |
