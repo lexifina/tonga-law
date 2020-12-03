@@ -1,12 +1,11 @@
-Chapter 46.02.5
-2016 Revised Edition
+Chapter 20.01.05
+2020 Revised Edition
 LAND (TIMBER) REGULATIONS
 LAND (TIMBER) REGULATIONS
 Made by His Majesty in Council 1
 1. These Regulations may be cited as the Land (Timber) Regulations.2
 2.
-(1) The Minister may issue to a person a permit to cut or remove timber from any Crown land.
-(2) A person who does not hold a current permit issued under these regulations shall not cut or remove timber from any Crown land.
+(1) The Minister may issue to a person a permit to cut or remove timber from any Crown land. (2) A person who does not hold a current permit issued under these regulations shall not cut or remove timber from any Crown land.
 3. A person who cuts or removes any timber from any Crown land shall, in respect of the timber so cut or removed, pay the following royalties to the Minister -
 $
 For the first 12 feet in length of timber 12 inches in diameter 2.50
