@@ -10,6 +10,7 @@ Note in the legislation history table: Made by Her Majesty in Council G.51/56
 | --- | --- | --- | --- |
 | 1 | 1988-12-31 | revised-edition-1988 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/1956/1956-0051/MedicalServicesDetainedPatientsRegulations_1.pdf> |
 | 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/1956/1956-0051/MedicalServicesDetainedPatientsRegulations_2.pdf> |
+| 3 | 2020-12-04 | revised-edition-2020 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/1956/1956-0051/MedicalServicesDetainedPatientsRegulations_3.pdf> |
 
 | File | Provision |
 | --- | --- |
