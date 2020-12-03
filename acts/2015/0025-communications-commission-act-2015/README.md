@@ -6,11 +6,12 @@ Attorney General's Office item 2015-0025, subject 15 - Communications. Source: <
 
 Note in the legislation history table: An Act to establish the Communications Commission.
 
-> COMMUNICATIONS COMMISSION ACT 2015 Act 12 of 2015 COMMUNICATIONS COMMISSION ACT 2015 Act 12 of 2015 AN ACT TO ESTABLISH THE COMMUNICATIONS COMMISSION I assent, TUPOU VI, 18 February 2016. BE IT ENACTED by the King and Legislative Assembly of Tonga in the Legislature of the Kingdom as follows:
+> COMMUNICATIONS COMMISSION ACT AN ACT TO ESTABLISH THE COMMUNICATIONS COMMISSION Commencement [Date]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2016-02-29 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2015/2015-0025/CommunicationsCommissionAct2015_1.pdf> |
+| 2 | 2020-12-04 | revised-edition-2020 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2015/2015-0025/CommunicationsCommissionAct2015_2.pdf> |
 
 | File | Provision |
 | --- | --- |
