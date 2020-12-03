@@ -8,7 +8,7 @@ PART 1: GOVERNMENT MINISTRIES IN THE PUBLIC SERVICE
 5. Ministry of Education and Training
 6. Ministry of Health;
 7. Ministry of Finance and National Planning:
-8. Ministry of Commerce, Trade, Innovation and Labour;
+8. Ministry of Trade and Economic Development;
 9. Ministry of Internal Affairs;
 10. Ministry of Public Enterprises;
 11. Ministry of Justice;

@@ -21,4 +21,6 @@
 19. Employees of the Legislative Assembly appointed under the Legislative Assembly Act.
 20 Anti-Corruption Commissioner appointed under the Anti-Corruption Commissioner Act;
 21 Employees of the Office of the Anti-Corruption Commissioner;
-22 Employees of the Office of the Ombudsman.
+22 Employees of the Office of the Ombudsman;
+23 The Private Secretary to His Majesty the King.
+24 Secretary of Foreign Affairs

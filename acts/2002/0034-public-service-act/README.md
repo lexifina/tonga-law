@@ -12,6 +12,7 @@ Note in the legislation history table: AN ACT TO REFORM THE LAW RELATING TO THE 
 | --- | --- | --- | --- |
 | 1 | 2002-11-20 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2002/2002-0034/PublicServiceAct2002_1.pdf> |
 | 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2002/2002-0034/PublicServiceAct_2.pdf> |
+| 3 | 2020-12-04 | revised-edition-2020 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2002/2002-0034/PublicServiceAct_3.pdf> |
 
 | File | Provision |
 | --- | --- |
