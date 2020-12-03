@@ -6,12 +6,13 @@ Attorney General's Office item 2002-0009, subject 17 - Commerce. Source: <https:
 
 Note in the legislation history table: AN ACT TO REPLACE THE REGISTRATION OF BUSINESS NAMES ACT 2002
 
-> REGISTRATION OF BUSINESS NAMES ACT AN ACT TO REPLACE THE REGISTRATION OF BUSINESS NAMES ACT 2002 Commencement [Not yet commenced]
+> REGISTRATION OF BUSINESS NAMES ACT AN ACT TO REPLACE THE REGISTRATION OF BUSINESS NAMES ACT 2002 Commencement [11 ó Novema, 2013]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2002-07-22 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2002/2002-0009/RegistrationofBusinessNamesAct2002_1.pdf> |
 | 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2002/2002-0009/RegistrationofBusinessNamesAct_2.pdf> |
+| 3 | 2020-12-04 | revised-edition-2020 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2002/2002-0009/RegistrationofBusinessNamesAct_3.pdf> |
 
 | File | Provision |
 | --- | --- |
