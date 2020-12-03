@@ -10,6 +10,7 @@ Note in the legislation history table: Made by Her Majesty in Council on 8th Mar
 | --- | --- | --- | --- |
 | 1 | 1988-12-31 | revised-edition-1988 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/1929/1929-0037/LandOccupationbyAliensRegulations_1.pdf> |
 | 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/1929/1929-0037/LandOccupationbyAliensRegulations_2.pdf> |
+| 3 | 2020-12-04 | revised-edition-2020 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/1929/1929-0037/LandOccupationbyAliensRegulations_3.pdf> |
 
 | File | Provision |
 | --- | --- |
