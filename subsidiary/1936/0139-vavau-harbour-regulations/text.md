@@ -1,5 +1,5 @@
-Chapter 48.08.3
-2016 Revised Edition
+Chapter 22.04.03
+2020 Revised Edition
 VAVA'U HARBOUR REGULATIONS
 VAVA'U HARBOUR REGULATIONS
 Made under the Harbours Act1
