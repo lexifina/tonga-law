@@ -4,11 +4,12 @@ Attorney General's Office item 2008-2105. Source: <https://www.ago.gov.to/cms/le
 
 Note in the legislation history table: Gazette 24/2008 2016 Revised Edition
 
-> FISHERIES MANAGEMENT (EXPORT AND PROCESSING) REGULATIONS Revised Edition FISHERIES MANAGEMENT ACT 2002 In exercise of the powers contained in section 101 of the Fisheries Management Act 2002, the Minister makes the following Regulations - Commencement [6th June 2008]
+> FISHERIES MANAGEMENT (PROCESSING AND EXPORT) REGULATIONS FISHERIES MANAGEMENT ACT 2002 In exercise of the powers contained in section 101 of the Fisheries Management Act 2002, the Minister makes the following Regulations - Commencement [6th June 2008]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2008-06-06 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2008/2008-2105/FisheriesManagementProcessingandExportRegulations_1.pdf> |
+| 2 | 2020-12-04 | revised-edition-2020 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2008/2008-2105/FisheriesManagementProcessingandExportRegulations_2.pdf> |
 
 | File | Provision |
 | --- | --- |
