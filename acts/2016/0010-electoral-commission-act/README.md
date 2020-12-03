@@ -11,6 +11,7 @@ Note in the legislation history table: AN ACT TO ESTABLISH AN ELECTORAL COMMISSI
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2016/2016-0010/ElectoralCommissionAct_2.pdf> |
+| 3 | 2020-12-04 | revised-edition-2020 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2016/2016-0010/ElectoralCommissionAct_3.pdf> |
 
 | File | Provision |
 | --- | --- |
