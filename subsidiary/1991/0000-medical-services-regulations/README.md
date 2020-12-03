@@ -10,6 +10,7 @@ Note in the legislation history table: Made by His Majesty in Council SECTION 11
 | --- | --- | --- | --- |
 | 1 | 1991-01-01 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/1991/1991-0000/MedicalServicesRegulations_1.pdf> |
 | 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/1991/1991-0000/MedicalServicesRegulations_2.pdf> |
+| 3 | 2020-12-04 | revised-edition-2020 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/1991/1991-0000/MedicalServicesRegulations_3.pdf> |
 
 | File | Provision |
 | --- | --- |
