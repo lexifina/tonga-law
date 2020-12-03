@@ -65,7 +65,9 @@ Permanent or Temporary road notices, road signs, speed reduction road devices, s
 500 (first offence) Driver emitting non-essential lights (first 37 1,000 (for each offence) subsequent offence)
 38 Driving while holding a mobile phone 500
 39 Failure to wear adult seatbelts 500
-$35 plus $3 for every Traveling above the maximum speed limit - 70 kilometre per hour kilometre per hour speed zone exceeded over the maximum speed limit 40 $25 plus $2 for every kilometre per hour All other speed zones exceeded over the maximum speed limit 42(1) Disqualified driver continuing driving 200
+$35 plus $3 for every Traveling above the maximum speed limit - 70 kilometre per hour kilometre per hour speed zone exceeded over the maximum speed limit 40
+$25 plus $2 for every All other speed zones kilometre per hour exceeded over the maximum speed limit
+42(1) Disqualified driver continuing driving 200
 43 Liquor in vehicles 200
 45 Failure to obey police direction 200
 47 Failure to report accident 200
