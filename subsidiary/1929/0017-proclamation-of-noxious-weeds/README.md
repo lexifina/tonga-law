@@ -10,6 +10,7 @@ Note in the legislation history table: (1) On 20th August, 1926 R.R. 17/29 Name 
 | --- | --- | --- | --- |
 | 1 | 1988-12-31 | revised-edition-1988 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/1929/1929-0017/ProclamationofNoxiousWeeds_1.pdf> |
 | 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/1929/1929-0017/ProclamationofNoxiousWeeds_2.pdf> |
+| 3 | 2020-12-04 | revised-edition-2020 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/1929/1929-0017/ProclamationofNoxiousWeeds_3.pdf> |
 
 | File | Provision |
 | --- | --- |

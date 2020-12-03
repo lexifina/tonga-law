@@ -1,5 +1,5 @@
-Chapter 44.08.1
-2016 Revised Edition
+Chapter 19.05.01
+2020 Revised Edition
 PROCLAMATION OF NOXIOUS WEEDS
 PROCLAMATION OF NOXIOUS WEEDS
 Commencement[26th August 1926]
