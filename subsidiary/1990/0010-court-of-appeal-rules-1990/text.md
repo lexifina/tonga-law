@@ -1,31 +1,30 @@
-Chapter 07.15.1
-2016 Revised Edition
+Chapter 3.04.01
+2020 Revised Edition
 COURT OF APPEAL RULES
 COURT OF APPEAL RULES
 Arrangement of Rules
 Order
-ORDER 1 : CITATION 7 ORDER 2 : APPLICATION 7 Rule 1. Application of Rules ... 7 Rule 2. Application of English rules ... 7
-ORDER 3 : INTERPRETATION 8 Rule 1. Application of Interpretation Act ... 8 Rule 2. Interpretation ... 8
-ORDER 4 : TIME 8 Rule 1. Extension or abridgment of time ... 8 Rule 2. Time when Court is closed ... 8
-CIVIL AND LAND JURISDICTION 9 ORDER 5 : NOTICES 9 Rule 1. Leave to appeal ... 9 Rule 2. Notice of appeal ... 9 Rule 3. Respondent's notice ... 9 Rule 4. Supplementary notices ... 10
-ORDER 6 : SERVICE OF DOCUMENTS 10 Rule 1. Who must be served ... 10 Rule 2. Documents to be served personally ... 10 Rule 3. Service by or on Lawyer ... 10 Rule 4. Service by or on party in person ... 11
-Rule 5. Substituted and dispensing with service ... 11 Rule 6. Proof of service ... 11
-ORDER 7 : APPLICATIONS 12 Rule 1. Ex parte applications ... 12 Rule 2. Other applications ... 12 Rule 3. Renewal of applications ... 12
-ORDER 8 : DETERMINATION OF APPEALS 12 Rule 1. General powers of the Court ... 12 Rule 2. Transcripts... 13 Rule 3. Determination of appeals on written submissions ... 13 Rule 4. Determination of appeals on oral hearing ... 15
-ORDER 9 : EFFECT OF APPEAL 15 Rule 1. Effect of appeal ... 15
-CRIMINAL JURISDICTION 16 ORDER 10 : COMMENCEMENT OF APPEAL 16 Rule 1. Leave to appeal... 16 Rule 2. Notice of appeal ... 16 Rule 3. Action by Registrar ... 16
-ORDER 11 : DETERMINATION OF APPEALS 17 Rule 1. General powers of the Court ... 17 Rule 2. Determination of appeals without a hearing ... 17 Rule 3. Determination of appeals on oral hearing ... 18
-FORMS 19
-NOTICE OF APPEAL - CIVIL/LAND 19
-NOTICE OF APPEAL 19
-NOTICE OF APPLICATION 20
-NOTICE OF ORDER OF SINGLE JUDGE 21
-CONSENT TO DETERMINATION OF APPEAL ON WRITTEN SUBMISSIONS 22
-NOTICE OF APPEAL - CRIMINAL 23
-NOTICE OF APPEAL 23
-NOTICE OF LORD CHIEF JUSTICE'S DIRECTION 24
-ENDNOTES 25
-Court of Appeal Rules CAP. 07.15.1
+ORDER 1 : CITATION 5 ORDER 2 : APPLICATION 5 Rule 1. Application of Rules ... 5 Rule 2. Application of English rules ... 5
+ORDER 3 : INTERPRETATION 6 Rule 1. Application of Interpretation Act ... 6 Rule 2. Interpretation ... 6
+ORDER 4 : TIME 6 Rule 1. Extension or abridgment of time ... 6 Rule 2. Time when Court is closed ... 6
+CIVIL AND LAND JURISDICTION 7 ORDER 5 : NOTICES 7 Rule 1. Leave to appeal ... 7 Rule 2. Notice of appeal ... 7 Rule 3. Respondent's notice ... 7 Rule 4. Supplementary notices ... 8
+ORDER 6 : SERVICE OF DOCUMENTS 8 Rule 1. Who must be served ... 8 Rule 2. Documents to be served personally ... 8 Rule 3. Service by or on Lawyer ... 8 Rule 4. Service by or on party in person ... 9
+Rule 5. Substituted and dispensing with service ... 9 Rule 6. Proof of service ... 9
+ORDER 7 : APPLICATIONS 10 Rule 1. Ex parte applications ... 10 Rule 2. Other applications ... 10 Rule 3. Renewal of applications ... 10
+ORDER 8 : DETERMINATION OF APPEALS 10 Rule 1. General powers of the Court ... 10 Rule 2. Transcripts ... 11 Rule 3. Determination of appeals on written submissions ... 11 Rule 4. Determination of appeals on oral hearing ... 13
+ORDER 9 : EFFECT OF APPEAL 13 Rule 1. Effect of appeal ... 13
+CRIMINAL JURISDICTION 14 ORDER 10 : COMMENCEMENT OF APPEAL 14 Rule 1. Leave to appeal ... 14 Rule 2. Notice of appeal ... 14 Rule 3. Action by Registrar ... 14
+ORDER 11 : DETERMINATION OF APPEALS 15 Rule 1. General powers of the Court ... 15 Rule 2. Determination of appeals without a hearing ... 15 Rule 3. Determination of appeals on oral hearing ... 16
+FORMS 17
+NOTICE OF APPEAL - CIVIL/LAND 17
+NOTICE OF APPEAL 17
+NOTICE OF APPLICATION 18
+NOTICE OF ORDER OF SINGLE JUDGE 19
+CONSENT TO DETERMINATION OF APPEAL ON WRITTEN SUBMISSIONS 20
+NOTICE OF APPEAL - CRIMINAL 21
+NOTICE OF APPEAL 21
+NOTICE OF LORD CHIEF JUSTICE'S DIRECTION 22
+Court of Appeal Rules CAP. 3.04.01
 COURT OF APPEAL RULES1
 Made by the Lord Chief Justice under Section 9 of the Court of Appeal Act
 Commencement [28th August, 1990]
@@ -52,7 +51,7 @@ Rule 1. Extension or abridgment of time
 The Court or a single Judge may, on such terms as he thinks just, order that the time within which a person is required to or authorised to do any act be extended or abridged.
 Rule 2. Time when Court is closed
 Unless otherwise ordered by the Court, when the time for doing any act expires on a day when the Registrar's office is closed, the act shall be done in time if done on the next day when that office is open.
-Court of Appeal Rules CAP. 07.15.1
+Court of Appeal Rules CAP. 3.04.01
 CIVIL AND LAND JURISDICTION
 ORDER 5 : NOTICES
 Rule 1. Leave to appeal
@@ -62,22 +61,18 @@ Rule 2. Notice of appeal
 (1) An appeal to the Court must be commenced within 42 days after the date of the judgment or order appealed by lodging with the Registrar notice of appeal, together with the prescribed fee.
 (2) Notice of appeal may be given in respect of the whole or any part of the judgment or order of the court below.
 (3) Notice of appeal must be substantially in Form 1, and must -
-(a) identify the judgment or order appealed against, stating whether appeal is made against the whole or part; if in part specifying which part; (b) state the form of the order which the appellant seeks; and
+(a) identify the judgment or order appealed against, stating whether appeal is made against the whole or part; if in part specifying which part;
+(b) state the form of the order which the appellant seeks; and
 (c) state separately and concisely each ground of appeal, with particulars.
 (4) Except with the leave of the Court (which may be given by a single Judge) an appellant shall not be entitled on the hearing of an appeal to rely on any grounds of appeal, or to apply for any relief, not specified in the notice of appeal.
 Rule 3. Respondent's notice
-(1) A respondent who is served with a notice of appeal and who wishes - (a) to contend that the decision of the lower court should be varied, whether in any event or in the event of the appeal being allowed in whole or in part;
-(b) to contend that the decision of the lower court should be affirmed on grounds other than those relied upon by that court; or
-(c) to contend by way of cross appeal that the decision of the lower court was wrong in whole or in part,
+(1) A respondent who is served with a notice of appeal and who wishes - (a) to contend that the decision of the lower court should be varied, whether in any event or in the event of the appeal being allowed in whole or in part; (b) to contend that the decision of the lower court should be affirmed on grounds other than those relied upon by that court; or (c) to contend by way of cross appeal that the decision of the lower court was wrong in whole or in part,
 must respond within 42 days after service on him of notice of appeal, by lodging with the Registrar a respondent's notice.
-(2) A respondent's notice must -
-(a) where paragraph (l)(a) or (l)(c) applies, state the form of the order sought; and
-(b) state concisely the grounds of his contention.
+(2) A respondent's notice must - (a) where paragraph (l)(a) or (l)(c) applies, state the form of the order sought; and (b) state concisely the grounds of his contention.
 (3) Except with the leave of the Court (which may be given by a single Judge) a respondent shall not be entitled on the hearing of an appeal to rely on any ground of appeal, or to apply for any relief, not specified in the notice given under paragraph (1).
 Rule 4. Supplementary notices
 (1) Notice of appeal or a respondent's notice may be amended without leave, by lodging with the Registrar a supplementary notice setting out the amendments desired.
-(2) A supplementary notice may be lodged -
-(a) if the appeal is to be determined on written submissions under Order 8, not later than the date upon which the documents are sent to the members of the Court; and (b) in any other case, not later than 28 days before the Court is due to commence sitting.
+(2) A supplementary notice may be lodged - (a) if the appeal is to be determined on written submissions under Order 8, not later than the date upon which the documents are sent to the members of the Court; and (b) in any other case, not later than 28 days before the Court is due to commence sitting.
 ORDER 6 : SERVICE OF DOCUMENTS
 Rule 1. Who must be served
 Every document lodged with the Registrar, unless lodged in connection with an ex parte application, must within 14 days after it was lodged be served by the party lodging it on every party who is directly affected by the appeal, and on such other person as the Court or a single Judge may direct.
@@ -85,9 +80,8 @@ Rule 2. Documents to be served personally
 Subject to the provisions of this order, every document required to be served must be served personally by delivering a sealed copy to the party to be served.
 Rule 3. Service by or on Lawyer
 Where a Lawyer has notified the Court that he represents any party -
-Court of Appeal Rules CAP. 07.15.1
-(a) service of any document by that party must be effected by that lawyer or one of his employees; and
-(b) service of any document on that party must be effected by delivering a sealed copy to his lawyer.
+Court of Appeal Rules CAP. 3.04.01
+(a) service of any document by that party must be effected by that lawyer or one of his employees; and (b) service of any document on that party must be effected by delivering a sealed copy to his lawyer.
 Rule 4. Service by or on party in person
 Where a party acts in person, service of any document -
 (a) by him; or
@@ -108,15 +102,17 @@ Rule 2. Other applications
 (2) Any party served with notice of application may lodge affidavit evidence in reply within 14 days after service of the notice on him.
 (3) If the Court is then sitting, the Registrar will notify the parties of the time and date when the application will be heard.
 (4) If the Court is not then sitting -
-(a) after 14 days from the date of service of the notice of application the Registrar will send to a single Judge - (i) the notice of application;
-(ii) the affidavit(s) filed in support; and
-(iii) any affidavits filed in reply. (b) The Judge will determine the matter without a hearing and will notify the Registrar in writing of his order. (c) Upon receipt of the Judge's order the Registrar will give notice to the parties in Form 3.
+(a) after 14 days from the date of service of the notice of application the Registrar will send to a single Judge -
+(i) the notice of application; (ii) the affidavit(s) filed in support; and
+(iii) any affidavits filed in reply.
+(b) The Judge will determine the matter without a hearing and will notify the Registrar in writing of his order.
+(c) Upon receipt of the Judge's order the Registrar will give notice to the parties in Form 3.
 Rule 3. Renewal of applications
 If an application is refused by a single Judge without a hearing, it may be renewed with the leave of the Court at its next sitting.
 ORDER 8 : DETERMINATION OF APPEALS
 Rule 1. General powers of the Court
 (1) Subject to paragraph (3), an appeal shall be by way of rehearing on the documents.
-Court of Appeal Rules CAP. 07.15.1
+Court of Appeal Rules CAP. 3.04.01
 (2) In relation to an appeal the Court shall have all the powers and duties of the court from which the appeal is brought.
 (3) The Court shall not receive further evidence on questions of fact, (other than as to matters which have occurred since the trial in the lower court) without leave, which shall only be granted on special grounds.
 (4) The Court may draw inferences of fact and give any judgment or make any order which ought to have been given or made, and may make such further order as the case may require.
@@ -139,9 +135,9 @@ Rule 3. Determination of appeals on written submissions
 (6) Any party may, at any time before the time for lodging written arguments in reply under paragraph (5), withdraw his consent to the appeal being dealt with on written submissions and the appeal shall thereupon proceed in accordance with rule 4.
 (7) On expiry of the time for lodging written arguments in reply under paragraph (5) the Registrar will send to each member of the Court a copy of -
 (a) the notice of appeal and any respondent's notice and supplementary notice;
-(b) every written submission;
-(c) the pleadings and orders in the action;
-(d) if requested, a transcript of the evidence in the lower court; (e) all documentary exhibits relevant to the stated grounds of appeal;
+(b) every written submission; (c) the pleadings and orders in the action;
+(d) if requested, a transcript of the evidence in the lower court;
+(e) all documentary exhibits relevant to the stated grounds of appeal;
 (f) a list of all other exhibits relevant to the stated grounds of appeal; and
 (g) the judgment appealed,
 and will notify the parties when this has been done.
@@ -151,7 +147,7 @@ and will notify the parties when this has been done.
 thereupon become his final judgment.
 (11) The judgment of the majority of the members of the Court shall be the
 judgment of the Court on that appeal.
-Court of Appeal Rules CAP. 07.15.1
+Court of Appeal Rules CAP. 3.04.01
 (12) Upon receipt of the judgments of all members of the Court the Registrar shall
 notify the parties of the time and place where such judgments shall be read.
 (13) The judgments shall be read in open court by a Judge or a judge of the
@@ -161,11 +157,10 @@ Rule 4. Determination of appeals on oral hearing
 (2) The Registrar may set down an appeal for hearing at any time after expiry of the time for lodging a respondent's notice.
 (3) The Registrar shall - (a) prepare the court list and notify the parties of the date of hearing;
 (b) prepare a bundle of documents for the Court comprising those documents listed in rule 2(7) and supply a copy to each party.
-(4) Counsel should, not later than 7 days before the date of hearing, lodge with the Registrar 4 copies of -
-(a) skeleton arguments, and (b) where appropriate, a chronology of events.
-(5) The Court may give directions as to the order in which the parties shall be heard; but if no such direction is given -
-(i) the appellant shall present his case; (ii) each respondent in turn shall present his case;
-(iii) the appellant may reply.
+(4) Counsel should, not later than 7 days before the date of hearing, lodge with the Registrar 4 copies of - (a) skeleton arguments, and
+(b) where appropriate, a chronology of events.
+(5) The Court may give directions as to the order in which the parties shall be heard; but if no such direction is given - (i) the appellant shall present his case;
+(ii) each respondent in turn shall present his case; (iii) the appellant may reply.
 (6) (i) The judgment shall be the opinion of the whole or a majority of the members of the Court; and (ii) only one judgment shall be given; but any member of the Court who dissents may briefly state his reasons for so doing.
 ORDER 9 : EFFECT OF APPEAL
 Rule 1. Effect of appeal
@@ -185,14 +180,14 @@ Rule 2. Notice of appeal
 (4) Notice of appeal must be substantially in Form 5, and must state separately and concisely each ground of appeal, with particulars.
 Rule 3. Action by Registrar
 On receipt of notice of appeal the Registrar will -
-(a) cause a copy to be served on the respondent; (b) prepare a transcript of any part of the proceedings in the lower court relevant to the stated grounds of appeal;
-(c) obtain a report from the trial judge pursuant to section 21 of the Act; and
-(d) prepare a bundle of documents for the Court comprising -
+(a) cause a copy to be served on the respondent;
+(b) prepare a transcript of any part of the proceedings in the lower court relevant to the stated grounds of appeal;
+(c) obtain a report from the trial judge pursuant to section 21 of the Act; and (d) prepare a bundle of documents for the Court comprising -
 (i) the indictment;
-Court of Appeal Rules CAP. 07.15.1
+Court of Appeal Rules CAP. 3.04.01
 (ii) the report of the trial judge;
-(iii) the transcript; (iv) all documentary exhibits relevant to the stated grounds of appeal; (v) a list of all other exhibits relevant to the stated grounds of appeal; and
-(vi) if the appeal is against sentence, details of previous convictions cited to the lower court.
+(iii) the transcript; (iv) all documentary exhibits relevant to the stated grounds of appeal;
+(v) a list of all other exhibits relevant to the stated grounds of appeal; and (vi) if the appeal is against sentence, details of previous convictions cited to the lower court.
 ORDER 11 : DETERMINATION OF APPEALS
 Rule 1. General powers of the Court
 The provisions of Order 8 Rules 1(1) to 1(7) inclusive shall apply.
@@ -202,13 +197,12 @@ Rule 2. Determination of appeals without a hearing4
 (a) if the Lord Chief Justice so directs; or (b) if the appellant so requests in writing.
 (3) If the Lord Chief Justice so directs - (a) the Registrar shall notify all parties in Form 6; and
 (b) the appellant must within 28 days after service of such notice lodge written arguments in support of his appeal.
-(4) If the appellant so requests - (a) he must do so in his notice of appeal; and
-(b) he must within 28 days after lodging notice of appeal lodge written arguments in support of his appeal.
+(4) If the appellant so requests -
+(a) he must do so in his notice of appeal; and (b) he must within 28 days after lodging notice of appeal lodge written arguments in support of his appeal.
 (5) (i) The respondent may, within 28 days after service on him of the appellant's arguments, lodge with the Registrar written arguments in opposition to the appeal; and if he does,
 (ii) the appellant may, within 14 days after service on him of the respondent's arguments, lodge with the Registrar further written arguments in reply.
 (6) On expiry of the time for lodging written arguments in reply under paragraph (5)(ii) the Registrar will send to each member of the Court a copy of -
-(a) the documents listed in Order 10 Rule 3(d); and
-(b) all written submissions,
+(a) the documents listed in Order 10 Rule 3(d); and (b) all written submissions,
 and will notify the parties when this has been done. Thereafter the provisions of Order 8 Rule 3(8) to (13) shall apply.
 Rule 3. Determination of appeals on oral hearing
 The provisions of Order 8 Rule 3 shall apply, save that the documents for the Court shall be those listed in Order 10 Rule 3(d).
@@ -232,9 +226,7 @@ ON THE GROUNDS that
 Dated 20
 (Signed)
 Lawyer for the Appellant of [address]
-To: [the respondent or his lawyer] of [address]
-FILED the [date] Registrar
-* (delete as appropriate)
+To: [the respondent or his lawyer] of [address] FILED the [date] Registrar * (delete as appropriate)
 Form 2 - 0.7 r.2(1)
 NOTICE OF APPLICATION
 [Heading as in Form 1]
@@ -266,13 +258,13 @@ FILED the [date]
 Registrar
 Form 5 - 0.10 r.2(4)
 NOTICE OF APPEAL - CRIMINAL
-In the Court of Appeal of Tonga Appeal No. On appeal from the Supreme/Land Court of Tonga
+In the Court of Appeal of Tonga Appeal No.
+On appeal from the Supreme/Land Court of Tonga
 BETWEEN
 A.B. Appellant
 and
 Rex Respondent
-NOTICE OF APPEAL
-TAKE NOTICE that I wish to appeal to the Court of Appeal against my conviction/sentence/conviction and sentence before the Supreme Court
+NOTICE OF APPEAL TAKE NOTICE that I wish to appeal to the Court of Appeal against my conviction/sentence/conviction and sentence before the Supreme Court
 on
 for the offence(s) of
 for which I was sentenced to
@@ -296,7 +288,7 @@ ENDNOTES
 1 GS 10/1990, made 28th August 1990,
 Amendments Commencement
 Act 46 of 2010 24 November 2010
-2 Cap 01.11
-3 Cap 07.33
+2 Cap.1.02.
+3 Cap.3.11.
 4 Amended by Act 46 of 2010
 5 Amended by Act 46 of 2010
