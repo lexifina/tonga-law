@@ -15,10 +15,10 @@ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
 _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ ______________________________________________________________ ___________________________________________________
 _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
 _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ ______________________________________________________________
-Page 24 2016 Revised Edition ___________________________________________________
+Page 24 2020 Revised Edition ___________________________________________________
 (briefly state grounds/Fakamatala nounou heni 'a e ngaahi 'uhinga)
 Signature/ Fakamo'oni hingoa ____________________________________ Designation/ Lakanga __________________________________________ Taxpayer's Name/ Hingoa 'o e Taha Tukuhau ________________________ Taxpayer Identification Number/ Fika Tukuhau 'a e Taha Tukuhau ________________________ Address/ Tu'asila _______________________________________________ _______________________________________________ Phone/Telefoni_____ Fax/Fekisimili______ E-mail/'I-meili___________ Date/'Aho_______________________________________________
-2016 Revised EditionPage 25 REVENUE SERVICES ADMINISTRATION ACT 2002/LAO KI HONO PULE'I 'O E NGAAHI NGAUE TANAKI PA'ANGA 2002
+2020 Revised EditionPage 25 REVENUE SERVICES ADMINISTRATION ACT 2002/LAO KI HONO PULE'I 'O E NGAAHI NGAUE TANAKI PA'ANGA 2002
 REVENUE SERVICES ADMINISTRATION REGULATIONS 2002/NGAAHI TU'UTU'UNI KI HONO PULE'I 'O E NGAAHI NGAUE TANAKI PA'ANGA
 2002 (Regulation 11/Tu'utu'uni 11)
 FORM 3A/FOOMU 3A INDIVIDUAL TAXPAYER IDENTIFICATION
@@ -37,7 +37,7 @@ Any other names used/Hingoa kehe 'oku ngaue'aki:
 6 Bank details/Fakaikiiki Pangike
 Account holder/Hingoa 'o e akauni
 Bank/Pangike
-Page 26 2016 Revised Edition Bank account/fika 'akauni
+Page 26 2020 Revised Edition Bank account/fika 'akauni
 Bank Account Number/Fika pangike
 CONTACT DETAILS/TU'ASILA
 7 Physical Address/ Tu'asila Village/ Kolo
@@ -52,11 +52,11 @@ Work/Ngaue'anga
 12 Email address/'Imeili
 If more than 1 please circle which of is your primary email address /Kapau 'oku ua pe lahi ange ho'o imeili, kataki 'o faka'ilonga'I 'a e imeili tefito
 ADDITIONAL DETAILS/NGAAHI FAKAMATALA KEHE
-2016 Revised EditionPage 27 13 Please attach a copy of your ID Type of ID/Kalasi 'o e ID /Kataki 'o fakahu mai ho'o ID We accept Drivers Licence, National ID card, Passport, Birth Certificate, Statement from your birth parent(s) or adopted parent(s) or a person who has known you for at least 5 years
+2020 Revised EditionPage 27 13 Please attach a copy of your ID Type of ID/Kalasi 'o e ID /Kataki 'o fakahu mai ho'o ID We accept Drivers Licence, National ID card, Passport, Birth Certificate, Statement from your birth parent(s) or adopted parent(s) or a person who has known you for at least 5 years
 DECLARATION
 I declare that the information given on this form is true and correct/'Oku ou fakaha ko e fakamatala 'oku 'oatu 'I he foomu ni 'oku mo'oni mo totonu
 Signature/Fakamo'oni Date/ 'Aho
-Page 28 2016 Revised Edition REVENUE SERVICES ADMINISTRATION ACT 2002/LAO KI HONO PULE'I 'O E NGAAHI NGAUE TANAKI PA'ANGA 2002
+Page 28 2020 Revised Edition REVENUE SERVICES ADMINISTRATION ACT 2002/LAO KI HONO PULE'I 'O E NGAAHI NGAUE TANAKI PA'ANGA 2002
 REVENUE SERVICES ADMINISTRATION REGULATIONS 2002/NGAAHI TU'UTU'UNI KI HONO PULE'I 'O E NGAAHI NGAUE TANAKI PA'ANGA
 2002 (Regulation 11/Tu'utu'uni 11)
 FORM 3B/FOOMU 3B INDIVIDUAL/SOLE TRADER TAXPAYER

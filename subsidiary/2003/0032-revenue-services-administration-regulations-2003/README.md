@@ -10,6 +10,7 @@ Note in the legislation history table: GS 32 of 2003 - Made under section 62 of 
 | --- | --- | --- | --- |
 | 1 | 2000-11-07 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2003/2003-0032/RevenueServicesAdministrationRegulations2003_1.pdf> |
 | 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2003/2003-0032/RevenueServicesAdministrationRegulations2003_2.pdf> |
+| 3 | 2020-12-04 | revised-edition-2020 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2003/2003-0032/RevenueServicesAdministrationRegulations2003_3.pdf> |
 
 | File | Provision |
 | --- | --- |
