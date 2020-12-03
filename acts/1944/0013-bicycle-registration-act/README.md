@@ -12,6 +12,7 @@ Note in the legislation history table: AN ACT TO PROVIDE FOR THE REGISTRATION OF
 | --- | --- | --- | --- |
 | 1 | 1988-12-31 | revised-edition-1988 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/1944/1944-0013/BicycleRegistrationAct_1.pdf> |
 | 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/1944/1944-0013/BicycleRegistrationAct_2.pdf> |
+| 3 | 2020-12-04 | revised-edition-2020 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/1944/1944-0013/BicycleRegistrationAct_3.pdf> |
 
 | File | Provision |
 | --- | --- |
@@ -19,5 +20,6 @@ Note in the legislation history table: AN ACT TO PROVIDE FOR THE REGISTRATION OF
 | [sec-002.md](sec-002.md) | Section 2. Interpretation |
 | [sec-003.md](sec-003.md) | Section 3. Registration of bicycle |
 | [sec-004.md](sec-004.md) | Section 4. Fine |
-| [sch-1.md](sch-1.md) | SCHEDULE 2 |
-| [sch-2.md](sch-2.md) | SCHEDULE 3 |
+| [sch-1.md](sch-1.md) | SCHEDULE 1 |
+| [sch-2.md](sch-2.md) | SCHEDULE 2 |
+| [sch-3.md](sch-3.md) | SCHEDULE 3 |
