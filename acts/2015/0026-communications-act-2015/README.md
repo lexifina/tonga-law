@@ -6,11 +6,12 @@ Attorney General's Office item 2015-0026, subject 15 - Communications. Source: <
 
 Note in the legislation history table: An Act to regulate communications services in Tonga.
 
-> COMMUNICATIONS ACT 2015 Act 13 of 2015 COMMUNICATIONS ACT 2015 Act 13 of 2015 AN ACT TO REGULATE COMMUNICATIONS SERVICES IN TONGA I assent, TUPOU VI, 18 February 2016. BE IT ENACTED by the King and Legislative Assembly of Tonga in the Legislature of the Kingdom as follows:
+> COMMUNICATIONS ACT AN ACT TO REGULATE COMMUNICATIONS SERVICES IN TONGA Commencement [29 February 2016]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2016-02-29 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2015/2015-0026/CommunicationsAct2015_1.pdf> |
+| 2 | 2020-12-04 | revised-edition-2020 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2015/2015-0026/CommunicationsAct2015_2.pdf> |
 
 | File | Provision |
 | --- | --- |
