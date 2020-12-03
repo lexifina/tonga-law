@@ -4,12 +4,13 @@ Attorney General's Office item 2011-0002. Source: <https://www.ago.gov.to/cms/le
 
 Note in the legislation history table: GS 18 of 2011 - Made under section 5 of the Births, Deaths and Marriages Registration Act
 
-> REGISTRAR GENERAL'S (CHANGE OF NAME) REGULATIONS 2011 BIRTHS, DEATHS AND MARRIAGES REGISTRATION ACT (CAP 42) Commencement [25 May 2011]
+> REGISTRAR GENERAL'S (CHANGE OF NAME) REGULATIONS Made under section 5 of the Births, Deaths and Marraiges Registration Act Commencement [25 May 2011]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2011-05-25 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2011/2011-0002/RegistrarGeneralsChangeofNameRegulations2011_1.pdf> |
 | 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2011/2011-0002/RegistrarGeneralsChangeofNameRegulations2011_2.pdf> |
+| 3 | 2020-12-04 | revised-edition-2020 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2011/2011-0002/RegistrarGeneralsChangeofNameRegulations2011_3.pdf> |
 
 | File | Provision |
 | --- | --- |
