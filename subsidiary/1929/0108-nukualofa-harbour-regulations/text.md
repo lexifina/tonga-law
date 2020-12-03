@@ -1,5 +1,5 @@
-Chapter 48.08.1
-2016 Revised Edition
+Chapter 22.04.01
+2020 Revised Edition
 NUKU'ALOFA HARBOUR REGULATIONS
 NUKU'ALOFA HARBOUR REGULATIONS
 Made under the Harbours Act1

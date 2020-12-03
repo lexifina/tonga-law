@@ -10,6 +10,7 @@ Note in the legislation history table: Made by the Controller of Customs R.R. 10
 | --- | --- | --- | --- |
 | 1 | 1988-12-31 | revised-edition-1988 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/1929/1929-0108/NukualofaHarbourRegulations_1.pdf> |
 | 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/1929/1929-0108/NukualofaHarbourRegulations_2.pdf> |
+| 3 | 2020-12-04 | revised-edition-2020 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/1929/1929-0108/NukualofaHarbourRegulations_3.pdf> |
 
 | File | Provision |
 | --- | --- |
