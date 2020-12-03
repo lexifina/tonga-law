@@ -17,7 +17,7 @@ VESSEL IDENTIFICATION MARKINGS
 9. The height (h) of the letters and numbers shall be in proportion to the size of the vessel in accordance with the following -
 (a) for marks placed on the superstructure (in metres):
 Length of vessel overall
-Page 12 2016 Revised Edition Minimum height of letters and numbers
+Page 12 2020 Revised Edition Minimum height of letters and numbers
 25 m and over1.0 m
 20 m but less than 25 m0.8 m
 15 m but less than 20 m0.6 m

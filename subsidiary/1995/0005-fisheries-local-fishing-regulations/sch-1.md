@@ -12,4 +12,4 @@ FORMS
 10. Application for a Fish Processing Establishment Licence
 11. Fish Processing Establishment Licence
 (the actual forms are with the original regulations published as Legal Notice 5/1995, in the Gazette of 13 June 1995 - published on the Crown Law Website and available from the Fisheries Department)
-Page 10 2016 Revised Edition
+Page 10 2020 Revised Edition

@@ -4,11 +4,12 @@ Attorney General's Office item 1995-0005. Source: <https://www.ago.gov.to/cms/le
 
 Note in the legislation history table: G 5/1995
 
-> FISHERIES (LOCAL FISHING) REGULATIONS IN EXERCISE of the powers contained in section 59 of the Fisheries Act 1989, the Minister of Fisheries makes the following Regulations: Commencement [13 June 1995]
+> FISHERIES (LOCAL FISHING) REGULATIONS Made under section 59 of the Fisheries Act Commencement [13 June 1995]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/1995/1995-0005/FisheriesLocalFishingRegulations_2.pdf> |
+| 3 | 2020-12-04 | revised-edition-2020 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/1995/1995-0005/FisheriesLocalFishingRegulations_3.pdf> |
 
 | File | Provision |
 | --- | --- |
