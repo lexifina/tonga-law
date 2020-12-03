@@ -12,6 +12,8 @@ Note in the legislation history table: AN ACT TO PROVIDE FOR SERVICES RELATING T
 | --- | --- | --- | --- |
 | 1 | 2001-07-11 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2001/2001-0008/MentalHealthAct2001_1.pdf> |
 | 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2001/2001-0008/MentalHealthAct_2.pdf> |
+| 2 | 2020-12-04 | revised-edition-2020 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2001/2001-0008/MentalHealthAct2001_2.pdf> |
+| 3 | 2020-12-04 | revised-edition-2020 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2001/2001-0008/MentalHealthAct_3.pdf> |
 
 | File | Provision |
 | --- | --- |
@@ -58,6 +60,7 @@ Note in the legislation history table: AN ACT TO PROVIDE FOR SERVICES RELATING T
 | [sec-041.md](sec-041.md) | Section 41. Tribunal approval of electroconvulsive therapy |
 | [sec-042.md](sec-042.md) | Section 42. Electroconvulsive therapy in emergencies |
 | [sec-043.md](sec-043.md) | Section 43. Authority to perform clinical trials or experimental treatment |
+| [sec-043a.md](sec-043a.md) | Section 43A. Ill-treating of patients |
 | [sec-044.md](sec-044.md) | Section 44. Criteria for involuntary treatment in the community |
 | [sec-045.md](sec-045.md) | Section 45. Community treatment order |
 | [sec-046.md](sec-046.md) | Section 46. Contents of order |
@@ -157,4 +160,8 @@ Note in the legislation history table: AN ACT TO PROVIDE FOR SERVICES RELATING T
 | [sec-140.md](sec-140.md) | Section 140. Making an application for review |
 | [sec-141.md](sec-141.md) | Section 141. Appeals |
 | [sec-142.md](sec-142.md) | Section 142. Power of Supreme Court |
-| [sec-143.md](sec-143.md) | Section 143. Regulations |
+| [sec-142a.md](sec-142a.md) | Section 142A. Aiding patients to escape |
+| [sec-142b.md](sec-142b.md) | Section 142B. False and misleading statements |
+| [sec-143.md](sec-143.md) | Section 143. Repeal and savings |
+| [sec-144.md](sec-144.md) | Section 144. Review of existing patients |
+| [sec-145.md](sec-145.md) | Section 145. Regulations |

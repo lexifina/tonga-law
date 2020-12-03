@@ -1,0 +1,2 @@
+# Section 142A. Aiding patients to escape
+Any person who assists or attempts to aid any involuntary patient or forensic patient, whilst being conveyed to, or whilst confined in, a place of detention or health care agency, or who aids any involuntary patient or forensic patient to escape from any place of detention, health care agency or from lawful custody, commits an offence and shall be liable upon conviction to a fine not exceeding $10,000 or imprisonment for a term not exceeding 3 years, or both.

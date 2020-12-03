@@ -1,0 +1,2 @@
+# Section 142B. False and misleading statements
+Any person who makes a false or misleading statement of material fact in any document, statement or report required under this Act in relation to a voluntary patient, involuntary patient or forensic patient, commits an offence and shall be liable upon conviction to a fine not exceeding $10,000 or imprisonment for a term not exceeding 3 years, or both.
