@@ -6,37 +6,14 @@ Attorney General's Office item 1930-0006, subject 15 - Communications. Source: <
 
 Note in the legislation history table: AN ACT TO PROVIDE FOR THE REGULATION OF RADIOCOMMUNICATION
 
-> RADIOCOMMUNICATION ACT AN ACT TO PROVIDE FOR THE REGULATION OF RADIOCOMMUNICATION Commencement [8th August, 1930]
+> PRIVATE EXPERIMENTAL (AMATEUR) RADIO STATIONS REGULATIONS Made by the Queen in Council on 3rd February, 1934 Commencement [3 February 1934] 1. Private experimental (amateur) radioelectric station licences, in the form of the Schedule hereto, may be issued in respect of stations to be established and operated by persons solely with a personal aim and without pecuniary interest. 2. (1) The licensee shall observe at the said station the provisions of the Radiocommunication Act and any Act amending or replacing the same for the time being in force and the regulations from time to time in force thereunder. (2) All the general rules laid down in the General Radiocommunication Regulations annexed to the International Telecommunication Convention shall apply to amateur stations. 3. Any person over the age of 14 desirous of erecting or operating an amateur station must prove to the satisfaction of the Secretary of the Department of Communications that he is capable of sending and receiving in the Morse code at least 12 words per minute, 5 letters to the word, and that he has an adequate knowledge of the principles of the adjustment and operation of the radio apparatus used in a typical amat
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 1988-12-31 | revised-edition-1988 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/1930/1930-0006/RadiocommunicationAct_1.pdf> |
 | 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/1930/1930-0006/RadiocommunicationAct_2.pdf> |
+| 3 | 2020-12-04 | revised-edition-2020 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/1930/1930-0006/RadiocommunicationAct_3.pdf> |
 
 | File | Provision |
 | --- | --- |
-| [sec-001.md](sec-001.md) | Section 1. Short title |
-| [sec-002.md](sec-002.md) | Section 2. Interpretation |
-| [sec-003.md](sec-003.md) | Section 3. Exclusive privileges of the Prime Minister |
-| [sec-004.md](sec-004.md) | Section 4. Licence for radiocommunication |
-| [sec-005.md](sec-005.md) | Section 5. Apparatus on board ships to be worked in accordance with regulations |
-| [sec-006.md](sec-006.md) | Section 6. Regulations |
-| [sec-007.md](sec-007.md) | Section 7. Exclusive privilege in respect of radio-telegrams |
-| [sec-008.md](sec-008.md) | Section 8. Search warrant |
-| [sec-009.md](sec-009.md) | Section 9. Penalties and procedure |
-| [sec-010.md](sec-010.md) | Section 10. Interference to be eliminated |
-| [sec-011.md](sec-011.md) | Section 11. Machinery of parts may be condemned in certain cases |
-| [sec-012.md](sec-012.md) | Section 12. Service of notices or certificates |
-| [sec-013.md](sec-013.md) | Section 13. Penalty |
-| [sec-014.md](sec-014.md) | Section 14. Secretary to have right of entry |
-| [sec-015.md](sec-015.md) | Section 15. Licence to be consistent with spectrum plan |
-| [sch-1.md](sch-1.md) | FIRST SCHEDULE |
-| [sec-001-2.md](sec-001-2.md) | Section 1. Interpretation |
-| [sec-002-2.md](sec-002-2.md) | Section 2. Wireless Apparatus on Merchant Ships not to interfere with Naval |
-| [sec-003-2.md](sec-003-2.md) | Section 3. Permission of Minister required for Working of Radiocommunication |
-| [sec-004-2.md](sec-004-2.md) | Section 4. Foreign Ships of War and Aircraft-Use of Radiocommunication by |
-| [sec-005-2.md](sec-005-2.md) | Section 5. Master of Ship to be Responsible |
-| [sec-006-2.md](sec-006-2.md) | Section 6. Service of Summons |
-| [sec-007-2.md](sec-007-2.md) | Section 7. Saving Clause |
-| [sch-2.md](sch-2.md) | SECOND SCHEDULE |
-| [sch-3.md](sch-3.md) | THIRD SCHEDULE |
+| [sch.md](sch.md) | SCHEDULE |

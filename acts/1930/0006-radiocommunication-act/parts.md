@@ -1,4 +1,0 @@
-# Parts and headings
-- REGULATIONS (before sec-001-2)
-- PART I -REGULATION OF RADIOCOMMUNICATION (before sec-004)
-- PART II -PROTECTION FROM INTERFERENCE (before sec-010)
