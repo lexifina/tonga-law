@@ -18,4 +18,11 @@ ORGANISATIONS TO WHICH THIS ACT APPLIES
 (xv) Retirement Fund Board;
 (xvi) Tonga Tourism Authority;
 (xvii) A Community Water Supply Committee under the Public Health Act or Regulations under that Act; and
-(xviii) Remuneration Authority.
+(xviii) Remuneration Authority
+(xix) Tonga Home Gas;
+(xx) Tonga Gas Limited;
+(xxi) Electoral Commission
+(xxii) National Identity Card Office;
+(xxiii) Electricity Commission;
+(xxiv) National Reserve Bank of Tonga;
+(xxv) Any subsidiary of a public enterprise which Government holds majority shares.
