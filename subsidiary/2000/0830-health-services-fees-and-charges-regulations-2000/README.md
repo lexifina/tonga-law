@@ -10,6 +10,7 @@ Note in the legislation history table: GS 8D of 2000 - Made under section 11 of 
 | --- | --- | --- | --- |
 | 1 | 2000-01-01 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2000/2000-0830/HealthServicesFeesandChargesRegulations2000_1.pdf> |
 | 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2000/2000-0830/HealthServicesFeesandChargesRegulations2000_2.pdf> |
+| 3 | 2020-12-04 | revised-edition-2020 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2000/2000-0830/HealthServicesFeesandChargesRegulations2000_3.pdf> |
 
 | File | Provision |
 | --- | --- |

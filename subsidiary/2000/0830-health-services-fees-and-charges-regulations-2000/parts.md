@@ -1,6 +1,7 @@
 # Parts and headings
 - MEDICAL FEES AND CHARGES (before reg-001)
 - PART 1: TONGAN SUBJECTS (before reg-001)
+- APPENDIX I: DETAIL COSTINS SCHEDULE FOR OTHERS (before reg-001-2)
 - SPINE (before reg-003)
 - PART 2- NON-TONGAN SUBJECTS (before reg-010)
 - SPINE (before reg-012)
