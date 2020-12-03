@@ -9,6 +9,7 @@ Note in the legislation history table: Made under section 35 of the Consumption 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2602/2602-0001/ConsumptionTaxRegulations_2.pdf> |
+| 3 | 2020-12-04 | revised-edition-2020 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2602/2602-0001/ConsumptionTaxRegulations_3.pdf> |
 
 | File | Provision |
 | --- | --- |
@@ -17,7 +18,7 @@ Note in the legislation history table: Made under section 35 of the Consumption 
 | [reg-003.md](reg-003.md) | Regulation 3. Exercise of right or option |
 | [reg-004.md](reg-004.md) | Regulation 4. Lay-by sales |
 | [reg-005.md](reg-005.md) | Regulation 5. Vouchers |
-| [reg-006.md](reg-006.md) | Regulation 6. Phone cards |
+| [reg-006.md](reg-006.md) | Regulation 6. Repealed by GS50 of 2019 |
 | [reg-007.md](reg-007.md) | Regulation 7. Vending machines |
 | [reg-008.md](reg-008.md) | Regulation 8. Used goods |
 | [reg-009.md](reg-009.md) | Regulation 9. Refunds |
