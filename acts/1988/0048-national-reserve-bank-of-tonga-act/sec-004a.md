@@ -14,5 +14,6 @@ The principal functions of the Bank shall be, to -
 (l) oversee and promote the efficient, sound and safe functioning of the payment system;
 (m) collect and produce statistics;
 (n) cooperate with and participate in international councils and organisations, including public international financial institutions, and cooperate with domestic and foreign public entities, concerning matters related to its objectives and functions;
-(o) regulate and supervise capital markets in Tonga; and
-(p) carry out any other function or any ancillary activities incidental to the exercise of its functions under this Act or any other Act.
+(o) regulate and supervise capital markets in Tonga;
+(p) to manage and promote financial inclusion initiatives and related activities; and
+(q) carry out any other function or any ancillary activities incidental to the exercise of its functions under this Act or any other Act.
