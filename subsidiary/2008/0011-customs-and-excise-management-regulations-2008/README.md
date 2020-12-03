@@ -2,12 +2,13 @@
 
 Attorney General's Office item 2008-0011. Source: <https://www.ago.gov.to/cms/legislation/current-revised-edition/by-title.html>
 
-> CUSTOMS AND EXCISE MANAGEMENT REGULATIONS 2008 CUSTOMS AND EXCISE MANAGEMENT ACT 2007 Made under section 129 of the Customs and Excise Act 2007, by the Chief Commissioner of Revenue, with the consent of Cabinet Commencement [1 February 2008]
+> CUSTOMS AND EXCISE MANAGEMENT REGULATIONS CUSTOMS AND EXCISE MANAGEMENT ACT 2007 Made under section 129 of the Customs and Excise Act Commencement [1 February 2008]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2008-01-28 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2008/2008-0011/CustomsandExciseManagementRegulations2008_1.pdf> |
 | 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2008/2008-0011/CustomsandExciseManagementRegulations2008_2.pdf> |
+| 3 | 2020-12-04 | revised-edition-2020 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2008/2008-0011/CustomsandExciseManagementRegulations2008_3.pdf> |
 
 | File | Provision |
 | --- | --- |
