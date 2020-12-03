@@ -10,6 +10,7 @@ Note in the legislation history table: GS 7 of 1997 - Made under Section 3 of th
 | --- | --- | --- | --- |
 | 1 | 1997-10-24 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/1997/1997-0007/PlantQuarantineFeesRegulation1997_1.pdf> |
 | 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/1997/1997-0007/PlantQuarantineFeesRegulation1997_2.pdf> |
+| 3 | 2020-12-04 | revised-edition-2020 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/1997/1997-0007/PlantQuarantineFeesRegulation1997_3.pdf> |
 
 | File | Provision |
 | --- | --- |

@@ -1,5 +1,5 @@
 PLANT QUARANTINE (FEES) REGULATION
-Made under section 3 of the Plant Quarantine Act
+Made under section 3 of the Plant Quarantine Act1
 Commencement [24th October 1997]
 1. This regulation may be cited as the Plant Quarantine (Fees) Regulation 1997.
 2. The fees payable in respect of plant quarantine are set out below.
@@ -23,7 +23,8 @@ EXAMINATION FOR IMPORT OR EXPORT
 $2.00
 (e) Examination of goods, other than at an airport for the issuing of a Phytosanitary Certificate (Max. 30 mins)
 $4.00
-AIRCRAFT CLEARANCE (NORMAL HOURS) (a) Light aircraft $50.00
+AIRCRAFT CLEARANCE (NORMAL HOURS)
+(a) Light aircraft $50.00
 (b) Narrow-bodied aircraft (untreated) $80.00
 (c) Narrow-bodied aircraft (treated) $50.00
 (d) Wide-bodied aircraft (untreated) $120.00
@@ -45,3 +46,4 @@ $2.00 per hour
 (a) Hire of forklift and driver $25.00per hour
 (b) Any other activity not specified in these Regulations $4.00 per officer per half hour or part thereof including travelling
 ENDNOTES
+1 Gazetted 19 June 1991
