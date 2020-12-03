@@ -2,12 +2,13 @@
 
 Attorney General's Office item 2016-0021. Source: <https://www.ago.gov.to/cms/legislation/current-revised-edition/by-title.html>
 
-> SANDALWOOD REGULATIONS 2016 2016 Revised Edition FORESTS ACT (CAP 126) IN EXERCISE of the powers conferred by section 4 of the Forests Act , the Minister responsible for Forestry with the consent of Cabinet, makes the following Regulations - Commencement [16 June, 2016]
+> SANDALWOOD REGULATIONS Made under section 4 of the Forests Act Commencement [16 June, 2016]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2016-06-16 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2016/2016-0021/SandalwoodRegulations2016_1.pdf> |
 | 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2016/2016-0021/SandalwoodRegulations2016_2.pdf> |
+| 3 | 2020-12-04 | revised-edition-2020 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2016/2016-0021/SandalwoodRegulations2016_3.pdf> |
 
 | File | Provision |
 | --- | --- |
