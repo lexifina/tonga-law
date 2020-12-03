@@ -10,6 +10,7 @@ Note in the legislation history table: GS 3 of 1998 - Made under section 21 of t
 | --- | --- | --- | --- |
 | 1 | 1997-10-24 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/1998/1998-0003/FinancialInstitutionsRegulations1997_1.pdf> |
 | 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/1998/1998-0003/FinancialInstitutionsRegulations1997_2.pdf> |
+| 3 | 2020-12-04 | revised-edition-2020 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/1998/1998-0003/FinancialInstitutionsRegulations1997_3.pdf> |
 
 | File | Provision |
 | --- | --- |
