@@ -12,6 +12,7 @@ Note in the legislation history table: AN ACT TO PROVIDE FOR THE APPOINTMENT OF 
 | --- | --- | --- | --- |
 | 1 | 1988-12-31 | revised-edition-1988 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/1930/1930-0009/DistrictandTownOfficersAct_1.pdf> |
 | 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/1930/1930-0009/DistrictandTownOfficersAct_2.pdf> |
+| 3 | 2020-12-04 | revised-edition-2020 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/1930/1930-0009/DistrictandTownOfficersAct_3.pdf> |
 
 | File | Provision |
 | --- | --- |
