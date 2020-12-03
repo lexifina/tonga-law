@@ -4,11 +4,12 @@ Tongan title: Lao ki he Koloa Vai 2020
 
 Attorney General's Office item 2020-0072, subject 21 - Environment. Source: <https://www.ago.gov.to/cms/legislation/current-revised-edition/by-title.html>
 
-> WATER RESOURCES ACT 2020 Act 2 of 2020 WATER RESOURCES ACT 2020 Act 2 of 2020 AN ACT TO PROVIDE FOR THE MANAGEMENT, PROTECTION AND CONSERVATION OF THE WATER RESOURCES OF THE KINGDOM I assent, TUPOU VI, 21 October 2020. BE IT ENACTED by the King and Legislative Assembly of Tonga in the Legislature of the Kingdom as follows:
+> WATER RESOURCES ACT AN ACT TO PROVIDE FOR THE MANAGEMENT, PROTECTION AND CONSERVATION OF THE WATER RESOURCES OF THE KINGDOM Commencement [16 November 2020]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2020-11-16 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2020/2020-0072/WaterResourcesAct2020_1.pdf> |
+| 2 | 2020-12-04 | revised-edition-2020 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2020/2020-0072/WaterResourcesAct2020_2.pdf> |
 
 | File | Provision |
 | --- | --- |
