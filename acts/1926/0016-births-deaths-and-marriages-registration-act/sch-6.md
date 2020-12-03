@@ -1,7 +1,7 @@
 # SCHEDULE 6
 (Section 19A(3)
-TATAU MO'ONI 'O HA LESISITA PEKIA.
 TRUE COPY OF DEATH REGISTRATION
+TATAU MO'ONI 'O HA LESISITA PEKIA.
 Hingoa 'o e Pekia Tangata Faele'i 'i Fa'ele'i 'i Tohinima 'o e Na'e Pekia 'i fe Tamai Fa'e Pekia. 'anefe. pe Fefine fe fe Lesisita
 Name of Where Death Date of Father's Place of Mother's Place of By whom Sex. Deceased. Occurred. Death. Name. Birth. Name. Birth. Registered.
 'Oku an fakamo'oni 'eni ko e ngaahi 'a kuo tohi 'i 'olunga ko e tatau mo'oni to 'o e me'a 'oku tu'u 'i he Lesisita Pekia ki he
