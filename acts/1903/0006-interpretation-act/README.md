@@ -12,6 +12,7 @@ Note in the legislation history table: AN ACT FOR SHORTENING THE LANGUAGE USED I
 | --- | --- | --- | --- |
 | 1 | 1988-12-31 | revised-edition-1988 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/1903/1903-0006/InterpretationAct_1.pdf> |
 | 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/1903/1903-0006/InterpretationAct_2.pdf> |
+| 3 | 2020-12-04 | revised-edition-2020 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/1903/1903-0006/InterpretationAct_3.pdf> |
 
 | File | Provision |
 | --- | --- |
@@ -40,7 +41,7 @@ Note in the legislation history table: AN ACT FOR SHORTENING THE LANGUAGE USED I
 | [sec-022.md](sec-022.md) | Section 22. Evidence of date of assent |
 | [sec-023.md](sec-023.md) | Section 23. Exercise of power between passing and commencement of Act |
 | [sec-024.md](sec-024.md) | Section 24. Administration of Acts |
-| [sec-025.md](sec-025.md) | Section 25. References in agreements to a Department, Minister, officer or |
+| [sec-025.md](sec-025.md) | Section 25. References in agreements to a Department, Minister, officer or body |
 | [sec-026.md](sec-026.md) | Section 26. Service by post |
 | [sec-027.md](sec-027.md) | Section 27. Exercise of powers, authority and functions by a delegate |
 | [sec-028.md](sec-028.md) | Section 28. Strict compliance with prescribed forms not essential |
