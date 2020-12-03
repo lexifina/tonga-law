@@ -6,12 +6,13 @@ Attorney General's Office item 1995-0014, subject 17 - Commerce. Source: <https:
 
 Note in the legislation history table: AN ACT TO REFORM THE LAW RELATING TO COMPANIES
 
-> COMPANIES ACT AN ACT TO REFORM THE LAW RELATING TO COMPANIES Commencement [ ]
+> COMPANIES ACT AN ACT TO REFORM THE LAW RELATING TO COMPANIES Commencement [ 31 December, 1998]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 1995-10-26 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/1995/1995-0014/CompaniesAct1995_1.pdf> |
 | 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/1995/1995-0014/CompaniesAct_2.pdf> |
+| 3 | 2020-12-04 | revised-edition-2020 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/1995/1995-0014/CompaniesAct_3.pdf> |
 
 | File | Provision |
 | --- | --- |
