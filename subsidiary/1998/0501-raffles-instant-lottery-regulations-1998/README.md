@@ -10,6 +10,7 @@ Note in the legislation history table: GS 5A of 1998 - Made under section 7 of t
 | --- | --- | --- | --- |
 | 1 | 1998-08-03 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/1998/1998-0501/RafflesInstantLotteryRegulations1998_1.pdf> |
 | 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/1998/1998-0501/RafflesInstantLotteryRegulations1998_2.pdf> |
+| 3 | 2020-12-04 | revised-edition-2020 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/1998/1998-0501/RafflesInstantLotteryRegulations1998_3.pdf> |
 
 | File | Provision |
 | --- | --- |
