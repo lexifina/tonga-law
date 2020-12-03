@@ -4,16 +4,17 @@ Attorney General's Office item 1999-1700. Source: <https://www.ago.gov.to/cms/le
 
 Note in the legislation history table: GS 1A of 1999 - Made under section 399 of the Companies Act 1995
 
-> COMPANIES (LIQUIDATION) REGULATIONS MADE UNDER SECTION 399 OF THE COMPANIES ACT PRELIMINARY
+> COMPANIES (LIQUIDATION) REGULATIONS Made under section 399 of the Companies Act Commencement [8 November 1999] ____________________________________________________________________ PRELIMINARY
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 1999-04-01 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/1999/1999-1700/CompaniesLiquidationRegulations1999_1.pdf> |
 | 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/1999/1999-1700/CompaniesLiquidationRegulations1999_2.pdf> |
+| 3 | 2020-12-04 | revised-edition-2020 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/1999/1999-1700/CompaniesLiquidationRegulations1999_3.pdf> |
 
 | File | Provision |
 | --- | --- |
-| [reg-001.md](reg-001.md) | Regulation 1. Title |
+| [reg-001.md](reg-001.md) | Regulation 1. Short Title |
 | [reg-002.md](reg-002.md) | Regulation 2. Interpretation |
 | [reg-003.md](reg-003.md) | Regulation 3. Application of regulations |
 | [reg-004.md](reg-004.md) | Regulation 4. Forms |
