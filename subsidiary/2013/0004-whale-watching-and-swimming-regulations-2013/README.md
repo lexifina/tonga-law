@@ -4,12 +4,13 @@ Attorney General's Office item 2013-0004. Source: <https://www.ago.gov.to/cms/le
 
 Note in the legislation history table: Regulation was gazetted by Gazette Supplement Extraordinary 16 of 2013.
 
-> WHALE WATCHING AND SWIMMING REGULATIONS 2013 ____________________________________________________________________ IN EXERCISE of the powers conferred by section 11 of the Whale Watching and Swimming Act 2008, the Minister responsible for tourism with the consent of Cabinet, has made the following Regulations - Commencement [17 May 2013] ____________________________________________________________________
+> WHALE WATCHING AND SWIMMING REGULATIONS Made under section 11 of the Whale Watching and Swimming Act Commencement [17 May 2013] ____________________________________________________________________
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2013-05-17 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2013/2013-0004/WhaleWatchingandSwimmingRegulations2013_1.pdf> |
 | 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2013/2013-0004/WhaleWatchingandSwimmingRegulations2013_2.pdf> |
+| 3 | 2020-12-04 | revised-edition-2020 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2013/2013-0004/WhaleWatchingandSwimmingRegulations2013_3.pdf> |
 
 | File | Provision |
 | --- | --- |
