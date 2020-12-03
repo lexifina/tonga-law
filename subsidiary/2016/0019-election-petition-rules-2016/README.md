@@ -4,12 +4,13 @@ Attorney General's Office item 2016-0019. Source: <https://www.ago.gov.to/cms/le
 
 Note in the legislation history table: These Rules are made by the Chief Justice pursuant to section 29 of the Electoral Act 1989, as amended, to govern the practice and procedure in election petition proceedings.
 
-> ELECTION PETITION RULES 2016 2016 Revised Edition These Rules are made by the Chief Justice pursuant to section 29 of the Electoral Act 1989, as amended, to govern the practice and procedure in election petition proceedings. Commencement [17 June 2016]
+> ELECTION PETITION RULES These Rules are made by the Chief Justice pursuant to section 29 of the Electoral Act 1989, as amended, to govern the practice and procedure in election petition proceedings. Commencement [17th June 2016]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 1 | 2016-06-17 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2016/2016-0019/ElectionPetitionRules2016_1.pdf> |
 | 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2016/2016-0019/ElectionPetitionRules2016_2.pdf> |
+| 3 | 2020-12-04 | revised-edition-2020 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2016/2016-0019/ElectionPetitionRules2016_3.pdf> |
 
 | File | Provision |
 | --- | --- |
