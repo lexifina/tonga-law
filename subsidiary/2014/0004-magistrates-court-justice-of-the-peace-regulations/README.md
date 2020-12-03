@@ -10,6 +10,7 @@ Note in the legislation history table: GE 57/2014 This Regulations sets out the 
 | --- | --- | --- | --- |
 | 1 | 2014-10-16 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2014/2014-0004/MagistratesCourtJusticeofthePeaceRegulations_1.pdf> |
 | 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2014/2014-0004/MagistratesCourtJusticeofthePeaceRegulations_2.pdf> |
+| 3 | 2020-12-04 | revised-edition-2020 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2014/2014-0004/MagistratesCourtJusticeofthePeaceRegulations_3.pdf> |
 
 | File | Provision |
 | --- | --- |

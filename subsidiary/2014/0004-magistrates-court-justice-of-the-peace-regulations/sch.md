@@ -4,12 +4,13 @@ PEACE (JP)
 Important explanatory notes - please read carefully
 Application:
 -Unless there are exceptional circumstances, this application form MUST be completed in full. Please use block letters.
-Applicants:
--Must be 35 years of age or above at date of appointment. -Must be a Tongan citizen by birth, descent or by grant of citizenship.
+Applicants: -Must be 35 years of age or above at date of appointment.
+-Must be a Tongan citizen by birth, descent or by grant of citizenship.
 -Be of good character and be a fit and proper person. They must be respected and have good standing in society and their community.
 -Have good knowledge of local customs, cultures and traditions. It is desirable if applicants can demonstrate experience or service in a large company/organization or government department or agency.
 -Normally have resided in the nominated area of appointment for at least the last 2 years consecutively.
--Must have three referees. -Must consent to a Police and Records check.
+-Must have three referees.
+-Must consent to a Police and Records check.
 Referees:
 -Must be persons of good standing in the community.
 -Must have known you well for more than 5 years (do not include referees who have known you for less than 5 years).
