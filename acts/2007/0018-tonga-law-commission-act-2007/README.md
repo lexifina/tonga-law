@@ -6,11 +6,12 @@ Attorney General's Office item 2007-0018, subject 01 - Basic Laws. Source: <http
 
 Note in the legislation history table: AN ACT TO REVISE, REVIEW AND REFORM THE LAWS OF TONGA, AND FOR RELATED MATTERS
 
-> TONGA LAW COMMISSION ACT 2007 AN ACT TO REVISE, REVIEW AND REFORM THE LAWS OF TONGA, AND FOR RELATED MATTERS Commencement [not yet in force]
+> TONGA LAW COMMISSION ACT AN ACT TO REVISE, REVIEW AND REFORM THE LAWS OF TONGA, AND FOR RELATED MATTERS Commencement [not yet in force]
 
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2007/2007-0018/TongaLawCommissionAct2007_2.pdf> |
+| 3 | 2020-12-04 | revised-edition-2020 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/2007/2007-0018/TongaLawCommissionAct2007_3.pdf> |
 
 | File | Provision |
 | --- | --- |
