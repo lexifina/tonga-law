@@ -12,6 +12,7 @@ Note in the legislation history table: AN ACT TO DECLARE THE LAW OF EVIDENCE
 | --- | --- | --- | --- |
 | 1 | 1988-12-31 | revised-edition-1988 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/1924/1924-0011/EvidenceAct_1.pdf> |
 | 2 | 2016-12-31 | revised-edition-2016 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/1924/1924-0011/EvidenceAct_2.pdf> |
+| 3 | 2020-12-04 | revised-edition-2020 | <https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/1924/1924-0011/EvidenceAct_3.pdf> |
 
 | File | Provision |
 | --- | --- |
