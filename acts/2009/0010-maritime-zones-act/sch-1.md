@@ -13,7 +13,7 @@ Article 4 - Outer limit of the territorial sea
 The outer limit of the territorial sea is the line every point of which is at a distance from the nearest point of the baseline equal to the breadth of the territorial sea.
 Article 5 - Normal baseline
 Except where otherwise provided in this Convention, the normal baseline for measuring the breadth of the territorial sea is the low-water line along the coast as marked on large-scale charts officially recognized by the coastal State.
-Article 6 - Reefs
+Page 20 2020 Revised Edition Article 6 - Reefs
 In the case of islands situated on atolls or of islands having fringing reefs, the baseline for measuring the breadth of the territorial sea is the seaward low-water line of the reef, as shown by the appropriate symbol on charts officially recognized by the coastal State.
 Article 7- Straight baselines
 1In localities where the coastline is deeply indented and cut into, or if there is a fringe of islands along the coast in its immediate vicinity, the method of straight baselines joining appropriate points may be employed in drawing the baseline from which the breadth of the territorial sea is measured.
@@ -22,7 +22,7 @@ Article 7- Straight baselines
 4Straight baselines shall not be drawn to and from low-tide elevations, unless lighthouses or similar installations which are permanently above sea level have been built on them or except in instances where the drawing of baselines to and from such elevations has received general international recognition.
 5Where the method of straight baselines is applicable under paragraph 1, account may be taken, in determining particular baselines, of economic interests peculiar to the region concerned, the reality and the importance of which are clearly evidenced by long usage.
 6 The system of straight baselines may not be applied by a State in such a manner as to cut off the territorial sea of another State from the high seas or an exclusive economic zone.
-Article 8 - Internal waters
+2020 Revised Edition Page 21 Article 8 - Internal waters
 1 Except as provided in Part IV, waters on the landward side of the baseline of the territorial sea form part of the internal waters of the State.
 2Where the establishment of a straight baseline in accordance with the method set forth in article 7 has the effect of enclosing as internal waters areas which had not previously been considered as such, a right of innocent passage as provided in this Convention shall exist in those waters.
 Article 9 - Mouths of rivers
@@ -32,7 +32,8 @@ Article 10 - Bays
 2For the purposes of this Convention, a bay is a well-marked indentation whose penetration is in such proportion to the width of its mouth as to contain land-locked waters and constitute more than a mere curvature of the coast. An indentation shall not, however, be regarded as a bay unless its area is as large as, or larger than, that of the semi-circle whose diameter is a line drawn across the mouth of that indentation.
 3For the purpose of measurement, the area of an indentation is that lying between the low-water mark around the shore of the indentation and a line joining the low-water mark of its natural entrance points. Where, because of the presence of islands, an indentation has more than one mouth, the semi-circle shall be drawn on a line as long as the sum total of the lengths of the lines across the different mouths. Islands within an indentation shall be included as if they were part of the water area of the indentation.
 4 If the distance between the low-water marks of the natural entrance points of a bay does not exceed 24 nautical miles, a closing line may be drawn between these two low-water marks, and the waters enclosed thereby shall be considered as internal waters.
-5 Where the distance between the low-water marks of the natural entrance points of a bay exceeds 24 nautical miles, a straight baseline of 24 nautical miles shall be drawn within the bay in such a manner as to enclose the maximum area of water that is possible with a line of that length.
+5 Where the distance between the low-water marks of the natural entrance points of a bay exceeds 24 nautical miles, a straight baseline of 24 nautical miles shall be drawn
+Page 22 2020 Revised Edition within the bay in such a manner as to enclose the maximum area of water that is possible with a line of that length.
 6The foregoing provisions do not apply to so-called "historic" bays, or in any case where the system of straight baselines provided for in article 7 is applied.
 Article 11 - Ports
 For the purpose of delimiting the territorial sea, the outermost permanent harbour works which form an integral part of the harbour system are regarded as forming part of the coast. Off-shore installations and artificial islands shall not be considered as permanent harbour works.
@@ -44,7 +45,8 @@ Article 13 - Low-tide elevations
 Article 14 - Combination of methods for determining baselines
 The coastal State may determine baselines in turn by any of the methods provided for in the foregoing articles to suit different conditions.
 Article 15 - Delimitation of the territorial sea between States with opposite or adjacent coasts
-Where the coasts of two States are opposite or adjacent to each other, neither of the two States is entitled, failing agreement between them to the contrary, to extend its territorial sea beyond the median line every point of which is equidistant from the nearest points on the baselines from which the breadth of the territorial seas of each of the two States is measured. The above provision does not apply, however, where it is necessary by reason of historic title or other special circumstances to delimit the territorial seas of the two States in a way which is at variance therewith.
+Where the coasts of two States are opposite or adjacent to each other, neither of the two States is entitled, failing agreement between them to the contrary, to extend its territorial sea beyond the median line every point of which is equidistant from the nearest points on the baselines from which the breadth of the territorial seas of each
+2020 Revised Edition Page 23 of the two States is measured. The above provision does not apply, however, where it is necessary by reason of historic title or other special circumstances to delimit the territorial seas of the two States in a way which is at variance therewith.
 Article 16 - Charts and lists of geographical coordinates
 1 The baselines for measuring the breadth of the territorial sea determined in accordance with articles 7, 9 and 10, or the limits derived therefrom, and the lines of delimitation drawn in accordance with articles 12 and 15 shall be shown on charts of a scale or scales adequate for ascertaining their position. Alternatively, a list of geographical coordinates of points, specifying the geodetic datum, may be substituted.
 2 The coastal State shall give due publicity to such charts or lists of geographical coordinates and shall deposit a copy of each such chart or list with the Secretary-General of the United Nations.
@@ -58,7 +60,8 @@ Article 18 - Meaning of passage
 (b) proceeding to or from internal waters or a call at such roadstead or port facility.
 2 Passage shall be continuous and expeditious. However, passage includes stopping and anchoring, but only in so far as the same are incidental to ordinary navigation or are rendered necessary by force majeure or distress or for the purpose of rendering assistance to persons, ships or aircraft in danger or distress.
 Article 19 - Meaning of innocent passage
-1 Passage is innocent so long as it is not prejudicial to the peace, good order or security of the coastal State. Such passage shall take place in conformity with this Convention and with other rules of international law. 2 Passage of a foreign ship shall be considered to be prejudicial to the peace, good order or security of the coastal State if in the territorial sea it engages in any of the following activities -
+1 Passage is innocent so long as it is not prejudicial to the peace, good order or security of the coastal State. Such passage shall take place in conformity with this Convention and with other rules of international law.
+Page 24 2020 Revised Edition 2 Passage of a foreign ship shall be considered to be prejudicial to the peace, good order or security of the coastal State if in the territorial sea it engages in any of the following activities -
 (a) any threat or use of force against the sovereignty, territorial integrity or political independence of the coastal State, or in any other manner in violation of the principles of international law embodied in the Charter of the United Nations;
 (b) any exercise or practice with weapons of any kind;
 (c) any act aimed at collecting information to the prejudice of the defence or security of the coastal State;
@@ -78,6 +81,7 @@ Article 21 - Laws and regulations of the coastal State relating to innocent pass
 (a) the safety of navigation and the regulation of maritime traffic;
 (b) the protection of navigational aids and facilities and other facilities or installations;
 (c) the protection of cables and pipelines;
+2020 Revised Edition Page 25
 (d) the conservation of the living resources of the sea;
 (e) the prevention of infringement of the fisheries laws and regulations of the coastal State;
 (f) the preservation of the environment of the coastal State and the prevention, reduction and control of pollution thereof;
@@ -96,7 +100,8 @@ Article 22 - Sea lanes and traffic separation schemes in the territorial sea
 (d) the density of traffic.
 4 The coastal State shall clearly indicate such sea lanes and traffic separation schemes on charts to which due publicity shall be given.
 Article 23 - Foreign nuclear-powered ships and ships carrying nuclear or other inherently dangerous or noxious substances
-Foreign nuclear-powered ships and ships carrying nuclear or other inherently dangerous or noxious substances shall, when exercising the right of innocent passage through the territorial sea, carry documents and observe special precautionary measures established for such ships by international agreements.
+Foreign nuclear-powered ships and ships carrying nuclear or other inherently dangerous or noxious substances shall, when exercising the right of innocent
+Page 26 2020 Revised Edition passage through the territorial sea, carry documents and observe special precautionary measures established for such ships by international agreements.
 Article 24 - Duties of the coastal State
 1 The coastal State shall not hamper the innocent passage of foreign ships through the territorial sea except in accordance with this Convention. In particular, in the application of this Convention or of any laws or regulations adopted in conformity with this Convention, the coastal State shall not -
 (a) impose requirements on foreign ships which have the practical effect of denying or impairing the right of innocent passage; or
@@ -111,7 +116,7 @@ Article 26 - Charges which may be levied upon foreign ships
 2 Charges may be levied upon a foreign ship passing through the territorial sea as payment only for specific services rendered to the ship. These charges shall be levied without discrimination.
 SUBSECTION B
 RULES APPLICABLE TO MERCHANT SHIPS AND GOVERNMENT SHIPS OPERATED FOR COMMERCIAL PURPOSES
-Article 27 - Criminal jurisdiction on board a foreign ship
+2020 Revised Edition Page 27 Article 27 - Criminal jurisdiction on board a foreign ship
 1The criminal jurisdiction of the coastal State should not be exercised on board a foreign ship passing through the territorial sea to arrest any person or to conduct any investigation in connection with any crime committed on board the ship during its passage, save only in the following cases -
 (a) if the consequences of the crime extend to the coastal State;
 (b) if the crime is of a kind to disturb the peace of the country or the good order of the territorial sea;
@@ -124,7 +129,7 @@ Article 27 - Criminal jurisdiction on board a foreign ship
 Article 28 - Civil jurisdiction in relation to foreign ships
 1 The coastal State should not stop or divert a foreign ship passing through the territorial sea for the purpose of exercising civil jurisdiction in relation to a person on board the ship.
 2 The coastal State may not levy execution against or arrest the ship for the purpose of any civil proceedings, save only in respect of obligations or liabilities assumed or incurred by the ship itself in the course or for the purpose of its voyage through the waters of the coastal State.
-3 Paragraph 2 is without prejudice to the right of the coastal State, in accordance with its laws, to levy execution against or to arrest, for the purpose of any civil proceedings, a foreign ship lying in the territorial sea, or passing through the territorial sea after leaving internal waters.
+Page 28 2020 Revised Edition 3 Paragraph 2 is without prejudice to the right of the coastal State, in accordance with its laws, to levy execution against or to arrest, for the purpose of any civil proceedings, a foreign ship lying in the territorial sea, or passing through the territorial sea after leaving internal waters.
 SUBSECTION C
 RULES APPLICABLE TO WARSHIPS AND OTHER GOVERNMENT SHIPS OPERATED FOR NON-COMMERCIAL PURPOSES
 Article 29 - Definition of warships
@@ -135,9 +140,11 @@ Article 31 - Responsibility of the flag State for damage caused by a warship or 
 The flag State shall bear international responsibility for any loss or damage to the coastal State resulting from the non-compliance by a warship or other government ship operated for non-commercial purposes with the laws and regulations of the coastal State concerning passage through the territorial sea or with the provisions of this Convention or other rules of international law.
 Article 32 - Immunities of warships and other government ships operated for non-commercial purposes
 With such exceptions as are contained in subsection A and in articles 30 and 31, nothing in this Convention affects the immunities of warships and other government ships operated for non-commercial purposes.
-SECTION 4
-CONTIGUOUS ZONE Article 33 - Contiguous zone
+2020 Revised Edition Page 29 SECTION 4
+CONTIGUOUS ZONE
+Article 33 - Contiguous zone
 1In a zone contiguous to its territorial sea, described as the contiguous zone, the coastal State may exercise the control necessary to -
 (a) prevent infringement of its customs, fiscal, immigration or sanitary laws and regulations within its territory or territorial sea;
 (b) punish infringement of the above laws and regulations committed within its territory or territorial sea.
 2 The contiguous zone may not extend beyond 24 nautical miles from the baselines from which the breadth of the territorial sea is measured.
+Page 30 2020 Revised Edition
