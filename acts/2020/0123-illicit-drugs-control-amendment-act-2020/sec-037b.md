@@ -1,0 +1,2 @@
+# Section 37B. Prosecutions
+In any proceedings against any person in respect of any offence against this Act in which it is proved that he had in his possession any illicit drug, controlled chemical or equipment, or utensil, or did any act in relation to any illicit drug, controlled chemical or equipment, or utensil which would have amounted to that offence, the burden of proof shall lie on him.".
