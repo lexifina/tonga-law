@@ -9,6 +9,7 @@ Note in the legislation history table: 2016 Revised Edition GS 43/2008 Made unde
 | Version | In force | Basis | PDF |
 | --- | --- | --- | --- |
 | 2 | 2020-12-04 | revised-edition-2020 | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2008/2008-2108/EmergencyPowersRegulations_2.pdf> |
+| 1 | 2021-04-14 | commencement | <https://www.ago.gov.to/cms/images/LEGISLATION/SUBORDINATE/2008/2008-2108/EmergencyPowersRegulations_1.pdf> |
 
 | File | Provision |
 | --- | --- |

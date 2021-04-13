@@ -1,5 +1,5 @@
-Chapter 7.03.03
-2020 Revised Edition
+Chapter 20.06.4
+2016 Revised Edition
 EMERGENCY POWERS REGULATIONS
 to
 EMERGENCY POWERS REGULATIONS1
@@ -18,10 +18,12 @@ Commencement [5th September 2008]
 (vi) regulate the movement or conduct of a person or class of persons;
 (vii) arrest any person who fails to comply with any order;
 (viii) with or without warrant, stop and search any person, or enter and search
-any premises, or stop, board and search any vessel, vehicle or aircraft, and seize evidence, provided that this power shall only be exercised by members of the Tonga Police Force; (ix) without warrant, arrest any person suspected on reasonable grounds of threatening public safety or public order;
+any premises, or stop, board and search any vessel, vehicle or aircraft, and seize evidence, provided that this power shall only be exercised by members of the Tonga Police Force;
+(ix) without warrant, arrest any person suspected on reasonable grounds of threatening public safety or public order;
 (x) detain any arrested person in accordance with the Bail Act 1990;
 (xi) use such force as may be reasonable necessary to secure public safety and maintain public order.
 6. The Emergency Powers (Public Safety & Public Order) Regulations 2007 are hereby repealed.
+to
 ENDNOTES
 1 GS 43/2008
 2 These Regulations are no longer in force but are included in the Revised Edition as a precedent.
