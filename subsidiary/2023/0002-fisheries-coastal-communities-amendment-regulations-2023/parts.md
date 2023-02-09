@@ -1,0 +1,32 @@
+# Parts and headings
+- "60. SPECIAL MANAGEMENT AREA (SMA) OF OKOA (Vava'u)
+- Points Latitudes Longitudes
+- Points Latitudes Longitudes
+- Points Latitudes Longitudes
+- 61. SPECIAL MANAGEMENT AREA (SMA) OF LOTOFOA (Ha'apai)
+- Points Latitudes Longitudes
+- 62. SPECIAL MANAGEMENT AREA (SMA) OF FOTUA (Ha'apai)
+- 63. SPECIAL MANAGEMENT AREA (SMA) OF FANGALE'OUNGA (Ha'apai)
+- 64. SPECIAL MANAGEMENT AREA (SMA) OF FOTUHA'A (Ha'apai)
+- "29. SPECIAL MANAGEMENT AREA (SMA) OF HOUMA ('Eua)
+- Points Latitudes Longitudes
+- Points Latitudes Longitudes
+- Points Latitudes Longitudes
+- Map 6: Amendment of Houma SMA Boundary
+- "30. SPECIAL MANAGEMENT AREA (SMA) OF TUFUVAI ('Eua)
+- Points Latitudes Longitudes
+- Points Latitudes Longitudes
+- "41. SPECIAL MANAGEMENT AREA (SMA) OF MAKAVE (Vava'u)
+- Points Latitudes Longitudes
+- Points Latitudes Longitudes
+- Points Latitudes Longitudes
+- "42. SPECIAL MANAGEMENT AREA (SMA) OF NUAPAPU (Vava'u)
+- Points Latitudes Longitudes
+- Points Latitudes Longitudes
+- "48. SPECIAL MANAGEMENT AREA (SMA) OF MAKAUNGA (Tongatapu)
+- Points Latitudes Longitudes
+- Points Latitudes Longitudes
+- "
+- "50. SPECIAL MANAGEMENT AREA (SMA) OF 'OLO'UA (Vava'u)
+- Points Latitudes Longitudes
+- Points Latitudes Longitudes
