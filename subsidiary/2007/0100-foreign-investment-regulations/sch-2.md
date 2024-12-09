@@ -1,5 +1,13 @@
 # SCHEDULE 2
-(Regulation 4)
+(Regulation 7)
 RESTRICTED LIST
-NoBusiness activity Condition.
-1. Commercial fishing comprising: Subject to their respective Resource Tuna fishing Management Plan Bottom fishing in water deeper (administered by the Ministry of than 500m Fisheries) Other deep water fishing not less than 100 m 2. Aquaculture Subject to the requirements of the Pesticide Act Agricultural supply store distributing 3. seeds, fertilizers, chemicals. Subject to requirements of the Education Act 4. Education facility Subject to the requirements of the Public Medical or Health activity Health Act; Therapeutic Goods Act; Nursing Act; Medical and Dental Practices Act; Pharmacy Act; Health Practitioners Review Act.
+Item Activity Conditions
+1.Fishing comprising any of the (a)At least 30% equity held by Tongan following- national.
+(a) industrial-scale fishing for (b)The foreign investor shall have at least bigeye, albacore, and $500,000 in owner's contribution or yellowfin tuna (and paid-up capital for companies in the associated pelagic fish) and form of cash from the operational date, industrial-scale fishing for to be fully brought into Tonga within skipjack tuna the implementation period. (PACSIC 0311_01; PACSIC 0311_02)
+(b) marine fishing on a commercial basis, in the form of bottom fishing in water of depth more than 500 metres (PACSIC 0311_99)
+(c) other deep-water marine fishing on a commercial basis not less than 100 metres. (PACSIC 0311_99)
+2. Retail sale in non-specialised Foreign investor shall have at least stores with food, beverages or $250,000 in owner's contribution or paid-tobacco predominating. up capital for companies in form of cash from the operational date, to be fully (PACSIC 4711_01) brought into Tonga within the implementation period. 3. Any of the following (a)At least 30% equity held by Tongan activities: national(s).
+(a) growing of fruit bearing (b)Foreign investor shall have at least vegetables in the form of $250,000 in owner's contribution or squash (PACSIC paid-up capital for companies in the 0113_02) form of cash from the operational date, to be fully brought into Tonga
+(b) growing of perennial within the implementation period. crops in the form of pandanus (PACSIC 0129_99)
+(c) growing of kava (PACSIC 0128_02)
+(d) silviculture and other forestry activities relating to paper mulberry (PACSIC 0210_99) and sandalwood (PASCIC 0210_04)

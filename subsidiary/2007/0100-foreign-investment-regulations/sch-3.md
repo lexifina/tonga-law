@@ -1,14 +1,14 @@
 # SCHEDULE 3
-(Regulation 15)
-FEES
-Item Activity When payable Fee $ 1. Application for a certificate When application is $100 made 2 Application to amend a certificate. When application is $15 made
-3 Application to transfer a certificate When application is $45 made 4 Inspection of Foreign Investment Prior to inspection $10 Register
-5 Copying of Foreign Investment Register Upon application for $10 copy
-FORMS
-FORM 1
-Ministry of Labour, Commerce & Industries
-P.O. Box 110, Nuku'alofa, Tonga Tel: (676) 27302 Fax: (676) 23887 E-Mail: secretary@mlci.gov.to
-APPLICATION FORM
-for
-FOREIGN INVESTMENT REGISTRATION CERTIFICATE
-Notes in italics in this form are intended for general guidance only
+(Regulation 9)
+PRESCRIBED FEES
+Item Section of Activity Fee Due the Act ($TOP)
+1. 13 Application issue of certificate 500 On filing
+2. 16 Application to transfer of certificate 400 On filing
+3. 21 Notice of change of information 50 On filing
+4. 22 Filing of annual status report No fee On filing
+5. 22(4)(e) Late filing fee for annual status report 250 On filing
+6. 23 Notice of cessation of business activity No fee Not applicable
+7. 24(6) Application to reinstate foreign 300 On filing investment registration certificate
+8. 30(4)(a) Search or inspection of register No fee Not applicable
+9. 30(4)(b) Copy of extract from register No fee Not applicable
+10. 41 Re-issue of existing certificate No fee Not applicable
