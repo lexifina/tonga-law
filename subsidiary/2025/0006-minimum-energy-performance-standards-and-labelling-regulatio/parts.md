@@ -1,0 +1,10 @@
+# Parts and headings
+- PART I - PRELIMINARY (before reg-001)
+- PART II - MEPSL REGULATIONS (before reg-003)
+- PART III - INSPECTIONS (before reg-007)
+- PART IV - INVESTIGATIONS (before reg-010)
+- PART V - COMPLAINTS (before reg-012)
+- PART VI - MONITORING AND COMPLIANCE (before reg-017)
+- PART VII - REGISTERS (before reg-019)
+- PART VIII - OFFENCES AND PENALTIES (before reg-020)
+- PART IX - MISCELLANEOUS (before reg-025)
