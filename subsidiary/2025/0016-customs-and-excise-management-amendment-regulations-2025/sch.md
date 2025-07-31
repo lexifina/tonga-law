@@ -1,0 +1,21 @@
+# SCHEDULE
+FORM C18A FORM C24
+Customs and Excise Management Regulations 2008 Regulation 92(2)(a) Form 24 - Warehouse License Application
+To the Tongan Customs Service at ...
+1. Name of Applicant ... Note: a) Registered company; full registered name to be shown b) Partnership/Sole Trader: full name of all persons involved and trading name if applicable, their articles of association are to be included in the application c) Tax Identification Number (TIN) to be included 2. Application is hereby made for a warehouse license under Section 54 of the Customs and Excise Management Act 2007 for the storage of imported goods or excisable goods manufactured in a manufacturing area, of a kind that are subject to duty, and on which duty has to be paid. 3. Address of principle place of business of applicant ... 4. Address of other places at which the applicant carries on, or proposes to carry on, business: ... ... ... Note: a) State full location, postal address, telephone number in each place of business b) Indicate the nature of business at each place 5. Description of area to be licensed ... ... ... Note: A detailed plan of the area should accompany this application. The plan should contain specific reference at any place where customs controlled goods will be sorted or manufactured. Full details should be provided for any buildings/structures including dimensions, windows, doors and nature of construction. 6. Specify activity to be undertaken in the area to be licensed and the hours of operation ... ... 7. Any particular security measures that will be applied to the area to be licensed: ... ... 8. Details of procedures and records used to account for the manufactured, movement and storage of goods subject to the control of customs: ... ... 9. Details of imported goods to be stored in the area or excisable goods to be manufactured or stored in the area to be l licensed. ... ... 10. Has any member of your Management or Staff been convicted of a criminal offence? YES ☐ NO ☐ Please provide Police Records for each member of Management and your staff. 11. Please provide Reference Letters from your local Pastor and the Town Officer, recommending your character. 12. Details of contact person for purposes of discussing this application: Name: ... Phone Number... Email Address... General Information: a) In the case of an area licensed, an annual license fee of $50 shall be payable in accordance with Regulation 97 of the Customs and Excise Management Regulations 2008. b) A form of security in accordance with Part 9 of the Customs and Excise Management Act 2007 is required.
+I hereby declare that the particulars contained in this application are true and correct.
+Signature of Applicant:………………………………………………………………………………………………….. Date:……………………………………………………………………………………………………………………….
+FORM C29
+CUSTOMS AND EXCISE MANAGEMENT REGULATIONS 2008 Regulation 129 Form C29 - Application for Brokers License
+I HEREBY APPLY FOR THE GRANT OF A LICENSE TO ACT AS A CUSTOMS BROKER NAME, ADDRESS AND OCCUPATION Given Names Family Name Address Date of Birth Occupation Telephone Number Email Address NAME AND ADDRESS OF EMPLOYER Name Telephone Number Address
+EDUCATIONAL, QUALIFICATIONS, EXPERIENCE AND BACKGROUND Educational Qualifications
+Relevant Experience (Duties, Period of Service etc)
+Names and Period of Employment of Previous Employers
+Has any member of your immediate family, Management or staff been arrested, investigated, searched by authorities of their premises, prosecuted or convicted of a criminal offence?
+Please enclose your sealed Police Record to this application (If this application relates to a Company, please provide Police Records for each person that will be employed by the Company to conduct Customs Broker processing work)
+Please provide Reference Letters from your local Pastor and the Town Officer recommending your character.
+Specify the Place(s) where you propose to Act as a Customs Broker
+Do you intend to Act as a Customs Broker in your own right for Owners of Goods for the purposes of the Customs Act?
+Yes No
+DECLARATION I declare that the statements made above are true and complete. Signature and Date Made at Nuku'alofa this 1 day of August 2025.
+Hon. Mateni Tapueluelu Minister responsible for Revenue and Customs
