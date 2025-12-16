@@ -1,0 +1,2 @@
+# Parts and headings
+- STANDARD LICENSE CONDITIONS
