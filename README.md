@@ -59,6 +59,7 @@ The first version of each act is the "oldest version available", credited to the
 - Wording is compared word for word between editions after quotes, dashes and spaces are normalised, so a change of layout alone is not a change.
 - The newest version was compared word by word with the 2020 Revised Edition PDF; every word of its body is present.
 - History is append-only: no merge commits, no commit dated in the future, and every commit's trailers parse.
+- [vulnerabilities/](vulnerabilities/): possible drafting mistakes in this law, found by global-law's detectors and checked by hand. Not run yet.
 
 ## What it does not show
 
@@ -79,6 +80,10 @@ The first version of each act is the "oldest version available", credited to the
 See [`LICENSE`](LICENSE). The Office allows private use and asks commercial users for permission; Lexifina relies instead on the Copyright Act (Cap. 17.05), s. 5(b), under which no official text of a legislative nature is protected by copyright in Tonga. Lexifina's own contributions (the arrangement of the history, the commit messages, the tables and the tools) are CC0 1.0.
 
 No model wrote, translated or corrected legal text, and no model runs at build time; the scripts were written by Claude Code under Lexifina's direction (see [`REPRODUCE.md`](REPRODUCE.md)).
+
+## Visualisations
+
+- [visualisations/](visualisations/): charts drawn from this repository. Not drawn yet.
 
 ## More
 
