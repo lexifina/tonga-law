@@ -5,13 +5,13 @@
 <img alt="Tongan law in this repository: what it holds, changes by the year they took effect, completeness against the official sources, and the correctness of what is held" src="data/effort-light.svg" width="880">
 </picture>
 
-The law of Tonga as a git history: one file per provision (a clause of the Constitution or a section of the Criminal Offences Act, with each act's Parts headings and Schedule in files of their own), one commit per version on the day it took effect, and the Act that made each change as the commit's author. `git blame` names the Act behind every clause; `git log` lists every change to a clause; picking a date gives the text in force that day.
+The law of Tonga as a git history: one file per provision (a clause of the Constitution, a section of an Act, a regulation or rule of subsidiary legislation, with each law's Parts headings and Schedules in files of their own), one commit per version on the day it took effect, and the Act that made each change as the commit's author. `git blame` names the Act behind every clause; `git log` lists every change to a clause; picking a date gives the text in force that day.
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Tonga's national law, which global-law reads at `tonga/national/acts/`.
 
-**What is in it now:** the Constitution of Tonga, with 17 versions, and the Criminal Offences Act, with 18, each from the 1988 Revised Edition (31 December 1988) to the 2020 Revised Edition (4 December 2020): 35 versions, made by 29 amending Acts and the three editions, in 340 provision files. [`data/versions.json`](data/versions.json) lists every version with its source PDF, [`data/laws.csv`](data/laws.csv) every Act the editions name, and each act's folder has a `README.md` listing its provisions.
+**What is in it now:** the Constitution and the Criminal Offences Act with their full amendment history; every other Act of the Attorney General's Office catalogue (Evidence Act, Land Act and the rest) in its 1988, 2016 and 2020 Revised Edition texts; the subsidiary legislation the catalogue lists; and the amending Acts since 2020 as enacted. Each law's folder has a `README.md` with its versions, their days and PDFs. Layout and dating rules: [`STRUCTURE.md`](STRUCTURE.md).
 
-The Constitution is in [`constitution/`](constitution/) (`constitution/cl-007.md` is clause 7, Freedom of the press) and the Criminal Offences Act in [`criminal-offences/`](criminal-offences/) (`sec-<number>.md`).
+The Constitution is in [`constitution/`](constitution/) (`constitution/cl-007.md` is clause 7, Freedom of the press); Acts are in `acts/<year>/<NNNN>-<slug>/` by the Office's item number (the Criminal Offences Act in [`acts/1924/0010-criminal-offences/`](acts/1924/0010-criminal-offences/), `sec-<number>.md`) and subsidiary legislation in `subsidiary/<year>/<NNNN>-<slug>/`.
 
 The text is in English, as the Attorney General's Office prints it in its Revised Editions. The Office also publishes each edition in Tongan, and the Tongan text prevails in a conflict (Interpretation Act, s. 21); it is not part of this record.
 
@@ -57,23 +57,23 @@ The first version of each act is the "oldest version available", credited to the
 
 - `tools/check_repo.py` reads every version back from git on the day it took effect and on the day before, and compares it with the corpus the repository was built from (its sha256 is in [`data/corpus.sha256`](data/corpus.sha256)). [`REPRODUCE.md`](REPRODUCE.md) does not yet record a run for this build, nor a second build.
 - Wording is compared word for word between editions after quotes, dashes and spaces are normalised, so a change of layout alone is not a change.
-- The newest version was compared word by word with the 2020 Revised Edition PDF; every word of its body is present.
+- For the Constitution and the Criminal Offences Act, the newest version was compared word by word with the 2020 Revised Edition PDF; every word of its body is present. The other laws are each PDF's text layer as published, not yet checked this way.
 - History is append-only: no merge commits, no commit dated in the future, and every commit's trailers parse.
 - [vulnerabilities/](vulnerabilities/): possible drafting mistakes in this law, found by global-law's detectors and checked by hand. Not run yet.
 
 ## What it does not show
 
-- **Every other Act of Tonga.** Two acts are here.
-- **Amendments since the 2020 Revised Edition**, such as the Constitution's amending Acts of 2018, 2021 and 2025 and the Criminal Offences amendments of 2022 and 2025.
+- **Amendments since the 2020 Revised Edition applied to the Acts they amend.** The amending Acts are here as enacted, in their own folders; the consolidated texts stop at the 2020 Revised Edition.
+- **Changes between editions** for Acts other than the Constitution and the Criminal Offences Act: each edition is one version.
 - **Text before the 1988 Revised Edition.** The 1875 Constitution as granted and earlier texts are not online in an official version.
 - **Text between editions** where several Acts changed a provision (see Dates).
-- **The Tongan text**, subsidiary legislation and case law are not part of this record.
+- **The Tongan text** and case law are not part of this record, nor scanned PDFs with no text layer.
 
 ## Sources
 
 | Source | Kind | Past versions | Notes |
 | --- | --- | --- | --- |
-| [Tongan Legislation](https://www.ago.gov.to/cms/legislation/current-revised-edition/by-title.html) (Attorney General's Office) | Official Revised Editions and legislation history tables | yes, the 1988, 2016 and 2020 Revised Editions | One PDF per act and edition, read from its text layer; editorial notes and endnote markers used only to date and credit changes; retrieved on 28 October 2026 |
+| [Tongan Legislation](https://www.ago.gov.to/cms/legislation/current-revised-edition/by-title.html) (Attorney General's Office) | Official Revised Editions and legislation history tables | yes, the 1988, 2016 and 2020 Revised Editions | One PDF per act and edition, read from its text layer; editorial notes and endnote markers used only to date and credit changes; retrieved on 28 October and 27 November 2026 |
 
 ## Licence
 

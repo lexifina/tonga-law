@@ -44,6 +44,7 @@ When a law gives no date of its own, the default rule applies: Interpretation Ac
 - Corpus: sha256 `d39003419b19eb935210fa61e48c38e5839618664ab0003822e4b6e165c80501` (467984 bytes).
 - Builder blob hashes (`git hash-object`): `build.py` `a4faa25af85facb64b956b372f6b528aafdd7ec1`, `check.py` `3e59cb6f05eccb94a9ec14431a7f6781221e83ef`, `on.py` `644a6c0857fbcc72562032b58d57aa113fee0641`.
 - Python 3.12.10; git version 2.46.0.windows.1.
+- Every other law (from 2026-11-27): `scripts/tonga-law/runner/` in Lexifina's code. `tg_fetch.py` reads the A-Z "by title" catalogue pages (each law's legislation history table, its subsidiary legislation and its amending Acts) and fetches each English version PDF, one request in flight at first, at least 1 s apart; `tg_build.py` reads each PDF's text layer with `layout.py` and appends one commit per version, dated as `STRUCTURE.md` says. The Constitution and the Criminal Offences Act keep the history above; the Criminal Offences Act moved to `acts/1924/0010-criminal-offences/` in one pure-rename commit.
 
 ## Checks
 
