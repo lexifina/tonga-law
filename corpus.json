@@ -1,0 +1,26 @@
+{
+  "corpus": "to/national/acts",
+  "name": "Tonga law: the Constitution, the Acts and subsidiary legislation of Tonga as the Attorney General's Office publishes them (1988, 2016 and 2020 Revised Editions, and Acts as enacted since)",
+  "label": "Tonga",
+  "language": "en",
+  "dates": {
+    "commit": "in-force",
+    "other_trailers": [
+      "In-force-basis",
+      "Source",
+      "Kind",
+      "Item"
+    ],
+    "time": "12:00 Pacific/Tongatapu"
+  },
+  "in_force_trailer": "In-force",
+  "has_future_branch": false,
+  "author": "the Act that made the change when known; else \"Attorney General's Office of Tonga (Tongan Legislation)\"",
+  "citation": {
+    "file": "((?:acts|subsidiary)/[0-9]{4}/[^/]+|constitution)/(?:sec|cl|reg|rule|bylaw)-0*([0-9]+[a-z]*)\\.md",
+    "cites": "(^|[^0-9])(section|s\\.?|clause|cl\\.?|regulation|reg\\.?|rule|r\\.?) ?{n}\\b"
+  },
+  "sources": [
+    "https://www.ago.gov.to/cms/legislation/current-revised-edition/by-title.html"
+  ]
+}
