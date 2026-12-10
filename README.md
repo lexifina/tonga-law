@@ -79,7 +79,7 @@ The first version of each act is the "oldest version available", credited to the
 
 See [`LICENSE`](LICENSE). The Office allows private use and asks commercial users for permission; Lexifina relies instead on the Copyright Act (Cap. 17.05), s. 5(b), under which no official text of a legislative nature is protected by copyright in Tonga. Lexifina's own contributions (the arrangement of the history, the commit messages, the tables and the tools) are CC0 1.0.
 
-No model wrote, translated or corrected legal text, and no model runs at build time; the scripts were written by Claude Code under Lexifina's direction (see [`REPRODUCE.md`](REPRODUCE.md)).
+No model wrote, translated or corrected legal text, and no model runs at build time; the scripts were written by an AI model under Lexifina's direction (see [`REPRODUCE.md`](REPRODUCE.md)).
 
 ## Visualisations
 
