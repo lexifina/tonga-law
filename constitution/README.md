@@ -1,6 +1,6 @@
 # Constitution of Tonga
 
-Constitution · 17 versions, from 1988-12-31 (latest in force: 2020-12-04) · <https://www.ago.gov.to/cms/legislation/current-revised-edition/by-title.html>
+Constitution · 22 versions, from 1988-12-31 (latest in force: 2025-12-19) · <https://www.ago.gov.to/cms/legislation/current-revised-edition/by-title.html>
 
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
@@ -26,7 +26,7 @@ Constitution · 17 versions, from 1988-12-31 (latest in force: 2020-12-04) · <h
 | Cl. 20 | [cl-020.md](cl-020.md) | 0 |  |
 | Cl. 21 | [cl-021.md](cl-021.md) | 0 |  |
 | Cl. 22 | [cl-022.md](cl-022.md) | 1 | 2010-11-24 |
-| Cl. 23 | [cl-023.md](cl-023.md) | 1 | 2013-05-03 |
+| Cl. 23 | [cl-023.md](cl-023.md) | 2 | 2025-05-22 |
 | Cl. 24 | [cl-024.md](cl-024.md) | 1 | 2010-11-24 |
 | Cl. 25 | [cl-025.md](cl-025.md) | 1 | 2016-12-31 |
 | Cl. 26 | [cl-026.md](cl-026.md) | 1 | 2016-12-31 |
@@ -37,6 +37,8 @@ Constitution · 17 versions, from 1988-12-31 (latest in force: 2020-12-04) · <h
 | Cl. 30 | [cl-030.md](cl-030.md) | 1 | 2010-11-24 |
 | Cl. 31 | [cl-031.md](cl-031.md) | 1 | 2010-11-24 |
 | Cl. 31A | [cl-031a.md](cl-031a.md) | 2 | 2011-03-16 |
+| Cl. 31B | [cl-031b.md](cl-031b.md) | 1 | 2021-08-11 |
+| Cl. 31C | [cl-031c.md](cl-031c.md) | 1 | 2021-08-11 |
 | Cl. 32 | [cl-032.md](cl-032.md) | 0 |  |
 | Cl. 33 | [cl-033.md](cl-033.md) | 0 |  |
 | Cl. 34 | [cl-034.md](cl-034.md) | 0 |  |
@@ -55,7 +57,7 @@ Constitution · 17 versions, from 1988-12-31 (latest in force: 2020-12-04) · <h
 | Cl. 47 | [cl-047.md](cl-047.md) | 0 |  |
 | Cl. 48 | [cl-048.md](cl-048.md) | 0 |  |
 | Cl. 49 | [cl-049.md](cl-049.md) | 0 |  |
-| Cl. 50 | [cl-050.md](cl-050.md) | 2 | 2010-11-24 |
+| Cl. 50 | [cl-050.md](cl-050.md) | 3 | 2025-12-19 |
 | Cl. 50A | [cl-050a.md](cl-050a.md) | 1 | 2010-11-24 |
 | Cl. 50B | [cl-050b.md](cl-050b.md) | 1 | 2010-11-24 |
 | Cl. 51 | [cl-051.md](cl-051.md) | 1 | 2010-11-24 |
@@ -70,9 +72,9 @@ Constitution · 17 versions, from 1988-12-31 (latest in force: 2020-12-04) · <h
 | Cl. 60 | [cl-060.md](cl-060.md) | 1 | 2010-05-06 |
 | Cl. 61 | [cl-061.md](cl-061.md) | 1 | 2010-11-24 |
 | Cl. 62 | [cl-062.md](cl-062.md) | 1 | 2010-11-24 |
-| Cl. 63 | [cl-063.md](cl-063.md) | 0 |  |
+| Cl. 63 | [cl-063.md](cl-063.md) | 1 | 2025-05-22 |
 | Cl. 64 | [cl-064.md](cl-064.md) | 1 | 2010-05-06 |
-| Cl. 65 | [cl-065.md](cl-065.md) | 1 | 2010-05-06 |
+| Cl. 65 | [cl-065.md](cl-065.md) | 2 | 2025-05-22 |
 | Cl. 66 | [cl-066.md](cl-066.md) | 0 |  |
 | Cl. 67 | [cl-067.md](cl-067.md) | 0 |  |
 | Cl. 68 | [cl-068.md](cl-068.md) | 0 |  |
@@ -101,9 +103,10 @@ Constitution · 17 versions, from 1988-12-31 (latest in force: 2020-12-04) · <h
 | Cl. 87 | [cl-087.md](cl-087.md) | 2 | 2010-11-24 |
 | Cl. 88 | [cl-088.md](cl-088.md) | 2 | 2010-11-24 |
 | Cl. 89 | [cl-089.md](cl-089.md) | 0 |  |
+| Cl. 89A | [cl-089a.md](cl-089a.md) | 1 | 2025-12-19 |
 | Cl. 90 | [cl-090.md](cl-090.md) | 1 | 1990-08-08 |
 | Cl. 91 | [cl-091.md](cl-091.md) | 1 | 1990-08-08 |
-| Cl. 92 | [cl-092.md](cl-092.md) | 2 | 1990-08-08 |
+| Cl. 92 | [cl-092.md](cl-092.md) | 3 | 2025-12-19 |
 | Cl. 93 | [cl-093.md](cl-093.md) | 1 | 1990-07-18 |
 | Cl. 94 | [cl-094.md](cl-094.md) | 0 |  |
 | Cl. 95 | [cl-095.md](cl-095.md) | 2 | 2016-12-31 |
@@ -130,3 +133,23 @@ Constitution · 17 versions, from 1988-12-31 (latest in force: 2020-12-04) · <h
 | Cl. 115 | [cl-115.md](cl-115.md) | 0 |  |
 | Parts | [parts.md](parts.md) | 0 |  |
 | Schedule | [sch.md](sch.md) | 2 | 2020-12-04 |
+
+## Amendments after the 2020 Revised Edition
+
+The Attorney General's Office still serves the 2020 Revised Edition (Cap. 1.01), in force from 2020-12-04, as the
+current consolidation of the Constitution (item 1988-0002,
+<https://www.ago.gov.to/cms/images/LEGISLATION/PRINCIPAL/1988/1988-0002/ConstitutionofTonga.pdf_3.pdf>, sha256
+`197f1dcaf64c3267e589354aafdc2783dae7fac9f4d3b296808d21d45f7004de`). The five amending Acts its legislation history
+table lists since then are applied to it, one commit each, in order of commencement, with the words of each Act as
+printed in its official PDF. The text here is the Constitution as amended to the Constitution of Tonga (Amendment) Act
+2025 (Act 24 of 2025), in force 2025-12-19. Retrieved 2026-12-10 from
+<https://www.ago.gov.to/cms/legislation/current-revised-edition/by-title.html>; `tools/constitution/append.py` rebuilds
+and checks it.
+
+| In force | Act | Clauses | Assented | Source (sha256) |
+| --- | --- | --- | --- | --- |
+| 2021-08-11 | Act of Constitution of Tonga (Amendment) Act 2018 (Act 10 of 2018) | 31B (new) | 2021-07-29 | <https://www.ago.gov.to/cms/images/LEGISLATION/AMENDING/2021/2021-0040/ActofConstitutionofTongaAmendmentAct2018.pdf> (`713e0ce9dae4aeba9922844f57d4d563e9ad737b4cb1bf131e2aafab0e2b45f0`) |
+| 2021-08-11 | Act of Constitution of Tonga (Amendment) Act 2021 (Act 2 of 2021) | 31C (new) | 2021-07-29 | <https://www.ago.gov.to/cms/images/LEGISLATION/AMENDING/2021/2021-0038/ActofConstitutionofTongaAmendmentAct2021.pdf> (`d5e9b00853fa6d9aaddc860ce954539c6339d41e6e08e2025f65d74c5f592eb9`) |
+| 2025-05-22 | Constitution of Tonga (Amendment) (No.1) Act 2025 (Act 2 of 2025) | 23, 63, 65 | 2025-05-22 | <https://www.ago.gov.to/cms/images/LEGISLATION/AMENDING/2025/2025-0031/ConstitutionofTongaAmendmentNo.1Act2025.pdf> (`26a430c7bfd5a6a1e76e08c9f1eaf9595656c2c84906d5dbfd11400cfdd00849`) |
+| 2025-12-19 | Act of Constitution of Tonga (Amendment) Act 2020 (Act 14 of 2020) | 89A (new) | 2025-12-18 | <https://www.ago.gov.to/cms/images/LEGISLATION/AMENDING/2025/2025-0062/ActofConstitutionofTongaAmendmentAct2020.pdf> (`96195a5f21e5a2602b1a5dbf662779f32c02a241985bcdc7279bbcce76938a63`) |
+| 2025-12-19 | Constitution of Tonga (Amendment) Act 2025 (Act 24 of 2025) | 50, 92 | 2025-08-28 | <https://www.ago.gov.to/cms/images/LEGISLATION/AMENDING/2025/2025-0061/ConstitutionofTongaAmendmentAct2025.pdf> (`d6c3313c4b1af1b06483012bbb65fd4e543b870658363fa83bd8c8dfc011c32b`) |
